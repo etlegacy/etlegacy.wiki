@@ -20,15 +20,15 @@ See also [[Libs Changelog]].
 * Added timestamp in dedicated console and logs
 * Fixed incorrect packets and user movements encoding due to  unstripped UTF8 commands sent to 2.60b clients from the etlegacy server if legacy mod was in use.
 * Updated libs to 
-** cURL 7.67
-** SDL 2.0.10
-*** Fixed NUMLOCK 5 status fails
-** OpenSSL 1.1.1d
-** libjpeg-turbo 2.0.3
-** libpng 1.6.37
-** libogg 1.3.4
-** LuaSQL 2.5.0
-** SQLite 3.30.1
+  * cURL 7.67
+  * SDL 2.0.10
+    * Fixed NUMLOCK 5 status fails
+  * OpenSSL 1.1.1d
+  * libjpeg-turbo 2.0.3
+  * libpng 1.6.37
+  * libogg 1.3.4
+  * LuaSQL 2.5.0
+  * SQLite 3.30.1
 
 #### Client
 
@@ -270,16 +270,16 @@ See also [[Libs Changelog]].
 * Added holding grenade animation and extend throwing animation
 
 * Lua
-** Fixed/removed static classname of Lua entity create/fixed possible crash
-** Fixed Lua vm stack was uncontrollably growing after each hook callback call
-** Added constants for gamestates, teams and skills
-** Added WP_AIRSTRIKE constant
-** Added ps.pm_type, ps.velocity, ps.viewangles, ps.viewheight, ps.leanf entity fields available
-** Added G_LuaHook_WeaponFire callback
-** Added GetCurrentWeapon, trap_Trace, G_HistoricalTrace functions
-** Added PM and STATS constants
-** Added CONTENTS, SURF and MASK constants
-** Added G_LuaHook_FixedMGFire,  G_LuaHook_MountedMGFire, G_LuaHook_AAGunFire callbacks
+  * Fixed/removed static classname of Lua entity create/fixed possible crash
+  * Fixed Lua vm stack was uncontrollably growing after each hook callback call
+  * Added constants for gamestates, teams and skills
+  * Added WP_AIRSTRIKE constant
+  * Added ps.pm_type, ps.velocity, ps.viewangles, ps.viewheight, ps.leanf entity fields available
+  * Added G_LuaHook_WeaponFire callback
+  * Added GetCurrentWeapon, trap_Trace, G_HistoricalTrace functions
+  * Added PM and STATS constants
+  * Added CONTENTS, SURF and MASK constants
+  * Added G_LuaHook_FixedMGFire,  G_LuaHook_MountedMGFire, G_LuaHook_AAGunFire callbacks
 
 ## 2.76 The enemy is weakened! (released 13/01/2019)
 
@@ -291,18 +291,18 @@ We did set up a master server - feedback appreciated!
 
 * Fixed MSG_WriteBits for bigger data
 * Updated libs to 
-** cURL 7.63.0
-** GLEW 2.1.0
-** SDL 2.0.9
-** OpenAL 1.19.1
-** libogg 1.3.3
-** libvorbis 1.3.6
-** Freetype 2.9.1
-** SQLite 3.26.0
-** Jpeg-turbo 1.5.3
-** zlib 1.2.11
-** OpenSSL 1.1.0j
-** latest tinygettext
+  * cURL 7.63.0
+  * GLEW 2.1.0
+  * SDL 2.0.9
+  * OpenAL 1.19.1
+  * libogg 1.3.3
+  * libvorbis 1.3.6
+  * Freetype 2.9.1
+  * SQLite 3.26.0
+  * Jpeg-turbo 1.5.3
+  * zlib 1.2.11
+  * OpenSSL 1.1.0j
+  * latest tinygettext
 * Fixed lazy switching between renderers
 * Fixed IPv6 buffer & NET_AdrToString not returning port 
 * Fixed NET_AdrToString returning bad results for unusable address types
@@ -386,7 +386,7 @@ We did set up a master server - feedback appreciated!
 * Fixed abort of shader parsing on unknown keyword warning
 * Fixed leaking memory
 * New folder 'materials' introduced for r2 material definition files
-** Added processing of old definition files in 'scripts' path - if there is no r2 matrial available fallback to r1 definitions
+  * Added processing of old definition files in 'scripts' path - if there is no r2 matrial available fallback to r1 definitions
 * Fixed skyparam image loading 
 * Fixed sky on maps with skyboxportal
 * Fixed fog
@@ -496,7 +496,7 @@ We did set up a master server - feedback appreciated!
 * Fixed EXPLOSIVE_INDICATOR not drawn on command map for opposite team
 * Fixed objectives not drawn on command map for opposite team
 * Fixed/changed wm_set_main_objective script command  (it does no longer expect a number for objective - use the target trigger objective info name - see oasis.script of pak3)
-** Added 'oinfo' cgame cmd to display objective info
+  * Added 'oinfo' cgame cmd to display objective info
 * Fixed constructible priority order in trigger areas
 * Fixed profiles switching
 * Fixed some referee menu actions not working
@@ -548,8 +548,7 @@ We did set up a master server - feedback appreciated!
 * Removed unused item "treasure" from item list
 * Removed duplicate item "weapon_medic_heal"  from item list
 * Removed obsolete/unused item type IT_ARMOR, IT_HOLDABLE, IT_KEY and IT_TREASURE
-* Removed obsolete/unused hint HINT_PLAYER, HINT_ALARM, HINT_TREASURE, HINT_CAUTION, HINT_DANGER, HINT_SECRET, HINT_QUESTION, HINT_EXCLAMATION, HINT_CLIPBOARD, HINT_ARMOR, 
-	HINT_INVENTORY, HINT_SCENARIC, HINT_EXIT, HINT_NOEXIT, HINT_PLYR_FRIEND, HINT_PLYR_NEUTRAL, HINT_PLYR_ENEMY, HINT_PLYR_UNKNOWN and HINT_LOCKPICK
+* Removed obsolete/unused hint HINT_PLAYER, HINT_ALARM, HINT_TREASURE, HINT_CAUTION, HINT_DANGER, HINT_SECRET, HINT_QUESTION, HINT_EXCLAMATION, HINT_CLIPBOARD, HINT_ARMOR,HINT_INVENTORY, HINT_SCENARIC, HINT_EXIT, HINT_NOEXIT, HINT_PLYR_FRIEND, HINT_PLYR_NEUTRAL, HINT_PLYR_ENEMY, HINT_PLYR_UNKNOWN and HINT_LOCKPICK
 * Changed fireteam name from NATO alphabet to historical alphabet (one set for each team)
 * Fixed player model lights - body. head and acc were not synchronized
 * Added new MP34 weapon for axis covert ops instead of Sten
@@ -585,13 +584,13 @@ We did set up a master server - feedback appreciated!
 * Added alternate switch sound from other player when they are switching alternate weapons (i.e un/mount mortar/riflenade/silencer)
 
 * Lua
-** Updated to Lua lib 5.3.5
-** Updated to LuaSQL 2.3.5
-** Fixed Lua sqlite3 memory database connections
-** Fixed luaPath and luaCPath allowed strings possibly too short
-** Added lua_restart command
-** Added WP_MP34 and MOD_MP34 constants
-** Added powerups constants
+  * Updated to Lua lib 5.3.5
+  * Updated to LuaSQL 2.3.5
+  * Fixed Lua sqlite3 memory database connections
+  * Fixed luaPath and luaCPath allowed strings possibly too short
+  * Added lua_restart command
+  * Added WP_MP34 and MOD_MP34 constants
+  * Added powerups constants
 
 For the logbook: 
 - In November 2016 coverity scan defect density < 0.18 has been reached. About 60 issues detected by coverity have been fixed during the last 12 months.
@@ -618,14 +617,14 @@ For the logbook:
 #### Client
 
 * Enabled optional renderer2 *[experimental]*
-** Added r2 compile glsl only when the program is really needed
+  * Added r2 compile glsl only when the program is really needed
 * Enabled optional OpenAL sound system with surround sound support
 * Updated libs to 
-** GLEW 2.0
-** Freetype 2.6.5
-** OpenAL 1.17.2
-** SDL 2.0.4
-** latest tinygettext
+  * GLEW 2.0
+  * Freetype 2.6.5
+  * OpenAL 1.17.2
+  * SDL 2.0.4
+  * latest tinygettext
 * Fixed gamma control in renderer1 by using GLSL shader
 * Fixed cut sound channels which are actually flagged to be cut
 * Fixed MAX_PATCH_PLANES error on some maps
@@ -717,7 +716,7 @@ For the logbook:
 * Added TrueSkill rating system *[experimental]*
 * Fixed connection interrupted message not shown when lagometer is disabled
 * Reactivated multi view *[experimental]*
-** Added cvar g_multiview
+  * Added cvar g_multiview
 * Added cg_logfile to customize game menu
 * Fixed some misc gamemodels lerping all the time
 * Fixed construction sound is only played at start of constructions
@@ -742,17 +741,17 @@ For the logbook:
 * Fixed console end of match info not always printed
 * Added amount of headshots to "Top shots"
 * Lua
-** Updated to Lua lib 5.3.3
-** Added LuaSQL interface for SQLite3 support
-** Added some Lua fields
-** Added Lua script function G_SetEntState
-** Fixed _et_XP_Set Lua interface float value for XP
-** Added Lua script functions G_ShaderRemap, G_ResetRemappedShaders and G_ShaderRemapFlush
-** Added Lua hook SpawnEntitiesFromString 
-**  Added Lua script functions G_CreateEntity and G_DeleteEntity
-** Fixed Lua G_EntitiesFree return value
-** Added Lua script functions  AddWeaponToPlayer and RemoveWeaponFromPlayer
-** Added Lua script functions G_SetGlobalFog
+  * Updated to Lua lib 5.3.3
+  * Added LuaSQL interface for SQLite3 support
+  * Added some Lua fields
+  * Added Lua script function G_SetEntState
+  * Fixed _et_XP_Set Lua interface float value for XP
+  * Added Lua script functions G_ShaderRemap, G_ResetRemappedShaders and G_ShaderRemapFlush
+  * Added Lua hook SpawnEntitiesFromString 
+  * Added Lua script functions G_CreateEntity and G_DeleteEntity
+  * Fixed Lua G_EntitiesFree return value
+  * Added Lua script functions  AddWeaponToPlayer and RemoveWeaponFromPlayer
+  * Added Lua script functions G_SetGlobalFog
 
 For the logbook: In November 2015  coverity scan defect density < 0.25 has been reached (was 0.9 at the beginning of 2014). More than 300 issues are history.
 
@@ -982,9 +981,9 @@ notice. ET: L 2.73 wasn't published - see also [[Changelog#273-unreleased|2.73]]
 * Fixed adding decals to the scene if these are disabled
 * Fixed filter for vanilla servers in the game browser
 * LUA
-** Lib Lua updated to latest stable version 5.2.3
-** G_LuaHook_Damage added
-** lua field ps.classWeaponTime added
+  * Lib Lua updated to latest stable version 5.2.3
+  * G_LuaHook_Damage added
+  * lua field ps.classWeaponTime added
 * Added more game constants to Lua & make Lua constants work (again)
 * Added lua_api command
 * Added autorecord on late joins
@@ -1418,9 +1417,9 @@ Note: ET: L 2.71 rc 2 wasn't published - see also 2.71 rc2
 
 * Windows full installer
 * New ET:Legacy path structure  - see [[ET_Legacy_path_structure]]
-** ET:L now uses its own default fs_homepath home directory
-*** *~/.etlwolf* on linux 
-*** *<DOCUMENTS_FOLDER>\ETLWolf* on Windows 
+  * ET:L now uses its own default fs_homepath home directory
+    *  *~/.etlwolf* on linux 
+    *  *<DOCUMENTS_FOLDER>\ETLWolf* on Windows 
 * Code clean up - unused code and cvars removal - see [[List_of_cvars]]
 * Increased com_soundmegs (128MB) and com_soundmegs (160MB) default value 
 * Several exploit fixes
