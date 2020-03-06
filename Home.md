@@ -3,33 +3,33 @@ Welcome to the ET:Legacy wiki!
 # For Users
 
 * System Requirements
-* Frequently Asked Questions
+* [[Frequently Asked Questions|FAQ]]
 * Path and File Structure
-* Installation Guides	
+* [[Installation]]
 * All About Legacy Mod		
-* Compatible Mods	
+* [[Compatible Mods]]
 * Lua Script Repository		
 * Pimping the Client	
 * Game Links
 
 # For Developers
 
-* Get Involved
-* How to commit Your Code
+* [Get Involved](https://github.com/etlegacy/etlegacy/blob/master/README.md)
+* [[How to commit Your Code]]
 * How to use FreeType
 * Keyboard Identifiers
-* Coding Conventions
-* Lua Scripting
-* Changelog
+* [[Coding Conventions]]
+* [Lua API Scripting](https://legacy-lua-api.readthedocs.io)
+* [[Changelog]] & [[Libs Changelog]]
 * All about Distribution Packages
 * Localization
 * Dev Links
 
 # ET & ET: Legacy Tech
 
-* List of Cvars
-* List of Commands
-* Set up Features
+* [[List of Cvars]]
+* [[List of Commands]]
+* [[Set up Features]]
 * Mapping and Textures
 * Fixed Engine Bugs
 * Game Limits
