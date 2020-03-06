@@ -757,7 +757,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ## 2.74 (released)
 
-notice. ET: L 2.73 wasn't published - see also [[Changelog#273-unreleased|2.73]]
+> ET: L 2.73 wasn't published - see also 2.73
 
 ### Engine
 
@@ -1035,7 +1035,7 @@ notice. ET: L 2.73 wasn't published - see also [[Changelog#273-unreleased|2.73]]
 
 ## 2.71 rc 4 (released)
 
-notice. The default fs_homepath value has been changed in RC4!
+> The default fs_homepath value has been changed in RC4!
 
 ### Engine
 
@@ -1416,28 +1416,28 @@ Note: ET: L 2.71 rc 2 wasn't published - see also 2.71 rc2
 ### Engine
 
 * Windows full installer
-* New ET:Legacy path structure  - see [[ET_Legacy_path_structure]]
+* New ET:Legacy path structure
   * ET:L now uses its own default fs_homepath home directory
     *  *~/.etlwolf* on linux 
     *  *<DOCUMENTS_FOLDER>\ETLWolf* on Windows 
-* Code clean up - unused code and cvars removal - see [[List_of_cvars]]
+* Code clean up - unused code and cvars removal
 * Increased com_soundmegs (128MB) and com_soundmegs (160MB) default value 
 * Several exploit fixes
 * Fixed Invalid .PK3 files referenced
 * Fixed Linux r_depthbits crash
-* DRDoS protection see sv_protect -see [[List_of_cvars]]
-* sv_timeout has been split - see sv_dl_timeout [[List_of_cvars]]
+* DRDoS protection see sv_protect
+* sv_timeout has been split - see sv_dl_timeout
 * Enabled translation support
 * Fixed memory leak
 * Print the full OpenGL extensions string
-* sv_advert introduced - controls server behaviour to 3rd parties - see [[List_of_cvars]]
+* sv_advert introduced - controls server behaviour to 3rd parties
 * New game icon
 * Changed fs_game default to 'legacy'
 * ...
 
 ### Mod
 
-* Code clean up - unused code and cvars removal - see [[List_of_cvars]]
+* Code clean up - unused code and cvars removal
 * Several vanilla mod bug fixes (callvote exploit fix, remap shader fix ...)
 * Omni-Bot game and install support
 * Team chat flags have been added
