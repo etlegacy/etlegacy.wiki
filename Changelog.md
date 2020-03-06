@@ -1,10 +1,8 @@
 > If you miss any feature/bug not listed in the changelog let us know or simply add it here.
 
-# ET: Legacy Changelog
-
-warning. For the Legacy mod, use "Lua 5.3(Legacy Lua API)":http://legacy-lua-api.readthedocs.io only!
-
 See also [[Libs Changelog]].
+
+***
 
 ## 2.77 Capture the city! (work in progress)
 
@@ -868,7 +866,7 @@ notice. ET: L 2.73 wasn't published - see also [[Changelog#273-unreleased|2.73]]
 * Fixed a crash when being shot under Mac OS X
 * Updated to Lua 5.3.1
 
-... and various (tons of!) smaller adjustments and optimizations. Since the last release we have fixed about 150 issues reported by "(coverity)":http://www.coverity.com/
+... and various (tons of!) smaller adjustments and optimizations. Since the last release we have fixed about 150 issues reported by [coverity](http://www.coverity.com)
 
 ## 2.72 (released)
 
@@ -1085,7 +1083,7 @@ notice. The default fs_homepath value has been changed in RC4!
 ### Mod
  
 * Improved in-game fonts rendering
-* Added spawnflag 1024 for script_movers (flamer damage only) - feature for mappers, legacy mod only - see  "Legacy-engine-and-mod-info-for-mappers":http://dev.etlegacy.com/projects/etlegacy/wiki/Mapping_and_Textures#Legacy-engine-and-mod-info-for-mappers
+* Added spawnflag 1024 for script_movers (flamer damage only) - feature for mappers, legacy mod only
 * Fixed weapon balance of static_pain function
 * Fixed gun not correctly scaled when using a fov greater than 90
 * Added prone delay
@@ -1185,7 +1183,7 @@ notice. The default fs_homepath value has been changed in RC4!
 
 ## 2.71 rc 3 (released)
 
-Note: ET: L 2.71 rc 2 wasn't published - see also [[Changelog#271-rc-2-unreleased|2.71 rc 2]]
+Note: ET: L 2.71 rc 2 wasn't published - see also 2.71 rc2
 
 ### Engine
 
@@ -1504,7 +1502,7 @@ Note: ET: L 2.71 rc 2 wasn't published - see also [[Changelog#271-rc-2-unrelease
 
 ### Engine
 
-* Switched from etmaster.idsoftware.com to "etmaster.net":http://www.splashdamage.com/forums/showthread.php/31768-Unofficial-quot-Empty-Server-List-quot-Fix?highlight=etmaster.net
+* Switched from etmaster.idsoftware.com to [etmaster.net](http://www.splashdamage.com/forums/showthread.php/31768-Unofficial-quot-Empty-Server-List-quot-Fix?highlight=etmaster.net)
 * Compatibility with NoQuarter 1.2.9
 * Ported etkey generation from ioquake
 * Updated CURL lib to the latest version available
@@ -1800,4 +1798,4 @@ For users who are unable to resolve the issues dealing with master PB Server com
 
 ## Initial release (released 28/05/03)
 
-* "Changelog":https://github.com/id-Software/Enemy-Territory/blob/master/src/docs/Changelog
+* [Changelog](https://github.com/id-Software/Enemy-Territory/blob/master/src/docs/Changelog)
