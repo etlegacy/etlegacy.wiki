@@ -1,3 +1,7 @@
+* [General questions](#general-questions)
+* [Installing and running ET: Legacy](#installing-and-running-et--legacy)
+* [Troubleshooting](#troubleshooting)
+
 ## General questions
 
 ### What is ET: Legacy?
