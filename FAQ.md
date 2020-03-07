@@ -14,7 +14,7 @@ That is the purpose of this project!
 
 ### Is ET: Legacy compatible with PunkBuster™?
 
-No, unfortunately not. Before the GPL release the PunkBuster™ code parts of Enemy Territory have been removed from the sources of the GPL release so ET: Legacy does not and never will work on servers where PunkBuster™ is enabled. But we have one bonus side effect: There is no system wide always running service installed.
+No, unfortunately not. Before the GPL release the PunkBuster code parts of Enemy Territory have been removed from the sources of the GPL release so ET: Legacy does not and never will work on servers where PunkBuster is enabled. But we have one bonus side effect: There is no system wide always running service installed.
 
 ### Why does the ETPro mod not work for clients?
 
@@ -22,7 +22,7 @@ ETPro tries to hook itself to some unknown memory region of original ET, prevent
 
 ### Will ET: Legacy ever fully support ETPro?
 
-We can't. ETPro anti cheat doesn't allow other binaries than 2.60(b) clients. It is unlikely that ETPro source code will ever be released and without it we would have to add some very complex hacks to make it work. But only the client is affected - on the server side ETPro starts with ET: Legacy server binaries (w/o PunkBuster™).
+We can't. ETPro anti cheat doesn't allow other binaries than 2.60(b) clients. It is unlikely that ETPro source code will ever be released and without it we would have to add some very complex hacks to make it work. But only the client is affected - on the server side ETPro starts with ET: Legacy server binaries (without PunkBuster).
 
 Also, the [[mod|About]] provided with ET: Legacy aims to be a viable and up-to-date alternative to ETPro. Give it a try!
 
@@ -54,7 +54,7 @@ No. It  will never support 2.55 clients because:
 * we can't do support or find issues of unknown code. 2.55 code is not available
 * not all mods support 2.55 but vice versa
 * having different client implementations connected on same server will have side effects and is finally not fair. Many bugs/exploits have been fixed with 2.60 code
-* 2.60 has some brilliant new features which can’t be used if 2.55 clients are connected
+* 2.60 has some brilliant new features which can't be used if 2.55 clients are connected
 * 2.55 clients are insecure and no one should use them anymore! It is just like running Win 95 and connecting to the internet :O
 
 ### Why is this project not available in Steam? This would surely revive this game!
@@ -67,5 +67,91 @@ There is no ETA and it will be released when it is ready. You can however help m
 Check the [current milestone](https://github.com/etlegacy/etlegacy/issues) to get an overview of what needs to be done before the next release.
 
 ## Installing and running ET: Legacy
+
+> It is essential that you read our [INSTALL.txt](https://raw.githubusercontent.com/etlegacy/etlegacy/master/docs/INSTALL.txt) file that is shipped with the latest binaries.
+
+### Can I overwrite my previous Wolfenstein: Enemy Territory installation?
+
+**No**. Don't try to overwrite an existing Wolfenstein: Enemy Territory installation. Choose a different folder! Also, don't try to overwrite a previous ET: Legacy version. Uninstall it first!
+
+### Can I install ET: Legacy alongside the original Wolfenstein: Enemy Territory installation?
+
+Yes! You can install both as if they were separate games.
+
+### ET: Legacy does not start. What do I do?
+
+In order to run ET: Legacy you'll **need to copy assets** from an original Wolfenstein: Enemy Territory installation.
+
+Our installer do it for you, but you can also manually download them legally and for free from the [official Splash Damage website](http://www.splashdamage.com/content/download-wolfenstein-enemy-territory).
+
+Make sure the following genuine ET files are located in the `etmain` folder of [[fs_homepath|Path and File Structure]]:
+
+* pak0.pk3
+* pak1.pk3
+* pak2.pk3
+
+### Can I use my ET config files for ET: Legacy?
+
+**No**. This is likely to produce unwanted side effects, as many cvars have been deleted, changed or added. See [[List of Cvars]]. We have constantly removed unused cvars from the code and because any cvar from your config file is processed at runtime the game does not benefit if you use config files containing more cvars definitions than required. Literally  hundreds of cvars have been removed from genuine GPL code while we have added a few.
+
+### On Windows, the game complains about some missing Visual C++ Redistributable file. What do I do?
+
+Make sure to have the [Microsoft Visual C++ 2013 Redistributable Package (x86)](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed.
+
+The Windows installer will propose you to install it if it is not detected on your machine.
+
+### On Mac OS X, ET: Legacy only works with Legacy mod. What do I do?
+
+The Legacy mod is the only compatible mod with Mac OS X version. Other mods will most probably not work unless they provide an updated version. See [[Compatible Mods]].
+
+Also, the binaries are only compatible with Mountain Lion (10.8) or better.
+
+### On Linux 64 bit, the ET: Legacy 64 bit version can only connect to servers running Legacy mod. What do I do?
+
+Linux 64 bit ET: Legacy clients can only connect to servers running mods providing a 64 bit version.
+At the moment, only the Legacy mod is available in 64 bit version, while all other existing mods are available in 32 bit only version.
+
+If you want to **be able to play 32 bit-only mods**, you should **install the Linux 32 bit version**. Don't forget to install the required 32 bit libraries on your 64 bit machine.
+
+### ET: Legacy can only connect to servers not running PunkBuster. What do I do?
+
+ET: Legacy **does not and never will work** on servers where PunkBuster is running. This is because the PunkBuster code  has been removed from the sources prior of the GPL source code release by IdSoftware. PunkBuster is now unsupported by EvenBalance and thus useless anyway. 
+
+### How do I minimize and maximize the ET: Legacy client?
+
+Simply press ALT + TAB. It is much faster than genuine ET.
+
+### How can I try the new openGL 3.2 renderer?
+
+Launch the ET: Legacy client with the *+set cl_renderer opengl2* parameter. Note this is still work in progress.
+
+Use *+set cl_renderer opengl1* to revert back to the old renderer.
+
+### How can I enable the surround sound?
+
+In the `Settings > System` menu, ensure the `Sound Control System` audio option is set to `OpenAL` (default is `SDL2`).
+
+### How can I change default fonts?
+
+Put your new fonts in the `etmain/fonts` (or `legacy/fonts`) folder. Ensure to rename them **ariblk.ttf** and **courbd.ttf**.
+
+### How to set up a custom game resolution?
+
+The cvar `r_mode -1` enables custom values. We do recommend to use the real desktop resolution which is `r_mode -2`.
+
+To set custom resolutions open your console and enter:
+
+```
+/r_mode -1
+/r_customheight 1600
+/r_customwidth 900
+/vid_restart
+```
+
+### My FPS are poor compared to vanilla ET. What do I do? How to increase FPS?
+
+By default ET: Legacy sets the game resolution to the used OS desktop resolution. This wasn't the default behaviour of vanilla ET and the resolution set by ET: Legacy might be higher compared to vanilla ET especially when widescreen devices are plugged in. But higher resolutions require more calculations and as result FPS may not be satisfactory anymore.
+* If you want to compare FPS (ET vs. ET: Legacy), choose the same resolution as used in vanilla ET.
+* If you want to increase FPS in general, lower the game resolution but keep your aspect ratio.
 
 ## Troubleshooting
