@@ -1,5 +1,7 @@
 Welcome to the ET:Legacy wiki!
 
+[[About ET: Legacy|About]]
+
 # For Users
 
 * System Requirements
