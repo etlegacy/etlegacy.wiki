@@ -1,5 +1,5 @@
 * [General questions](#general-questions)
-* [Installing and running ET: Legacy](#installing-and-running-et--legacy)
+* [Installation](#installation)
 * [Troubleshooting](#troubleshooting)
 
 ## General questions
@@ -70,7 +70,7 @@ While the engine and game source code have been released under a free and open s
 There is no ETA and it will be released when it is ready. You can however help make it happen sooner by becoming involved in the project.
 Check the [current milestone](https://github.com/etlegacy/etlegacy/issues) to get an overview of what needs to be done before the next release.
 
-## Installing and running ET: Legacy
+## Installation
 
 > It is essential that you read our [INSTALL.txt](https://raw.githubusercontent.com/etlegacy/etlegacy/master/docs/INSTALL.txt) file that is shipped with the latest binaries.
 
