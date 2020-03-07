@@ -6,11 +6,11 @@ Welcome to the ET:Legacy wiki!
 
 * System Requirements
 * [[Frequently Asked Questions|FAQ]]
-* Path and File Structure
+* [[Path and File Structure]]
 * [[Installation]]
 * All About Legacy Mod		
 * [[Compatible Mods]]
-* Lua Script Repository		
+* [Lua Script Repository](https://github.com/etlegacy/lua_scripts)
 * Pimping the Client	
 * Game Links
 
