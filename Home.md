@@ -16,11 +16,11 @@ Welcome to the ET:Legacy wiki!
 
 * [Get Involved](https://github.com/etlegacy/etlegacy/blob/master/README.md)
 * [[How to commit Your Code]]
+* [[Coding Conventions]]
+* [[Changelog]] & [[Libs Changelog]]
 * How to use FreeType
 * Keyboard Identifiers
-* [[Coding Conventions]]
 * [Lua API Scripting](https://legacy-lua-api.readthedocs.io)
-* [[Changelog]] & [[Libs Changelog]]
 * All about Distribution Packages
 * Localization
 * Dev Links
