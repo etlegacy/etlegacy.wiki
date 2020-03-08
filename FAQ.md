@@ -159,3 +159,83 @@ By default ET: Legacy sets the game resolution to the used OS desktop resolution
 * If you want to increase FPS in general, lower the game resolution but keep your aspect ratio.
 
 ## Troubleshooting
+
+### General issues
+
+#### ERROR: Connection aborted - corrupt/duplicate official pak file server installation
+
+This is a server side issue and clients can't fix it. In most cases there are duplicate .pk3 files in `fs_homepath` *and* `fs_basepath` on the server. Admins should remove the files from `fs_homepath`. See [[Path and File Structure]].
+
+#### Unknown Event: 129
+
+When you have a dll of a mod in `fs_homepath` and you connect to a server the very first time, this dll in `fs_homepath` is used instead of the server dll, causing different events from that server. Remove the file in `fs_homepath`.
+
+#### Axis players hear allied sound announcements and vice versa
+
+Same reason as for the **Unknown Event** issue.
+
+#### ERROR: BG_IndexForString: unknown token 'Tripmine’
+
+This means you do not have `pak3.pk3` in your path or the legacy client mod file (cgame) is not loaded.
+
+#### ERROR: VM_Create on UI failed
+
+Make sure you installed your game correctly and that the proper [[path and file structure]] is preserved.
+
+#### Mouse movement is too slow/fast! I cannot aim!
+
+Go to the `Options` menu and adjust your `Mouse sensitivity`. It is different from ET 2.60b.
+
+### Linux issues
+
+#### I have extremely low FPS on my AMD Radeon graphics card
+
+Try using `r_primitives 2`. Don't forget to restart the renderer with `vid_restart`.
+
+#### No sound - audio driver not found
+
+If you get the following, ensure you have PulseAudio installed.
+
+```
+SDL audio driver is "(UNKNOWN)"
+SDL_OpenAudio() failed: No available audio device
+```
+
+Don't forget that you might need to have 32 bit sound libraries installed as well (f.e. libasound).
+
+#### Tilde key (~) does not open my console!
+
+Use `SHIFT + Esc` key combination. This should work on any keyboard layout!
+
+#### Client crashes directly on startup
+
+SDL might not detect a valid graphical mode automatically. Start ET: Legacy with:
+
+```
+./etl +set r_fullscreen 1 +set r_mode <MODE_NUMBER>
+```
+
+Replace `<MODE_NUMBER>` with the right resolution integer from `r_mode` but don't use `r_mode -2`. See [[List of Cvars]].
+
+#### I can't connect to True Combat: Elite servers on linux
+
+You are probably missing `libstdc 5`.
+
+### Anticheats compatibility
+
+#### silEnT
+
+Newer silEnT mod whitelists official ET: Legacy releases. If you connect to a silEnT mod server with a client compiled from source, then the admins may tell you that they get a lot of warnings about your client.
+
+#### Nitmod (NxAC)
+
+NxAC Client Cvars Scanner searches for some cvars which were unused or obsolete and therefore removed from ET: Legacy.
+
+If you get errors such as the following, you might have to create a dummy cvar, f.e. `seta r_nv_fogdist_mode "GL_EYE_RADIAL_NV"`.
+
+```
+NxAC: CVAR_VIOLATION
+Cvar: r_nv_fogdist_mode INCLUDE NV ()
+```
+
+Although we do keep several dummy cvars in the source code to remain compatible with W:ET 2.60b, in this particular case a better solution would be to contact the server admins or N!tmod authors and tell them their anticheat is badly configured.
