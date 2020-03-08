@@ -1,39 +1,31 @@
 Welcome to the ET:Legacy wiki!
 
-[[About ET: Legacy|About]]
+## ET:Legacy
 
-# For Users
+*Everything you need to know about ET: Legacy*
 
-* System Requirements
-* [[Frequently Asked Questions|FAQ]]
-* [[Path and File Structure]]
-* [[Installation]]
-* All About Legacy Mod		
-* [[Compatible Mods]]
-* [Lua Script Repository](https://github.com/etlegacy/lua_scripts)
-* Pimping the Client	
-* Game Links
+[[About]] • [[FAQ]] • [[Compatible Mods]] • [[Path and File Structure]] • [[Changelog]] • [[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
-# For Developers
+## Development
 
-* [Get Involved](https://github.com/etlegacy/etlegacy/blob/master/README.md)
-* [[How to commit Your Code]]
-* [[Coding Conventions]]
-* [[Changelog]] & [[Libs Changelog]]
-* How to use FreeType
-* Keyboard Identifiers
-* [Lua API Scripting](https://legacy-lua-api.readthedocs.io)
-* All about Distribution Packages
-* Localization
-* Dev Links
+*Building instructions, coding manuals and everything else development-related*
 
-# ET & ET: Legacy Tech
+[[Coding Conventions]] • [[How to commit Your Code]] • [[Libs Changelog]] • [[Localization]] • [[Packaging]] • [[Releasing]]
 
-* [[List of Cvars]]
-* [[List of Commands]]
-* [[Set up Features]]
-* Mapping and Textures
-* Fixed Engine Bugs
-* Game Limits
-* Credits
-* Tech Links
+## Client
+
+*Instructions for players who want to learn more about ET: Legacy*
+
+[[Installation]] • [[Pimping the Client]] • [[List of Cvars]] • [[List of Commands]] • [[List of Vsays]]
+
+## Server
+
+*Instructions for server owners who want to run their server with ET: Legacy*
+
+[[Installation]] • [[Set up Features]] • [[Updating Servers]] • [[Lua]] • [[WolfAdmin]] • [[List of Cvars]] • [[List of Commands]] • [List of Lua Scripts](https://github.com/etlegacy/lua_scripts)
+
+## Resources
+
+*Information which is particularly useful for modders, mappers and other developers*
+
+[[Useful Links]] • [[Game Limits]] • [[Mod Development]] • [[Mapping and Textures]] • [[FreeType]] • [Lua Scripting API](http://legacy-lua-api.readthedocs.io/)
