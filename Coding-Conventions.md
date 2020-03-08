@@ -1,3 +1,10 @@
+## End of lines
+
+Unix style EOL is used across the whole project.
+Refer to [[How to commit Your Code]] to avoid mixing Windows and Unix style EOL.
+
+## Uncrustify
+
 To maintain a consistent coding style and prevent ugly commit diffs each developer should use [uncrustify](http://uncrustify.sourceforge.net) which reformats the code to a standard defined in `uncrustify.cfg`.
 
 > There are slight changes to how uncrustify formats code in between uncrustify software versions,
