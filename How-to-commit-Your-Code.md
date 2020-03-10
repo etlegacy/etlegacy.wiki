@@ -1,32 +1,44 @@
-If you want to contribute to this project regularly, simple visit our [Discord](https://discord.gg/UBAZFys) or [IRC FreeNode@etlegacy](http://webchat.freenode.net/?channels=#etlegacy) and let us know. We are always open to new contributors.
+We host the project on GitHub, so it is recommended you:
 
-## Send us your pull request
+* Get a a GitHub account.
+* Familiarize yourself with [Git](https://help.github.com/).
+
+## Get a clone
 
 * Get an account on GitHub.
 * Fork the [ET:Legacy](https://github.com/etlegacy/etlegacy) repository.
-* Do your changes and simply send us a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests). 
+* Clone your copy locally with `git clone https://github.com/yourusername/etlegacy`.
 
 ## Configure git to deal with lines ending
 
 Refer to [Dealing with line endings](https://help.github.com/en/github/using-git/configuring-git-to-handle-line-endings)  to configure git for your platform.
 
-On Windows
+On Windows:
 
-> $ git config --global core.autocrlf true
+```
+$ git config --global core.autocrlf true
+```
 
-On Mac and Linux
+On Linux and Mac OS X:
 
-> $ git config --global core.autocrlf input
+```
+$ git config --global core.autocrlf input
+```
 
-## Before you do 'git commit'
+## Before you push
 
 ### Uncrustify
 
-See [[Coding Conventions]].
+Before you do `git commit`, uncrustify your code. See [[Coding Conventions]].
 
 ### Rebase
 
 Unless you are about to commit a big change in the code use `git pull --rebase` to update your local repo. In that way there won't be an unnecessary 'merge' commit when you do `git push`.
+
+## Send us a pull request
+
+* Do your changes and push to your remote fork of GitHub.
+* Simply send us a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
 ## Using Git
 
@@ -34,7 +46,9 @@ Unless you are about to commit a big change in the code use `git pull --rebase` 
 
 Before pushing, pulling code should be done, and ideally with rebasing:
 
-> $ git pull --rebase
+```
+$ git pull --rebase
+```
 
 ### Merging code
 
