@@ -6,41 +6,54 @@
 
 ### What is ET: Legacy?
 
-ET: Legacy is based on the source code of Wolfenstein: Enemy Territory which was released under the GPLv3 license. The main goal of this project is to fix bugs, remove old dependencies and make it playable on all major operating systems while still remaining compatible with the ET 2.60b version and as many of its mods as possible. [[Read more|About]].
+**ET: Legacy** is an [open source](https://github.com/etlegacy/etlegacy) project based on the code of [Wolfenstein: Enemy Territory](https://www.splashdamage.com/games/wolfenstein-enemy-territory/) which [was released](http://www.splashdamage.com/content/wolfenstein-enemy-territory-goes-open-source) in 2010 under the terms of the GPLv3 license.
 
-Note, however, that:
-* ET: Legacy is **not compatible** with PunkBuster enabled servers
-* ET: Legacy clients **cannot connect** to servers running the ETPro mod
+[[Read more|About]].
 
-### Is ET: Legacy backwards compatible with 2.60b servers?
+### What about compatibility?
 
-That is the purpose of this project!
+ET: Legacy is aiming to remain backwards **compatible with ET 2.60b** servers and as many of its mods as possible.
 
-### Is ET: Legacy compatible with PunkBuster™?
+There are, however, some limitations:
 
-No, unfortunately not. Before the GPL release the PunkBuster code parts of Enemy Territory have been removed from the sources of the GPL release so ET: Legacy does not and never will work on servers where PunkBuster is enabled. But we have one bonus side effect: There is no system wide always running service installed.
+#### ET 2.55 is not supported
 
-### Why does the ETPro mod not work for clients?
+As Wolfenstein: Enemy Territory 2.55 is not open source, we can't support this game version with all necessary fixes of security exploits. There are good reasons as to why the official game download and the official source are only available as 2.60b: 2.55 clients are outdated, bugged and insecure! Like Splash Damage and id software, we do not recommend their use!
 
-ETPro tries to hook itself to some unknown memory region of original ET, preventing the use of any more modern and feature-rich client.
+#### PunkBuster is not supported
 
-### Will ET: Legacy ever fully support ETPro?
+Before the GPL release, the PunkBuster code parts of Wolfenstein: Enemy Territory were stripped from the source code. Therefore, ET: Legacy does not and will never be able to work on servers where PunkBuster is enabled. On the plus side however, there is no system-wide, permanently running, potentially lag inducing service installed.
 
-We can't. ETPro anti cheat doesn't allow other binaries than 2.60(b) clients. It is unlikely that ETPro source code will ever be released and without it we would have to add some very complex hacks to make it work. But only the client is affected - on the server side ETPro starts with ET: Legacy server binaries (without PunkBuster).
+Note that PunkBuster support for Wolfenstein: Enemy Territory has been discontinued since 2011.
 
-Also, the [[mod|About]] provided with ET: Legacy aims to be a viable and up-to-date alternative to ETPro. Give it a try!
+#### ETPro is only compatible on the server, not the client side
 
-### How does Legacy mod compare to ET Pro?
+The built-in Anti-Cheat of ETPro prohibits all client game version binaries except ET 2.60(b) clients from connecting. As a server admin you can, however, run ETPro mod on an ET: Legacy server. Unfortunately, it is unlikely that either the ETPro source code or that a new ETPro version will be released, whitelisting ET: Legacy binaries. Therefore, it is doubtful that ET: Legacy and ETPro will ever be compatible.
 
-The [[mod|About]] provided with ET: Legacy aims to be a viable and up-to-date alternative to ETPro. It isn't a 1:1 copy, but does integrate all useful features for competitive games.
+Note the Legacy mod provided with ET: Legacy aims to be a viable and up-to-date alternative. Give it a try!
 
-Compared to ETPro, it currently lacks the following:
-* ETTV support: as we don't have the source, it is unlikely we'll be able to correctly reverse engineer ETPro to make ET: Legacy compatible with ETPro's ETTV, but we're working on a similar "ETLTV" feature.
-* Anti-Cheat: the open source nature of ET: Legacy makes it hard to implement a traditional anti-cheat (which can be bypassed anyway). We're working on a complete authentication system instead that will help to keep the servers clean.
+#### Mac OS X is _barely_ compatible
 
-### Are there any good reasons to run ET: Legacy on dedicated ET servers?
+* Mac OS X is only compatible with mods that provide mac binaries, like our default Legacy mod. However, at least for Legacy, the binaries are only compatible with Mountain Lion or better, and some newer version of Mac OS X are troublesome.
+Please also note that Omni-bot is not compatible with Mac OS X and you will therefore not be able to spawn bots.
 
-There are! The genuine ET engine code for 2.60b hasn't been touched by any developer for more than 6 years. That is quite a long time for a piece of software. ET: Legacy fixed all known security issues and exploits which have been detected since creation of ET 2.60b:
+* Mac OS X 10.4 Catalina dropped support for 32 bit compatibility, breaking most mods compatibility. At this time, the official ET: Legacy binaries are not compatible either.
+
+* Apple deprecated OpenGL in 2018, which will inevitably end Mac OS X support in the near future. While we could implement their Metal API, we don't have the resources to upgrade our renderer.
+
+[[Read more|Compatible Mods]].
+
+#### Linux 64-bit is only compatible with 64-bit mods
+
+Linux 64 bit ET: Legacy clients can only connect to servers running mods providing a 64 bit version, like our default Legacy mod. 
+
+Note that if you want to **be able to play 32 bit only mods**, you should **install the Linux 32 bit version**. Don't forget to install the required 32 bit libraries on your 64 bit machine.
+
+[[Read more|Compatible Mods]].
+
+### What about security?
+
+There are good reasons to run ET: Legacy on dedicated ET servers! The genuine ET engine code for 2.60b hasn't been touched by any developer since 2006. ET: Legacy fixed all known security issues and exploits which have been detected since creation of ET 2.60b:
 * DDoS protection
 * wwwDL exploit
 * [CVE-2006-2082](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2006-2082)
@@ -52,14 +65,19 @@ There are! The genuine ET engine code for 2.60b hasn't been touched by any devel
 
 You can find all changes in our [[Changelog]]. If you are aware of a security related bug, don't hesitate to let us know about the issue!
 
-### Does ET: Legacy dedicated server allow 2.55 clients to join?
+### How does Legacy compare to ETPro?
 
-No. It  will never support 2.55 clients because:
-* we can't do support or find issues of unknown code. 2.55 code is not available
-* not all mods support 2.55 but vice versa
-* having different client implementations connected on same server will have side effects and is finally not fair. Many bugs/exploits have been fixed with 2.60 code
-* 2.60 has some brilliant new features which can't be used if 2.55 clients are connected
-* 2.55 clients are insecure and no one should use them anymore! It is just like running Win 95 and connecting to the internet :O
+The default Legacy mod provided with ET: Legacy aims to be a viable and up-to-date alternative to ETPro. It isn't a carbon copy, but does integrate all useful features for competitive games, along side other modern features for a more user-friendly experience.
+
+In comparison with ETPro, Legacy currently lacks the following:
+
+#### ETTV support
+
+ETTV is unfortunately not open source. Therefore, we would have to rebuild its functionality from scratch. There are plans for a similar ETLTV feature, however, due to other priorities and most of all Twitch, it hasn't been fully implemented yet.
+
+#### Anti-Cheat system
+
+The open source nature of ET: Legacy makes it practicably impossible to implement a traditional Anti-Cheat (which can be bypassed anyway). We however implemented the Anti-Wallhack feature by Laszlo Menczel for the Q3 engine. We are also shipping a Lua based server administration module by default to help manual administrative work.
 
 ### Why is this project not available in Steam? This would surely revive this game!
 
@@ -67,8 +85,7 @@ While the engine and game source code have been released under a free and open s
 
 ### When will the next ET:Legacy version be released?
 
-There is no ETA and it will be released when it is ready. You can however help make it happen sooner by becoming involved in the project.
-Check the [current milestone](https://github.com/etlegacy/etlegacy/issues) to get an overview of what needs to be done before the next release.
+There is no ETA and it will be released when it is ready. You can however help make it happen sooner by becoming involved in the project. Check the [current milestone](https://github.com/etlegacy/etlegacy/issues) to get an overview of what needs to be done before the next release.
 
 ## Installation
 
@@ -103,23 +120,6 @@ Make sure the following genuine ET files are located in the `etmain` folder of [
 Make sure to have the [Microsoft Visual C++ 2013 Redistributable Package (x86)](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed.
 
 The Windows installer will propose you to install it if it is not detected on your machine.
-
-### On Mac OS X, ET: Legacy only works with Legacy mod. What do I do?
-
-The Legacy mod is the only compatible mod with Mac OS X version. Other mods will most probably not work unless they provide an updated version. See [[Compatible Mods]].
-
-Also, the binaries are only compatible with Mountain Lion (10.8) or better.
-
-### On Linux 64 bit, the ET: Legacy 64 bit version can only connect to servers running Legacy mod. What do I do?
-
-Linux 64 bit ET: Legacy clients can only connect to servers running mods providing a 64 bit version.
-At the moment, only the Legacy mod is available in 64 bit version, while all other existing mods are available in 32 bit only version.
-
-If you want to **be able to play 32 bit-only mods**, you should **install the Linux 32 bit version**. Don't forget to install the required 32 bit libraries on your 64 bit machine.
-
-### ET: Legacy can only connect to servers not running PunkBuster. What do I do?
-
-ET: Legacy **does not and never will work** on servers where PunkBuster is running. This is because the PunkBuster code  has been removed from the sources prior of the GPL source code release by IdSoftware. PunkBuster is now unsupported by EvenBalance and thus useless anyway. 
 
 ### How do I minimize and maximize the ET: Legacy client?
 
