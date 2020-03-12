@@ -26,7 +26,7 @@ Here is what you can expect:
 * a fast, built-in minimizer.
 * all known security fixes.
 
-Note, however, that ET: Legacy is **not compatible** with PunkBuster enabled servers. ET: Legacy clients also cannot connect to servers running the ETPro mod. See [[FAQ]].
+While ET: Legacy is aiming to remain backwards compatible with ET 2.60b, do note there are some limitations. See [[FAQ]].
 
 ### Legacy mod
 
