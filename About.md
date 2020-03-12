@@ -1,4 +1,4 @@
-**ET: Legacy** is an [open source](https://github.com/etlegacy/etlegacy) project based on the code of [Wolfenstein: Enemy Territory](https://www.splashdamage.com/games/wolfenstein-enemy-territory/) which [was released](http://www.splashdamage.com/content/wolfenstein-enemy-territory-goes-open-source) in 2010 under the terms of [GNU General Public License v3](http://www.gnu.org/licenses/gpl-3.0.html).
+**ET: Legacy** is an [open source](https://github.com/etlegacy/etlegacy) project based on the code of [Wolfenstein: Enemy Territory](https://www.splashdamage.com/games/wolfenstein-enemy-territory/) which [was released](http://www.splashdamage.com/content/wolfenstein-enemy-territory-goes-open-source) in 2010 under the terms of the [GNU General Public License v3](http://www.gnu.org/licenses/gpl-3.0.html).
 
 Set during World War II and heavily focused on team work, the game was initially released in 2003 by [Splash Damage](https://www.splashdamage.com/) and [id Software](https://www.idsoftware.com/). More than a decade after its release, after spending countless hours of escorting tanks and trucks, stealing gold and radar parts and transmitting confidential documents, it was time to dust off the game which consistently refused to go down.
 
@@ -10,7 +10,9 @@ There are two aspects to this project, an updated game version **ET: Legacy** an
 
 ## Community
 
-Under the wing of ET: Legacy, players from all corners of the Wolfenstein: Enemy Territory community came together to continuously update a game that is well over a decade old, which despite its considerable age is still home to hundreds of concurrent players a day. ET: Legacy development is a collaborative effort done in an open, transparent and friendly manner. Anyone is welcome to join our efforts!
+Under the wing of ET: Legacy, players from all corners of the Wolfenstein: Enemy Territory community came together to continuously update a game that is well over a decade old, which despite its considerable age is still home to hundreds of concurrent players a day.
+
+ET: Legacy development is a collaborative effort done in an open, transparent and friendly manner. We do appreciate any contribution to the project may it be in the form of patches, suggestions, reports or comments. Anyone is welcome to join our efforts!
 
 ## Features
 
