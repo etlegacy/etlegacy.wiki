@@ -18,7 +18,7 @@ There are, however, some limitations:
 
 #### ET 2.55 is not supported
 
-As Wolfenstein: Enemy Territory 2.55 is not open source, we can't support this game version with all necessary fixes of security exploits. There are good reasons as to why the official game download and the official source are only available as 2.60b: 2.55 clients are outdated, bugged and insecure! Like Splash Damage and id software, we do not recommend their use!
+As Wolfenstein: Enemy Territory 2.55 is not open source, we can't support this game version with all necessary fixes of security exploits. There are good reasons as to why the official game download and the official source are only available as 2.60b: 2.55 clients are outdated, bugged and insecure! Like Splash Damage and id Software, we do not recommend their use!
 
 #### PunkBuster is not supported
 
@@ -43,11 +43,11 @@ Please also note that Omni-bot is not compatible with Mac OS X and you will ther
 
 [[Read more|Compatible Mods]].
 
-#### Linux 64-bit is only compatible with 64-bit mods
+#### Linux 64 bit is only compatible with 64 bit mods
 
 Linux 64 bit ET: Legacy clients can only connect to servers running mods providing a 64 bit version, like our default Legacy mod. 
 
-Note that if you want to **be able to play 32 bit only mods**, you should **install the Linux 32 bit version**. Don't forget to install the required 32 bit libraries on your 64 bit machine.
+Note that if you want to **be able to play 32 bit only mods**, you should **install the Linux 32 bit version**. Don't forget to install the required 32 bit libraries on your 64 bit machine!
 
 [[Read more|Compatible Mods]].
 
@@ -95,45 +95,67 @@ There is no ETA and it will be released when it is ready. You can however help m
 
 > It is essential that you read our [INSTALL.txt](https://raw.githubusercontent.com/etlegacy/etlegacy/master/docs/INSTALL.txt) file that is shipped with the latest binaries.
 
-### Can I overwrite my previous Wolfenstein: Enemy Territory installation?
+There are a few technicalities that you should consider before installing ET: Legacy.
 
-**No**. Don't try to overwrite an existing Wolfenstein: Enemy Territory installation. Choose a different folder! Also, don't try to overwrite a previous ET: Legacy version. Uninstall it first!
+### Original game assets
 
-### Can I install ET: Legacy alongside the original Wolfenstein: Enemy Territory installation?
+As mentioned above, ET: Legacy is not entirely stand-alone as it still relies on the original game assets. These can't be packaged with our official release because of restriction imposed by the original EULA.
 
-Yes! You can install both as if they were separate games.
-
-### ET: Legacy does not start. What do I do?
-
-In order to run ET: Legacy you'll **need to copy assets** from an original Wolfenstein: Enemy Territory installation.
+In order to run ET: Legacy, you'll **need to copy assets** from an original Wolfenstein: Enemy Territory installation.
 
 Our installer do it for you, but you can also manually download them legally and for free from the [official Splash Damage website](http://www.splashdamage.com/content/download-wolfenstein-enemy-territory).
 
-Make sure the following genuine ET files are located in the `etmain` folder of [[fs_homepath|Path and File Structure]]:
+Make sure the following genuine Wolf: ET files are copied to the `etmain` folder of your ET: Legacy installation directory ([[fs_basepath|Path and File Structure]]):
 
 * pak0.pk3
 * pak1.pk3
 * pak2.pk3
 
-### Can I use my ET config files for ET: Legacy?
+> Only add the files to your `fs_basepath`! Having them in both the `fs_basepath` and `fs_homepath` will lead to an error.
 
-**No**. This is likely to produce unwanted side effects, as many cvars have been deleted, changed or added. See [[List of Cvars]]. We have constantly removed unused cvars from the code and because any cvar from your config file is processed at runtime the game does not benefit if you use config files containing more cvars definitions than required. Literally  hundreds of cvars have been removed from genuine GPL code while we have added a few.
+### Can I overwrite my previous Wolfenstein: Enemy Territory installation?
 
-### On Windows, the game complains about some missing Visual C++ Redistributable file. What do I do?
+**No**. Don't try to overwrite an existing Wolfenstein: Enemy Territory installation. Choose a different folder! Also, do not try to overwrite a previous ET: Legacy version. Uninstall it first!
+
+### Can I install ET: Legacy alongside the original Wolfenstein: Enemy Territory installation?
+
+**Yes**. You can install both as if they were separate games.
+
+### Can I have multiple installations in parallel?
+
+**Yes**. It is possible to have multiple installations of both Wolfenstein: Enemy Territory and ET: Legacy at the same time, or multiple installations of ET: Legacy at the same time.
+
+Note however that all ET: Legacy installations will share the same `fs_homepath` by default.
+
+[[Read more|Path and File Structure]].
+
+### Visual C++ Redistributable
 
 Make sure to have the [Microsoft Visual C++ 2013 Redistributable Package (x86)](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed.
 
 The Windows installer will propose you to install it if it is not detected on your machine.
 
+### Linux 64-bit client
+
+As mentioned above, Linux 64 bit clients are only compatible with mods providing a 64 bit version. Opt for the 32 bit version if you want to play other mods.
+
+[[Read more|Installation]].
+
+## Setting up
+
+### Can I use my ET config files for ET: Legacy?
+
+**No**. This is likely to produce unwanted side effects, as many cvars have been deleted, changed or added. See [[List of Cvars]]. We have constantly removed unused cvars from the code and because any cvar from your config file is processed at runtime the game does not benefit if you use config files containing more cvars definitions than required. Literally  hundreds of cvars have been removed from the original code while we have added a few.
+
 ### How do I minimize and maximize the ET: Legacy client?
 
-Simply press ALT + TAB. It is much faster than genuine ET.
+Simply press `ALT + TAB`. It is much faster than genuine ET.
 
 ### How can I try the new openGL 3.2 renderer?
 
-Launch the ET: Legacy client with the *+set cl_renderer opengl2* parameter. Note this is still work in progress.
+Launch the ET: Legacy client with the `+set cl_renderer opengl2` parameter. Note this is still work in progress.
 
-Use *+set cl_renderer opengl1* to revert back to the old renderer.
+Use `+set cl_renderer opengl1` to revert back to the old renderer.
 
 ### How can I enable the surround sound?
 
