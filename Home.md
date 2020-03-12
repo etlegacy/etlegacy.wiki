@@ -4,7 +4,7 @@ Welcome to the ET:Legacy wiki!
 
 *Everything you need to know about ET: Legacy*
 
-[[About]] • [[FAQ]] • [[Compatible Mods]] • [[Path and File Structure]] • [[Branding]] • [[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html)
+[[About]] • [[FAQ]] • [[Path and File Structure]] • [[Compatible Mods]]
 
 ## Development
 
@@ -29,3 +29,9 @@ Welcome to the ET:Legacy wiki!
 *Information which is particularly useful for modders, mappers and other developers*
 
 [[Useful Links]] • [[Game Limits]] • [[Mod Development]] • [[Mapping and Textures]] • [[FreeType]] • [Lua Scripting API](http://legacy-lua-api.readthedocs.io/)
+
+## Miscellaneous
+
+*Legalese and extra information*
+
+[[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html) • [[Open letter]] • [[Branding]]
