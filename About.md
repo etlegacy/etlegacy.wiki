@@ -4,14 +4,6 @@
 
 ET: Legacy development is a collaborative effort done in an open, transparent and friendly manner. We do appreciate any contribution to the project such as patches, suggestions or comments. Anyone is welcome to join our efforts!
 
-## The logo concept
-
-![Logo](http://dev.etlegacy.com/themes/fedmine/images/logo.png)
-
-The rationale behind the new logo, from *deep*, the designer:
-
-> Like the messy and buggy ET source that has been cleaned and enhanced by the ET:Legacy team, the old ET logo has been deconstructed and assembled in a new and innovative way. The outcome: a clean and simple logo, which is however not forgetting its roots. The wing from the ET logo next to "L" is showing the new side of ET gaming.
-
 ## ET: Legacy engine
 
 Here is what you can expect:
