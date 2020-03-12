@@ -4,13 +4,13 @@ Welcome to the ET:Legacy wiki!
 
 *Everything you need to know about ET: Legacy*
 
-[[About]] • [[Branding]] • [[FAQ]] • [[Compatible Mods]] • [[Path and File Structure]] • [[Changelog]] • [[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html)
+[[About]] • [[FAQ]] • [[Compatible Mods]] • [[Path and File Structure]] • [[Branding]] • [[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
 ## Development
 
 *Building instructions, coding manuals and everything else development-related*
 
-[[Coding Conventions]] • [[How to commit Your Code]] • [[Libs Changelog]] • [[Localization]] • [[Packaging]] • [[Releasing]]
+[[Coding Conventions]] • [[How to commit Your Code]] • [[Changelog]] • [[Libs Changelog]] • [[Localization]] • [[Packaging]] • [[Releasing]]
 
 ## Client
 
