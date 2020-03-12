@@ -4,7 +4,7 @@ Welcome to the ET:Legacy wiki!
 
 *Everything you need to know about ET: Legacy*
 
-[[About]] • [[FAQ]] • [[Compatible Mods]] • [[Path and File Structure]] • [[Changelog]] • [[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html)
+[[About]] • [[Branding]] • [[FAQ]] • [[Compatible Mods]] • [[Path and File Structure]] • [[Changelog]] • [[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
 ## Development
 
