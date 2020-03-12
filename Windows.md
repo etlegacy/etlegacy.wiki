@@ -1,6 +1,6 @@
 ## Windows Installer
 
-The Windows installer installs the whole ET: Legacy universe. It will download the original W:ET assets if they are not found on your computer.
+The Windows installer installs the whole ET: Legacy universe. It will download the original Wolfenstein: Enemy Territory assets if they are not found on your computer.
 
 * Get the [Windows installer](http://etlegacy.com/download).
 * Run it!
