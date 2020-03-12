@@ -11,8 +11,7 @@ The outcome: a clean and simple logo, which is however not forgetting its roots.
 
 Please use the titles as suggested below for the ET: Legacy project and refrain from using other titles.
 
-* **Full title:** Enemy Territory: Legacy
-* **Regular title:** ET: Legacy
+* **Title:** ET: Legacy
 * **Short title:** ETL
 * **Alpha-numerical:** ETLegacy
 
