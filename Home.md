@@ -28,10 +28,10 @@ Welcome to the ET:Legacy wiki!
 
 *Information which is particularly useful for modders, mappers and other developers*
 
-[[Useful Links]] • [[Game Limits]] • [[Mod Development]] • [[Mapping and Textures]] • [[Player models]] • [[FreeType]] • [Lua Scripting API](http://legacy-lua-api.readthedocs.io/)
+[[Useful Links]] • [[Game Limits]] • [[Mapping and Textures]] • [[Player models]] • [[FreeType]] • [Lua Scripting API](http://legacy-lua-api.readthedocs.io/)
 
 ## Miscellaneous
 
 *Legalese and extra information*
 
-[[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html) • [[Open letter]] • [[Branding]]
+[[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html) • [[Open Letter]] • [[Branding]]
