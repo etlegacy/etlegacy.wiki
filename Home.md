@@ -1,6 +1,6 @@
 Welcome to the ET:Legacy wiki!
 
-## ET:Legacy
+## ET: Legacy
 
 *Everything you need to know about ET: Legacy*
 
