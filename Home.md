@@ -16,13 +16,13 @@ Welcome to the ET:Legacy wiki!
 
 *Instructions for players who want to learn more about ET: Legacy*
 
-[[Installation]] • [[Pimping the Client]] • [[List of Cvars]] • [[List of Commands]] • [[List of Vsays]]
+[[Installation]] • [[Tweaking the Client]] • [[List of Cvars]] • [[List of Commands]] • [[List of Vsays]]
 
 ## Server
 
 *Instructions for server owners who want to run their server with ET: Legacy*
 
-[[Installation]] • [[Set up Features]] • [[Updating Servers]] • [[Lua]] • [[WolfAdmin]] • [[List of Cvars]] • [[List of Commands]] • [List of Lua Scripts](https://github.com/etlegacy/lua_scripts)
+[[Installation]] • [[Set up Features]] • [[Updating Servers]] • [[Lua]] • [[Admin Suite]] • [[List of Cvars]] • [[List of Commands]] • [List of Lua Scripts](https://github.com/etlegacy/lua_scripts)
 
 ## Resources
 
