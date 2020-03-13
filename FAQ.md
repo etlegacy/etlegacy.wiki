@@ -81,9 +81,9 @@ The open source nature of ET: Legacy makes it practicably impossible to implemen
 
 ### Why not putting this project on Steam? This would surely revive this game!
 
-While the engine and game source code have been released under a free and open source license, the original assets (3D models, textures, sounds, etc.) were not. ET: Legacy still uses the original, proprietary assets, and we're legally unable to put it on Steam without prior legal agreement or without replacing all the assets with our original work first. The required workload to make this happens is quite huge (see #218), but feel free to contribute if you want to see this happening one day.
+While the engine and game source code have been released under a free and open source license, the original assets (3D models, textures, sounds, etc.) were not. ET: Legacy still relies on the original, proprietary assets covered by the original EULA. We are thus legally unable to put it on Steam without prior legal agreement, or without replacing all the assets with our own work to make ET: Legacy entirely stand-alone first. The required workload to make this happens is huge (see #218), but feel free to contribute if you want to see this happening one day.
 
-We have tried to contact the IP owners asking for the release of the original game assets under a license permitting use, modification and redistribution, but without much success. 
+We have tried to contact the IP owners asking for the release of the original game assets under a license permitting use, modification and redistribution, but without much success.
 
 [[Read more|Open letter]].
 
