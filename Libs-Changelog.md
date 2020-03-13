@@ -12,7 +12,7 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |OpenSSL	|Engine	|External (Optional)	|1.1.1d	 |✅|adjust in cmake [1](https://github.com/etlegacy/etlegacy-libs/commit/265f19cdaf352efda95e3acb331e2dbeb7ee30bb)	|https://www.openssl.org/
 |FreeType2	|Engine	|External	|2.10.1	 |✅|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/36ae3e5fec80cdc238586d11253c3c5064285b59)	|https://www.freetype.org/
 |GLEW	        |Engine	|External	|2.1.0		|✅||http://glew.sourceforge.net/
-|SDL2	        |Engine	|External	|2.0.10		|✅||https://www.libsdl.org/
+|SDL2	        |Engine	|External	|2.0.10		|⚠||https://www.libsdl.org/
 |ZLib	        |Engine	|External	|1.2.11		|✅||http://www.zlib.net/
 |minizip	|Engine	|External	|1.1		|✅||http://www.zlib.net/
 |libjpeg-turbo	|Engine	|External	|2.0.3	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy-libs/blob/3c0bd98046a25bbc304ae045bd439b974ca5dfd2/jpegturbo/jconfig.h.cmake) [2](https://github.com/etlegacy/etlegacy-libs/blob/3c0bd98046a25bbc304ae045bd439b974ca5dfd2/jpegturbo/jconfigint.h.cmake)	|http://libjpeg-turbo.virtualgl.org/
