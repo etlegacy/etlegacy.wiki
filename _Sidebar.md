@@ -1,2 +1,3 @@
 * [[About]]
 * [[FAQ]]
+* [[Installation]]
