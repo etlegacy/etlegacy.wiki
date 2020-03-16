@@ -21,7 +21,7 @@ See also [[Libs Changelog]].
 * Fixed incorrect packets and user movements encoding due to  unstripped UTF8 commands sent to 2.60b clients from the etlegacy server if legacy mod was in use.
 * Updated libs to 
   * cURL 7.67
-  * SDL 2.0.10
+  * SDL 2.0.12
     * Fixed NUMLOCK 5 status fails
   * OpenSSL 1.1.1d
   * libjpeg-turbo 2.0.3
