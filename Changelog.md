@@ -18,7 +18,8 @@ See also [[Libs Changelog]].
 * Removed obsolete curses support
 * Ensure swap-endiness functions compile to bswap instruction
 * Added timestamp in dedicated console and logs
-* Fixed incorrect packets and user movements encoding due to  unstripped UTF8 commands sent to 2.60b clients from the etlegacy server if legacy mod was in use.
+* Fixed incorrect packets and user movements encoding due to  unstripped UTF8 commands sent to 2.60b clients from the server if legacy mod was in use.
+* Fixed 1 byte overflow with packaged messages
 * Updated libs to 
   * cURL 7.67
   * SDL 2.0.12
@@ -261,13 +262,17 @@ See also [[Libs Changelog]].
 * Added ANIMFL_RELOADINGANIM flags for reloading animation detection
 * Removed protocol, qport, challenge pairs from userinfo string once connection is established
 * Added SR win probability in log and statsdump
-* Fixed head rotating in solid while proning
+* Fixed prone player could rotate their head into solid
 * Fixed prone viewpoint horizontal axis
+* Fixed head/legs collision on steppable elements
 * Fixed killed players was stuck on ladder
 * Added prestige feature that tracks players skill levels reset
 * Fixed weapons sanitization from team command
-* Fixed prone player could rotate their head into solid
 * Added holding grenade animation and extend throwing animation
+* Fixed cursor hint icon and distance for HINT_BAD_USER and ET_ALARMBOX
+* Added bp command for banner print and UI time slider
+* Fixed restricted weapons can be picked up
+* Replaced fireteam icons by a unique simpler icon
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
