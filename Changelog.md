@@ -265,7 +265,7 @@ See also [[Libs Changelog]].
 * Fixed prone player could rotate their head into solid
 * Fixed prone viewpoint horizontal axis
 * Fixed head/legs collision on steppable elements
-* Fixed killed players was stuck on ladder
+* Fixed killed players was stuck on ladder 
 * Added prestige feature that tracks players skill levels reset
 * Fixed weapons sanitization from team command
 * Added holding grenade animation and extend throwing animation
@@ -273,6 +273,8 @@ See also [[Libs Changelog]].
 * Added bp command for banner print and UI time slider
 * Fixed restricted weapons can be picked up
 * Replaced fireteam icons by a unique simpler icon
+* Adjusted item position and angle when grounding on inclined plane
+* Removed follow1/follow2 commands
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
