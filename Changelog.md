@@ -51,6 +51,9 @@ See also [[Libs Changelog]].
 * Check NUM LOCK status for CGAME input keys
 * Added engine version in userinfo
 * Added PNG output for screenshots
+* Fixed window location and display used not remembered
+* Removed anachronistic r_highQualityVideo cvar
+* Fixed openal causing a crash when the file is missing
 
 #### Server
 
@@ -275,6 +278,11 @@ See also [[Libs Changelog]].
 * Replaced fireteam icons by a unique simpler icon
 * Adjusted item position and angle when grounding on inclined plane
 * Removed follow1/follow2 commands
+* Fixed an old issue in antilag to improve hit detection
+* Fixed non working hitSounds UI options
+* Fixed revive icon not displayed to following spectator
+* Merged all cg_bob* cvars into cg_bobbing
+* Readded syringe stats
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
