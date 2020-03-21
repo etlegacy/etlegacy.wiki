@@ -33,17 +33,19 @@ There are 2 shell scripts provided in the release files to start Omni-Bots for t
 
 #### Man pages
 
-Man pages for `etl` and `etlded` binaries are provided (to be installed in `/usr/share/man/man6/`).
+Man pages for binaries are provided in `/docs/linux/man/man6`:
+* `etl`, installed in `/usr/share/man/man6/`
+* `etlded`, installed in `/usr/share/man/man6/`
 
 #### Icon and connection protocol
 
 Menu icon and registration for `et://` protocol association.
 
 Three files are provided in `/misc`:
-* `etl.svg` (to be installed in `/usr/share/icons/hicolor/scalable/apps/`)
-* `etlegacy.desktop` (to be installed in `/usr/share/applications/`)
-* `etlegacy.xml` (to be installed in `/usr/share/mime/packages/`)
-* `com.etlegacy.ETLegacy.metainfo.xml` (to be installed in `/usr/share/metainfo/`)
+* `etl.svg`, installed in `/usr/share/icons/hicolor/scalable/apps/`
+* `etlegacy.desktop`, installed in `/usr/share/applications/`
+* `etlegacy.xml`, installed in `/usr/share/mime/packages/`
+* `com.etlegacy.ETLegacy.metainfo.xml`, installed in `/usr/share/metainfo/`
 
 Additionally, the icon, desktop and mime cache need to be updated to correctly display the icon and register the `et://` protocol:
 
@@ -58,15 +60,15 @@ Additionally, the icon, desktop and mime cache need to be updated to correctly d
 Upstream metadata for AppStream.
 
 One file is provided in `/misc`:
-* `com.etlegacy.ETLegacy.metainfo.xml` (to be installed in `/usr/share/metainfo/`)
+* `com.etlegacy.ETLegacy.metainfo.xml`, installed in `/usr/share/metainfo/`
 
 #### Systemd service and config files
 
 Systemd service files are provided, allowing to easily set up a dedicated server in `/var/lib/etlegacy-server` with the default configuration.
 
 Two files are provided in `/misc`:
-* `etlegacy.service` (to be installed in `/usr/lib/systemd/system/`)
-* `etlegacy.conf` (to be installed in `/etc/xdg/etlegacy/conf/`)
+* `etlegacy.service`, installed in `/usr/lib/systemd/system/`
+* `etlegacy.conf`, installed in `/etc/xdg/etlegacy/conf/`
 
 In addition, etlegacy configuration files need to be moved to `/etc/xdg/etlegacy/etmain`, with respective symlink placed in `/usr/lib/etlegacy/etmain/`.
 
