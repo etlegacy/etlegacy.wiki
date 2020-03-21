@@ -1,4 +1,4 @@
-All about Linux distribution packaging with the [FreeDesktop specifications](https://www.freedesktop.org/wiki/Specifications/).
+All about Linux distribution packaging with the [FreeDesktop specifications](https://www.freedesktop.org/wiki/Specifications/) and [AppStream metadata](https://www.freedesktop.org/software/appstream/docs/).
 
 ## Important information for package maintainers
 
@@ -55,7 +55,7 @@ Additionally, the icon, desktop and mime cache need to be updated to correctly d
 
 #### Systemd service and config files
 
-Since systemd is the default init system on major distributions, upstream systemd service files are provided. This allow to set up a dedicated server in `/var/lib/etlegacy-server` with the default configuration very easily.
+Systemd service files are provided, allowing to easily set up a dedicated server in `/var/lib/etlegacy-server` with the default configuration.
 
 Two files are provided in `/misc`:
 * `etlegacy.service` (to be installed in `/usr/lib/systemd/system/`)
@@ -79,7 +79,7 @@ ET: Legacy is not entirely stand-alone as it still relies on the original game a
 
 In order to run ET: Legacy, you'll **need to copy assets** from an original Wolfenstein: Enemy Territory installation.
 
-You can manually download them legally and for free from the [official Splash Damage website](http://www.splashdamage.com/content/download-wolfenstein-enemy-territory).
+You can manually download them legally and for free from the [official Splash Damage website](https://www.splashdamage.com/games/wolfenstein-enemy-territory/).
 
 You need `pak0.pk3`, `pak1.pk3` and `pak2.pk3` and these files must be placed either in `~/.etlegacy/etmain` or in the `/usr/lib/etlegacy/etmain/` directory.
 
