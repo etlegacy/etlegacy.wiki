@@ -35,11 +35,11 @@ There are 2 shell scripts provided in the release files to start Omni-Bots for t
 
 Man pages for `etl` and `etlded` binaries are provided (to be installed in `/usr/share/man/man6/`).
 
-#### Icon, connection protocol and upstream metadata
+#### Icon and connection protocol
 
 Menu icon and registration for `et://` protocol association.
 
-Four files are provided in `/misc`:
+Three files are provided in `/misc`:
 * `etl.svg` (to be installed in `/usr/share/icons/hicolor/scalable/apps/`)
 * `etlegacy.desktop` (to be installed in `/usr/share/applications/`)
 * `etlegacy.xml` (to be installed in `/usr/share/mime/packages/`)
@@ -52,6 +52,13 @@ Additionally, the icon, desktop and mime cache need to be updated to correctly d
 # update-desktop-database
 # update-mime-database /usr/share/mime
 ```
+
+#### Metainfo metadata
+
+Upstream metadata for AppStream.
+
+One file is provided in `/misc`:
+* `com.etlegacy.ETLegacy.metainfo.xml` (to be installed in `/usr/share/metainfo/`)
 
 #### Systemd service and config files
 
