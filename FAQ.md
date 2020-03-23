@@ -34,12 +34,12 @@ Note the Legacy mod provided with ET: Legacy aims to be a viable and up-to-date 
 
 #### Mac OS X is _barely_ compatible
 
-* Mac OS X is only compatible with mods that provide mac binaries, like our default Legacy mod. However, at least for Legacy, the binaries are only compatible with Mountain Lion or better, and some newer version of Mac OS X are troublesome.
+* Mac OS X is only compatible with mods that provide mac binaries, like our default Legacy mod. However, at least for Legacy, the binaries are only compatible with Mac OS X 10.9 or better, and some newer version of Mac OS X are troublesome.
 Please also note that Omni-bot is not compatible with Mac OS X and you will therefore not be able to spawn bots.
 
-* Mac OS X 10.4 Catalina dropped support for 32 bit compatibility, breaking most mods compatibility. At this time, the official ET: Legacy binaries are not compatible either.
+* Mac OS X 10.6 Catalina dropped support for 32 bit compatibility, breaking most mods compatibility. At this time, the official ET: Legacy binaries are not compatible either.
 
-* Apple deprecated OpenGL in 2018, which will inevitably end Mac OS X support in the near future. While we could implement their Metal API, we don't have the resources to upgrade our renderer.
+* Apple deprecated OpenGL in 2018, which will inevitably end Mac OS X support in the near future. While we could implement their Metal API, we don't have the resources to upgrade our renderer. Please consider using Bootcamp instead.
 
 [[Read more|Compatible Mods]].
 
