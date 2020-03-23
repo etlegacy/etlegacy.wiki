@@ -17,7 +17,7 @@
   * [General issues](#general-issues)
   * [Windows issues](#windows-issues)
   * [Linux issues](#linux-issues)
-  * [Mac OS X issues](#max-os-x-issues)
+  * [Mac OS X issues](#mac-os-x-issues)
   * [Anticheats compatibility](#anticheats-compatibility)
 
 ## General questions
