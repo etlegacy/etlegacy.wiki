@@ -1,6 +1,24 @@
 * [General questions](#general-questions)
+  * [What is ET: Legacy?](#what-is-et-legacy)
+  * [What about compatibility?](#what-about-compatibility)
+  * [What about security?](#what-about-security)
+  * [How does Legacy compare to ETPro?](#how-does-legacy-compare-to-etpro)
+  * [Why not putting this project on Steam? This would surely revive this game!](#why-not-putting-this-project-on-steam-this-would-surely-revive-this-game)
+  * [When will the next version be released?](#when-will-the-next-version-be-released)
 * [Installation](#installation)
+  * [Original game assets](#original-game-assets)
+  * [Can I overwrite my previous Wolfenstein: Enemy Territory installation?](#can-i-overwrite-my-previous-wolfenstein-enemy-territory-installation)
+  * [Can I install ET: Legacy alongside the original Wolfenstein: Enemy Territory installation?](#can-i-install-et-legacy-alongside-the-original-wolfenstein-enemy-territory-installation)
+  * [Can I have multiple installations in parallel?](#can-i-have-multiple-installations-in-parallel)
+* [Setting up](#setting-up)
+  * [Can I use my ET config files for ET: Legacy?](#can-i-use-my-et-config-files-for-et-legacy)
+  * [My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do? How to increase FPS?](#my-fps-are-poor-compared-to-wolfenstein-enemy-territory-what-do-i-do-how-to-increase-fps)
 * [Troubleshooting](#troubleshooting)
+  * [General issues](#general-issues)
+  * [Windows issues](#windows-issues)
+  * [Linux issues](#linux-issues)
+  * [Mac OS X issues](#max-os-x-issues)
+  * [Anticheats compatibility](#anticheats-compatibility)
 
 ## General questions
 
@@ -79,7 +97,7 @@ ETTV is unfortunately not open source. Therefore, we would have to rebuild its f
 
 The open source nature of ET: Legacy makes it practicably impossible to implement a traditional Anti-Cheat (which can be bypassed anyway). We however implemented the Anti-Wallhack feature by Laszlo Menczel for the Q3 engine. We are also shipping a Lua based server administration module by default to help manual administrative work.
 
-### Why not putting this project on Steam? This would surely revive this game!
+### Why not putting this project on Steam?  This would surely revive this game!
 
 While the engine and game source code have been released under a free and open source license, the original assets (3D models, textures, sounds, etc.) were not. ET: Legacy still relies on the original, proprietary assets covered by the original EULA. We are thus legally unable to put it on Steam without prior legal agreement, or without replacing all the assets with our own work to make ET: Legacy entirely stand-alone first. The required workload to make this happens is huge (see #218), but feel free to contribute if you want to see this happening one day.
 
@@ -87,7 +105,7 @@ We have tried to contact the IP owners asking for the release of the original ga
 
 [[Read more|Open letter]].
 
-### When will the next ET:Legacy version be released?
+### When will the next version be released?
 
 There is no ETA and it will be released when it is ready. You can however help make it happen sooner by becoming involved in the project. Check the [current milestone](https://github.com/etlegacy/etlegacy/issues) to get an overview of what needs to be done before the next release.
 
@@ -117,6 +135,8 @@ Make sure the following genuine Wolf: ET files are copied to the `etmain` folder
 
 **No**. Don't try to overwrite an existing Wolfenstein: Enemy Territory installation. Choose a different folder! Also, do not try to overwrite a previous ET: Legacy version. Uninstall it first!
 
+[[Read more|Installation]].
+
 ### Can I install ET: Legacy alongside the original Wolfenstein: Enemy Territory installation?
 
 **Yes**. You can install both as if they were separate games.
@@ -129,54 +149,11 @@ Note however that all ET: Legacy installations will share the same `fs_homepath`
 
 [[Read more|Path and File Structure]].
 
-### Visual C++ Redistributable
-
-Make sure to have the [Microsoft Visual C++ 2013 Redistributable Package (x86)](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed.
-
-The Windows installer will propose you to install it if it is not detected on your machine.
-
-### Linux 64-bit client
-
-As mentioned above, Linux 64 bit clients are only compatible with mods providing a 64 bit version. Opt for the 32 bit version if you want to play other mods.
-
-[[Read more|Installation]].
-
 ## Setting up
 
 ### Can I use my ET config files for ET: Legacy?
 
 **No**. This is likely to produce unwanted side effects, as many cvars have been deleted, changed or added. See [[List of Cvars]]. We have constantly removed unused cvars from the code and because any cvar from your config file is processed at runtime the game does not benefit if you use config files containing more cvars definitions than required. Literally  hundreds of cvars have been removed from the original code while we have added a few.
-
-### How do I minimize and maximize the ET: Legacy client?
-
-Simply press `ALT + TAB`. It is much faster than genuine ET.
-
-### How can I try the new openGL 3.2 renderer?
-
-Launch the ET: Legacy client with the `+set cl_renderer opengl2` parameter. Note this is still work in progress.
-
-Use `+set cl_renderer opengl1` to revert back to the old renderer.
-
-### How can I enable the surround sound?
-
-In the `Settings > System` menu, ensure the `Sound Control System` audio option is set to `OpenAL` (default is `SDL2`).
-
-### How can I change default fonts?
-
-Put your new fonts in the `etmain/fonts` (or `legacy/fonts`) folder. Ensure to rename them **ariblk.ttf** and **courbd.ttf**.
-
-### How to set up a custom game resolution?
-
-The cvar `r_mode -1` enables custom values. We do recommend to use the real desktop resolution which is `r_mode -2`.
-
-To set custom resolutions open your console and enter:
-
-```
-/r_mode -1
-/r_customheight 1600
-/r_customwidth 900
-/vid_restart
-```
 
 ### My FPS are poor compared to vanilla ET. What do I do? How to increase FPS?
 
@@ -212,7 +189,19 @@ Make sure you installed your game correctly and that the proper [[path and file 
 
 Go to the `Options` menu and adjust your `Mouse sensitivity`. It is different from ET 2.60b.
 
+### Windows issues
+
+#### Visual C++ Redistributable
+
+Make sure to have the [Microsoft Visual C++ 2013 Redistributable Package (x86)](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed.
+
+The Windows installer will propose you to install it if it is not detected on your machine.
+
 ### Linux issues
+
+#### I can't connect with the Linux 64-bit client
+
+As mentioned above, Linux 64 bit clients are only compatible with mods providing a 64 bit version. Opt for the 32 bit version if you want to play other mods.
 
 #### I have extremely low FPS on my AMD Radeon graphics card
 
@@ -246,6 +235,10 @@ Replace `<MODE_NUMBER>` with the right resolution integer from `r_mode` but don'
 #### I can't connect to True Combat: Elite servers on linux
 
 You are probably missing `libstdc 5`.
+
+### Mac OS X issues
+
+See [Compatibility](#what-about-compatibility) section above.
 
 ### Anticheats compatibility
 
