@@ -12,7 +12,7 @@
   * [Can I have multiple installations in parallel?](#can-i-have-multiple-installations-in-parallel)
 * [Setting up](#setting-up)
   * [Can I use my ET config files for ET: Legacy?](#can-i-use-my-et-config-files-for-et-legacy)
-  * [My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?](#my-fps-are-poor-compared-to-vanilla-et-what-do-i-do)
+  * [My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?](#my-fps-are-poor-compared-to-wolfenstein-enemy-territory-what-do-i-do)
 * [Troubleshooting](#troubleshooting)
   * [General issues](#general-issues)
   * [Windows issues](#windows-issues)
