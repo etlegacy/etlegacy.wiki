@@ -12,7 +12,7 @@
   * [Can I have multiple installations in parallel?](#can-i-have-multiple-installations-in-parallel)
 * [Setting up](#setting-up)
   * [Can I use my ET config files for ET: Legacy?](#can-i-use-my-et-config-files-for-et-legacy)
-  * [My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?](#my-fps-are-poor-compared-to-wolfenstein-enemy-territory-what-do-i-do)
+  * [My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?](#my-fps-are-poor-compared-to-vanilla-et-what-do-i-do)
 * [Troubleshooting](#troubleshooting)
   * [General issues](#general-issues)
   * [Windows issues](#windows-issues)
@@ -155,7 +155,7 @@ Note however that all ET: Legacy installations will share the same `fs_homepath`
 
 **No**. This is likely to produce unwanted side effects, as many cvars have been deleted, changed or added. See [[List of Cvars]]. We have constantly removed unused cvars from the code and because any cvar from your config file is processed at runtime the game does not benefit if you use config files containing more cvars definitions than required. Literally  hundreds of cvars have been removed from the original code while we have added a few.
 
-### My FPS are poor compared to vanilla ET. What do I do?
+### My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?
 
 By default ET: Legacy sets the game resolution to the used OS desktop resolution. This wasn't the default behaviour of vanilla ET and the resolution set by ET: Legacy might be higher compared to vanilla ET especially when widescreen devices are plugged in. But higher resolutions require more calculations and as result FPS may not be satisfactory anymore.
 * If you want to compare FPS (ET vs. ET: Legacy), choose the same resolution as used in vanilla ET.
