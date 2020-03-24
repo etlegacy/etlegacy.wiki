@@ -1,5 +1,3 @@
-The default **fs_homepath** has been changed to `%userprofile%\Documents\ETLegacy` (Windows) and `$HOME/.etlegacy` (Linux and Mac OS X).
-
 > ET: Legacy no longer requires the genuine `mp_bin.pk3` in the `etmain` folder.
 
 ## Introduction
@@ -31,6 +29,7 @@ Defaults on:
 
 Windows and Linux:
 
+```
 * etmain/
   * campaigncycle.cfg
   * etl_server.cfg (server/engine cfg file)
@@ -61,9 +60,11 @@ Windows and Linux:
 * INSTALL.txt
 * librenderer_opengl1_x86_64
 * librenderer_opengl2_x86_64
+```
 
 Mac OS X:
 
+```
 * ETL.app (client)
 * etlded (dedicated server)
 * etmain/
@@ -77,18 +78,20 @@ Mac OS X:
   * pak3_\<version>.pk3
 * <INSTALLED_MODS>
   * <INSTALLED_MODS_FILES>
+```
 
 ## Homepath - fs_homepath
 
 Contains all downloaded pk3, log, config and extracted binary files.
 
 Defaults on
-* `%userprofile%\Documents\ETLegacy\` (WIndows)
+* `%userprofile%\Documents\ETLegacy\` (Windows)
 * `$HOME/.etlegacy` (Linux)
 * `~/Library/Application Support/etlegacy` (Mac OS X)
 
 ### fs_homepath content
 
+```
 * <omnibot_MAP.log>
 * etmain
   * profile/ (profile path used for etmain)
@@ -107,6 +110,7 @@ Defaults on
   * <DOWNLOADED_MOD_PK3S> (new since 2.77: mod pk3s recognized by whitelist)
 ...
 * *<DOWNLOADED_MOD_PATHES>* (other mods)
+```
 
 ## Custom maps and pk3s on servers
 
