@@ -4,11 +4,11 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 | Mod | Windows<br/>(client) | Windows<br/>(server) | Linux 32bit<br/>(client) | Linux 32bit<br/>(server) | Linux 64bit<br/>(client & server) | Mac OS X<br/>(client & server) |
 |---|---|---|---|---|---|---|
-| Legacy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅(10.9-10.15)<br/>❌10.16 |
+| Legacy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅(10.9-10.14)<br/>❌10.15 |
 | ETPro  | ❌ | ✅ | ❌ | ✅ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ |
-| ETrun | ✅ | ✅ | ✅ | ✅ | ✅ | ✅(10.9-10.15)<br/>❌10.16 |
+| ETrun | ✅ | ✅ | ✅ | ✅ | ✅ | ✅(10.9-10.14)<br/>❌10.15 |
 | Others |✅ | ✅ | ✅ | ✅ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ |
-| TC: Elite | ✅ | ❌ | ✅ | ❌ | ❌ | ❓ |
+| TC: Elite | ✅ | ❌ | ✅ | ❌ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ |
 | TC: CQB | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
 
 * **Legacy** is the default mod shipped with ET: Legacy.
