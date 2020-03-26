@@ -21,7 +21,7 @@ See also [[Libs Changelog]].
 * Fixed incorrect packets and user movements encoding due to  unstripped UTF8 commands sent to 2.60b clients from the server if legacy mod was in use.
 * Fixed 1 byte overflow with packaged messages
 * Updated libs to 
-  * cURL 7.67
+  * cURL 7.69.1
   * SDL 2.0.12
     * Fixed NUMLOCK 5 status fails
   * OpenSSL 1.1.1e
