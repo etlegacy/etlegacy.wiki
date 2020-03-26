@@ -24,12 +24,12 @@ See also [[Libs Changelog]].
   * cURL 7.67
   * SDL 2.0.12
     * Fixed NUMLOCK 5 status fails
-  * OpenSSL 1.1.1d
-  * libjpeg-turbo 2.0.3
+  * OpenSSL 1.1.1e
+  * libjpeg-turbo 2.0.4
   * libpng 1.6.37
   * libogg 1.3.4
   * LuaSQL 2.5.0
-  * SQLite 3.30.1
+  * SQLite 3.31.1
 
 #### Client
 
