@@ -2,14 +2,14 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 ## Overview
 
-| Mod | Windows<br/>(client) | Windows<br/>(server) | Linux 32bit<br/>(client) | Linux 32bit<br/>(server) | Linux 64bit<br/>(client & server) | Mac OS X<br/>(client & server) |
-|---|---|---|---|---|---|---|
-| Legacy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅(10.9-10.14)<br/>❌10.15 |
-| ETPro  | ❌ | ✅ | ❌ | ✅ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ |
-| ETrun | ✅ | ✅ | ✅ | ✅ | ✅ | ✅(10.9-10.14)<br/>❌10.15 |
-| Others |✅ | ✅ | ✅ | ✅ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ |
-| TC: Elite | ✅ | ❌ | ✅ | ❌ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ |
-| TC: CQB | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Mod | Windows | Linux 32 bit | Linux 64 bit | Mac OS X | Raspberry Pi |
+|---|---|---|---|---|---|
+| Legacy | ✅ | ✅ | ✅ | ✅(10.9-10.14)<br/>❌10.15 | ✅ |
+| ETPro  | ❌(client)<br/>✅(server) | ❌(client)<br/>✅(server) | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
+| ETrun | ✅ | ✅ | ✅ | ✅(10.9-10.14)<br/>❌10.15 | ❌ |
+| Others | ✅ | ✅ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
+| TC: Elite | ✅(client)<br/>❌(server) | ✅(client)<br/>❌(server) | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
+| TC: CQB | ✅(client)<br/>❌(server) | ✅(client)<br/>❌(server) | ❌ | ❌ | ❌ |
 
 * **Legacy** is the default mod shipped with ET: Legacy.
 * **Others** include ETPub, Jaymod, NoQuarter, Silent, N!tmod, TJMod, ETNam.
@@ -32,3 +32,7 @@ This page describes the compatibility of third party mods with ET: Legacy client
 * On Mac OS X 10.9 to 10.14, only Legacy mod is fully compatible. Other mods might or might not work. Mac OS X 10.14+ seems especially problematic with other mods.
 * Starting with Mac OS X 10.15, only 64 bit mod are compatible.
 * There is no Omni-bot available for Mac OS X. You will not be able to spawn bots.
+
+### Raspberry Pi
+
+* Compatible platforms are RPi 3B+, RPi 4B.
