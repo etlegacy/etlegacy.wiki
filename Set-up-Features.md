@@ -15,6 +15,7 @@ See also the comments in the default config files provided in the `etmain` direc
 * [etl_server.cfg](https://raw.githubusercontent.com/etlegacy/etlegacy/master/misc/etmain/etl_server.cfg)
 * [legacy.cfg](https://raw.githubusercontent.com/etlegacy/etlegacy/master/misc/etmain/legacy.cfg)
 
+Ensure values are surrounded by quotation marks.
 
 ### Heartbeat and tracking
 
