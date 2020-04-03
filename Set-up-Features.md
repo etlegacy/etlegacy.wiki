@@ -1,4 +1,4 @@
-The updated ET: Legacy client and server come with a lot of improved and new functionalities. This page provides an outline of the changes and improvements present in ET: Legacy, as well as (links to) configuration items that you may use.
+Overview of the important settings and their related cvars to set up for a server or for customizing your client.
 
 ## General information
 
@@ -6,37 +6,137 @@ ET: Legacy has new, additional or changed [[cvars|List of Cvars]] and slightly d
 
 Please check the associated pages for more information.
 
-## Engine
+## Server
 
-#### SQLite3
+### Default config
 
-There is a SQLite3 database management system built in.
+See also the comments in the default config files provided in the `etmain` directory:
+
+* [etl_server.cfg](https://raw.githubusercontent.com/etlegacy/etlegacy/master/misc/etmain/etl_server.cfg)
+* [legacy.cfg](https://raw.githubusercontent.com/etlegacy/etlegacy/master/misc/etmain/legacy.cfg)
+
+
+### Heartbeat and tracking
 
 Cvars:
-* db_status
-* db_url
+* dedicated
+* sv_advert
 
-### Client engine
+### Logging and security
 
-#### Built-in minimizer
+Cvars:
+* logfiles
+* sv_protect
+* sv_protectLog
+
+### Server side demo recording
+
+Commands:
+* demo_record
+* demo_play
+* demo_stop
+
+### Wallhack prediction
+
+Cvars:
+* sv_wh_active
+* sv_wh_bbox_horz
+* sv_wh_bbox_vert
+* sv_wh_add_xy
+* sv_wh_check_fov
+
+> The default values of the anti-wallhack bounding box (60/100) are considerably larger than the normal player bounding box values of 36 and 72 used by ET. The reason for this is that it is better to predict a player as visible when he is not than the contrary. This may give a slight advantage to wallhackers, but this should not be significant. If you change these cvars, pay attention: if set to smaller values, players may not become immediately visible when players go around corners.
+
+### Legacy mod
+Country flags
+g_countryflags
+You also need to ensure the GeopIP.dat file is into your etmain (or legacy) folder.
+
+### Luascripts
+
+Visit our [Lua scripts](https://github.com/etlegacy/lua_scripts) directory for useful scripts.
+
+Copy the Lua scripts into the Legacy mod folder. In order to set up these Lua files you have to set 2 cvars:
+
+* `lua_modules`: space-separated list of lua modules to load. Modules will be run in the order listed. Changing this cvar will cause all currently loaded modules to quit and be unloaded until maprestart/nextmap.
+* `lua_allowedModules`: if set, only lua modules with the matching `sha1` signatures listed in this cvar will be allowed to load. Changing this cvar will cause all currently loaded modules to quit and be unloaded until maprestart/nextmap.
+
+Example:
+
+    lua_modules medic-syringe-heal.lua spawn-invul-fair.lua
+
+For listen server users ONLY: Status command lua_status (see List of Commands) is only available when the server and a map are started.
+
+### Map rotations
+
+Map voting gametype 6
+g_gametype
+g_excludedMaps
+g_mapVoteFlags
+g_maxMapsVotedFor
+g_minMapAge
+g_resetXPMapCount
+
+### Omni-bot
+
+To enable bots, ensure to adjust these 2 cvars:
+
+* `omnibot_enable`
+* `omnibot_path`: points to the path of Omni-bot library. Use a relative path, or try an absolute path if the engine still can't load the Omni-bot framework
+
+Start a server:
+
+```
+./etlded +set omnibot_enable 1 +set omnibot_path "./legacy/omni-bot"
+```
+
+Ensure omni-bot is loaded by starting a server and checking for initialization messages in the console:
+
+```
+Omni-bot: Looking for ./legacy/omni-bot/omnibot_et.so, 
+Omni-bot: Found Omni-bot: ./legacy/omni-bot/omnibot_et.so, Attempting to Initialize
+Omni-bot: Omni-bot Loaded Successfully
+ET autoexec script executed. 
+Loaded Waypoints.
+Bot Initialized in 0.16 seconds.
+Omni-Bot Initialization completed in 0.17 seconds.
+```
+
+To add bots, open the console and enter:
+
+    /bot minbots -1
+    /bot maxbots 16
+
+Set the difficulty (1-6, default is 6) and move skill (1-4, default is 3):
+
+    /bot difficulty 4
+    /bot moveskill 3
+
+Enable team balancing:
+
+    /bot balanceteams 1
+
+## Client
+
+### Built-in minimizer
 
 Simply press `ALT + TAB` to minimize or maximize the game. This is much faster than Wolfenstein: Enemy Territory.
 
-#### New openGL 3.2 renderer
+### New openGL 3.2 renderer
 
 To try the new renderer, launch the client with the `+set cl_renderer opengl2` parameter. Note this is still work in progress!
 
 Use `+set cl_renderer opengl1` to revert back to the original renderer.
 
-#### Surround sound
+### Surround sound
 
 To enable surround sound, in the `Settings > System` menu, ensure the `Sound Control System` audio option is set to `OpenAL` (default is `SDL2`).
 
-#### Default fonts
+### Default fonts
 
 To change the default fonts, put your new fonts in the `etmain/fonts` (or `legacy/fonts`) folder. Ensure to rename them **ariblk.ttf** and **courbd.ttf**.
 
-#### Custom game resolution
+### Custom game resolution
 
 The cvar `r_mode -1` enables custom values. It is recommended to use the real desktop resolution with `r_mode -2`.
 
@@ -48,36 +148,3 @@ To set a custom resolution, open your console and enter:
 /r_customwidth 900
 /vid_restart
 ```
-
-### Server Engine
-
-#### Heartbeat and tracking
-
-Cvars:
-* dedicated
-* sv_advert
-
-#### Logging and security
-
-Cvars:
-* logfiles
-* sv_protect
-* sv_protectLog
-
-#### Server side demo recording
-
-Commands:
-* demo_record
-* demo_play
-* demo_stop
-
-#### Wallhack prediction
-
-Cvars:
-* sv_wh_active
-* sv_wh_bbox_horz
-* sv_wh_bbox_vert
-* sv_wh_add_xy
-* sv_wh_check_fov
-
-> The default values of the anti-wallhack bounding box (60/100) are considerably larger than the normal player bounding box values of 36 and 72 used by ET. The reason for this is that it is better to predict a player as visible when he is not than the contrary. This may give a slight advantage to wallhackers, but this should not be significant. If you change these cvars, pay attention: if set to smaller values, players may not become immediately visible when players go around corners.
