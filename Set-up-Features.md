@@ -1,5 +1,9 @@
 Overview of the important settings and their related cvars to set up for a server or for customizing your client.
 
+* [General information](#general-information)
+* [Server](#server)
+* [Client](#client)
+
 ## General information
 
 ET: Legacy has new, additional or changed [[cvars|List of Cvars]] and slightly different [[Path and File Structure]]. 
