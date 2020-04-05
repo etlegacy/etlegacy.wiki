@@ -1,3 +1,5 @@
+Frequently Asked Questions.
+
 * [General questions](#general-questions)
   * [What is ET: Legacy?](#what-is-et-legacy)
   * [What about compatibility?](#what-about-compatibility)
