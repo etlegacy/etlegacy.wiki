@@ -15,7 +15,7 @@ After receiving a response from Bethesda support saying that all decision power 
 > Under the wing of ET: Legacy the Wolfenstein: Enemy Territory community came together to continuously update a now **16 years old game**, which despite its considerable age is still home to hundreds of concurrent players a day. Thanks to the official release of the source code under GPLv3 and with the help of the still active ET community, our open source project has come a long way. Although the source code of Wolfenstein: Enemy Territory is released under a public license, the assets are still protected by the original EULA. This fact is proving to be an immense bottleneck for a game that is continuously kept alive by its still dedicated and for its age surprisingly thriving community.
 
 > **Wolfenstein: Enemy Territory, a game whose development you supervised well over a decade ago, is still active and has a highly dedicated community, which when set in perspective with other comparable titles, is a quite unique achievement. To properly honor the success of this wonderful game, we would kindly ask whether it would be possible for you to release the original assets of Wolfenstein: Enemy Territory under a license that would permit use, redistribution and modification in an open-source community project.**
-> For example CC BY 4.0 or CC BY-NC 4.0
+> For example CC BY 4.0 or CC BY-NC 4.0.
 
 > On behalf of the Enemy Territory: Legacy development team and the entire ET community, I would like to thank you for taking your time to review this matter.
 > If we can be of any further help regarding additional information to either our project or the current state of the game, please feel free to reach out to me.
@@ -67,7 +67,7 @@ Message Log:
 > Under the wing of ET: Legacy the Wolfenstein: Enemy Territory community came together to continuously update a now nearly 16 years old game, which despite its considerable age is still home to hundreds of concurrent players a day. Thanks to the official release of the source code under GPLv3 and with the help of the still active ET community, our open source project has come a long way. Although the source code of Wolfenstein: Enemy Territory is released under a public license, the assets are still protected by the original EULA. This fact is proving to be an immense bottleneck for a game that is continuously kept alive by its still dedicated and for its age surprisingly thriving community.
 
 > Wolfenstein: Enemy Territory, a game that you published well over a decade ago, is still active and has a highly dedicated community, which when set in perspective with other comparable titles, is a quite unique achievement. To properly honor the success of this wonderful game, we would kindly ask whether it would be possible for you to release the original assets of Wolfenstein: Enemy Territory under a license that would permit use, redistribution and modification in an open-source community project.
-> For example CC BY 4.0 or CC BY-NC 4.0
+> For example CC BY 4.0 or CC BY-NC 4.0.
 
 > On behalf of the Enemy Territory: Legacy development team and the entire ET community, I would like to thank you for taking your time to review this matter.
 > If we can be of any further help regarding additional information to either our project or the current state of the game, please feel free to reach out to me.
