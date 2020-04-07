@@ -52,10 +52,11 @@ Cvars:
 
 > The default values of the anti-wallhack bounding box (60/100) are considerably larger than the normal player bounding box values of 36 and 72 used by ET. The reason for this is that it is better to predict a player as visible when he is not than the contrary. This may give a slight advantage to wallhackers, but this should not be significant. If you change these cvars, pay attention: if set to smaller values, players may not become immediately visible when players go around corners.
 
-### Legacy mod
-Country flags
-g_countryflags
-You also need to ensure the GeopIP.dat file is into your etmain (or legacy) folder.
+### Country flags
+
+Ensure the `GeopIP.da`t file is into your `etmain` (or `legacy`) folder.
+
+* g_countryflags
 
 ### Luascripts
 
