@@ -16,7 +16,7 @@ Welcome to the ET:Legacy wiki!
 
 *Instructions for players who want to learn more about ET: Legacy*
 
-[[Installation]] • [[List of Cvars]] • [[List of Commands]] • [[List of Vsays]]
+[[Installation]] • [[Set up Features]] • [[List of Cvars]] • [[List of Commands]] • [[List of Vsays]]
 
 ## Server
 
