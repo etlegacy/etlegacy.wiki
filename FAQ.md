@@ -5,7 +5,7 @@ Frequently Asked Questions.
   * [What about compatibility?](#what-about-compatibility)
   * [What about security?](#what-about-security)
   * [How does Legacy compare to ETPro?](#how-does-legacy-compare-to-etpro)
-  * [Why not putting this project on Steam? This would surely revive this game!](#why-not-putting-this-project-on-steam-this-would-surely-revive-this-game)
+  * [Why not putting this project on Steam? This would surely revive this game!](#why-not-putting-this-project-on-steam--this-would-surely-revive-this-game)
   * [When will the next version be released?](#when-will-the-next-version-be-released)
 * [Installation](#installation)
   * [Original game assets](#original-game-assets)
