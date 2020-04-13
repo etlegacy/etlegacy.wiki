@@ -19,7 +19,7 @@ Frequently Asked Questions.
   * [General issues](#general-issues)
   * [Windows issues](#windows-issues)
   * [Linux issues](#linux-issues)
-  * [Mac OS X issues](#mac-os-x-issues)
+  * [macOS issues](#macos-issues)
   * [Anticheats compatibility](#anticheats-compatibility)
 
 ## General questions
@@ -52,15 +52,15 @@ The built-in Anti-Cheat of ETPro prohibits all client game version binaries exce
 
 Note the Legacy mod provided with ET: Legacy aims to be a viable and up-to-date alternative. Give it a try!
 
-#### Mac OS X is _barely_ compatible
+#### macOS is _barely_ compatible
 
-* Mac OS X is only compatible with mods that provide mac binaries, like our default Legacy mod. However, at least for Legacy, the binaries are only compatible with Mac OS X 10.9 Mavericks or better, and some newer version of Mac OS X are troublesome.
+* macOS is only compatible with mods that provide mac binaries, like our default Legacy mod. However, at least for Legacy, the binaries are only compatible with macOS 10.9 Mavericks or better, and some newer version of macOS are troublesome.
 
-* Mac OS X 10.15 Catalina dropped support for 32 bit compatibility, breaking most mods compatibility. At this time, the official ET: Legacy binaries are not compatible either.
+* macOS 10.15 Catalina dropped support for 32 bit compatibility, breaking most mods compatibility. At this time, the official ET: Legacy binaries are not compatible either.
 
-* Apple deprecated OpenGL in 2018, which will inevitably end Mac OS X support in the near future. While we could implement their Metal API, we don't have the resources to upgrade our renderer. Please consider using Bootcamp instead.
+* Apple deprecated OpenGL in 2018, which will inevitably end macOS support in the near future. While we could implement their Metal API, we don't have the resources to upgrade our renderer. Please consider using Bootcamp instead.
 
-* Omni-bot is not compatible with Mac OS X and you will therefore not be able to spawn bots on a local server.
+* Omni-bot is not compatible with macOS and you will therefore not be able to spawn bots on a local server.
 
 [[Read more|Compatible Mods]].
 
@@ -239,7 +239,7 @@ Replace `<MODE_NUMBER>` with the right resolution integer from `r_mode` but don'
 
 You are probably missing `libstdc 5`.
 
-### Mac OS X issues
+### macOS issues
 
 See [Compatibility](#what-about-compatibility) section above.
 
