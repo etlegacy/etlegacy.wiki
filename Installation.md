@@ -1,3 +1,3 @@
 * [[Windows]]
-* [[Mac OS X]]
+* [[macOS]]
 * [[Linux]]
