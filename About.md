@@ -27,7 +27,7 @@ Here is what you can expect:
 * a fast, built-in minimizer.
 * all known security fixes.
 
-While ET: Legacy is aiming to remain backwards compatible with ET 2.60b, do note there are some limitations. See [[FAQ]].
+While ET: Legacy is aiming to remain backwards compatible with ET 2.60b, do note there are some limitations. See [[FAQ]] and [[Compatible Mods]].
 
 ### Legacy mod
 
