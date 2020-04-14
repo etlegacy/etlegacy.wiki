@@ -36,5 +36,4 @@ The *Legacy mod* is the default mod shipped with ET: Legacy. It aims to:
 * add many useful features and improvements while staying close to the original gameplay
 * stay lightweight and be extensible through Lua scripts
 * an admin toolset in Lua, easily extensible
-* be a viable and up-to-date alternative to the popular ETPro mod - just plain & pure ET experience
-* be the 1st address for users installing ET: Legacy  and starting a listen server the very first time
+* be a viable and up-to-date alternative to the popular ETPro mod - Just plain and pure ET experience
