@@ -20,6 +20,10 @@ See also [[Libs Changelog]].
 * Added timestamp in dedicated console and logs
 * Fixed incorrect packets and user movements encoding due to  unstripped UTF8 commands sent to 2.60b clients from the server if legacy mod was in use.
 * Fixed 1 byte overflow with packaged messages
+* Added upstream metainfo.xml for AppStream
+* Changed Windows default installation path (to avoid potential trademark issue)
+* Added Raspberry Pi support
+* Enabled IPV6 code by default
 * Updated libs to 
   * cURL 7.69.1
   * SDL 2.0.12
@@ -54,6 +58,7 @@ See also [[Libs Changelog]].
 * Fixed window location and display used not remembered
 * Removed anachronistic r_highQualityVideo cvar
 * Fixed openal causing a crash when the file is missing
+* Fixed small and full console toggling
 
 #### Server
 
@@ -283,6 +288,20 @@ See also [[Libs Changelog]].
 * Fixed revive icon not displayed to following spectator
 * Merged all cg_bob* cvars into cg_bobbing
 * Readded syringe stats
+* Fixed small scoreboard toggle to avoid overflow with many spectators
+* Lowered adrenaline and shield powerup icon priority on HUD
+* Fixed version string cut off in /players commands
+* Fixed dumpstats file not always created on *nix
+* Fixed windowed mode set without border in UI
+* Added better ready icon
+* Fixed kicking wrong player by using robuster client num
+* Fixed shoutcaster can't differentiate spotted landmines
+* Fixed shuffle team string leftover
+* Added prestige popups filter
+* Allow reading custom huds from a local file (hud.dat)
+* Fixed item stutter while stuck in solid
+* Fixed falling sound event timing
+* Added persistent xp save for campaign
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
