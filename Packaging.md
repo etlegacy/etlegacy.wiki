@@ -84,7 +84,7 @@ All files of downloaded official release from 'legacy’ path which you did excl
 
 ### Game assets
 
-ET: Legacy is not entirely stand-alone as it still relies on the original game assets. These can't be packaged with our official release because of restriction imposed by the original EULA.
+ET: Legacy is not entirely stand-alone as it still relies on the original game assets. These can't be packaged with our official release because of restriction imposed by the original EULA. See [[FAQ]].
 
 In order to run ET: Legacy, you'll **need to copy assets** from an original Wolfenstein: Enemy Territory installation.
 
