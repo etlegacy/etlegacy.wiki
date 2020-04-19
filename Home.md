@@ -10,7 +10,7 @@ Welcome to the ET:Legacy wiki!
 
 *Building instructions, coding manuals and everything else development-related*
 
-[[Coding Conventions]] • [[How to commit Your Code]] • [[Changelog]] • [[Libs Changelog]] • [[Localization]] • [[Packaging]] • [[Releasing]]
+[[Coding Conventions]] • [[How to commit Your Code]] • [[Changelog]] • [[Libs Changelog]] • [[Localization]] • [[Packaging]]
 
 ## Client
 
