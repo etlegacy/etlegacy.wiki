@@ -23,7 +23,7 @@ Defaults on:
 * Linux: `@$HOME/etlegacy` (official binaries install path, distribution packages should use the default `/usr/lib/etlegacy` path)
 * Mac OS X: `/Applications/ET Legacy/` containing `ETL.app`
 
-**Important note:** The install path of mods is **fs_basepath**. If you want to install [[third party mods|Compatible Mods]] on your server, put the installation files of the mod into *fs_basepath* similarly to the path structure of the Legacy mod path.
+**Important:** The install path of mods is **fs_basepath**. If you want to install [[third party mods|Compatible Mods]] on your server, put the installation files of the mod into *fs_basepath* similarly to the path structure of the Legacy mod path.
 
 ### fs_basepath content
 
