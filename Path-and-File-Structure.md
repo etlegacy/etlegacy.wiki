@@ -8,7 +8,7 @@ Thus, game data are now stored:
 * in `%%userprofile%%\Documents\ETLegacy` (Windows)
 * in `$HOME/.etlegacy` (Linux and Mac OS X)
 
-**Note:** do **not** use the same *fs_homepath* for both vanilla ET and ET: Legacy.
+> **Note:** do **not** use the same *fs_homepath* for both vanilla ET and ET: Legacy.
 
 This split structure on Windows ensure:
 * an easier way to remove unwanted pk3 files that have been downloaded on random servers
@@ -23,7 +23,7 @@ Defaults on:
 * Linux: `@$HOME/etlegacy` (official binaries install path, distribution packages should use the default `/usr/lib/etlegacy` path)
 * Mac OS X: `/Applications/ET Legacy/` containing `ETL.app`
 
-**Important:** The install path of mods is **fs_basepath**. If you want to install [[third party mods|Compatible Mods]] on your server, put the installation files of the mod into *fs_basepath* similarly to the path structure of the Legacy mod path.
+> **Important:** The install path of mods is **fs_basepath**. If you want to install [[third party mods|Compatible Mods]] on your server, put the installation files of the mod into *fs_basepath* similarly to the path structure of the Legacy mod path.
 
 ### fs_basepath content
 
@@ -84,7 +84,7 @@ Mac OS X:
 
 Contains all downloaded pk3, log, config and extracted binary files.
 
-Defaults on
+Defaults on:
 * `%userprofile%\Documents\ETLegacy\` (Windows)
 * `$HOME/.etlegacy` (Linux)
 * `~/Library/Application Support/etlegacy` (Mac OS X)
