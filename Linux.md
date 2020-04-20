@@ -14,7 +14,7 @@ The Linux installer installs the whole ET: Legacy universe. It will download the
 
 You will find your `etkey`, profile folder and all downloaded files (such as custom maps and mods) in the `~/.etlegacy` directory.
 
-## Linux Archive/Binaries
+## Linux Archive
 
 The Linux archive package simply includes the ET: Legacy files.
 
