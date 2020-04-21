@@ -14,6 +14,7 @@ Frequently Asked Questions.
   * [Can I have multiple installations in parallel?](#can-i-have-multiple-installations-in-parallel)
 * [Setting up](#setting-up)
   * [Can I use my ET config files for ET: Legacy?](#can-i-use-my-et-config-files-for-et-legacy)
+  * [Why is the field of view different on Legacy mod?](#why-is-the-field-of-view-different-on-legacy-mod)
   * [My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?](#my-fps-are-poor-compared-to-wolfenstein-enemy-territory-what-do-i-do)
 * [Troubleshooting](#troubleshooting)
   * [General issues](#general-issues)
@@ -162,6 +163,12 @@ Note however that all ET: Legacy installations will share the same `fs_homepath`
 ### Can I use my ET config files for ET: Legacy?
 
 **No**. This is likely to produce unwanted side effects, as many cvars have been deleted, changed or added. See [[List of Cvars]]. We have constantly removed unused cvars from the code and because any cvar from your config file is processed at runtime the game does not benefit if you use config files containing more cvars definitions than required. Literally  hundreds of cvars have been removed from the original code while we have added a few.
+
+### Why is the field of view different on Legacy mod?
+
+On Wolfenstein: Enemy Territory, the default **cg_fov** value gives a field of view of 90 degrees on old 4:3 screens only. As widescreen resolutions were not on the market yet, these different aspect ratio never taken into account by the game and players had to use a "fake" cg_fov value of 106.27 (16:9) or 100.39 (16:10) to get a "natural" field of view of 90 degrees.
+
+On Legacy mod, the default **cg_fov** value of 90 results in a field of view of 90 degrees, regardless of the actual aspect of the screen.
 
 ### My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?
 
