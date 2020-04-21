@@ -34,4 +34,4 @@ Welcome to the ET:Legacy wiki!
 
 *Legalese and extra information*
 
-[[Credits]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html) • [[Open Letter]] • [[Branding]]
+[[Credits]] • [[History]] • [License](https://www.gnu.org/licenses/gpl-3.0.en.html) • [[Open Letter]] • [[Branding]]
