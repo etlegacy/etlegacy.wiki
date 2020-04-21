@@ -28,7 +28,7 @@ Welcome to the ET:Legacy wiki!
 
 *Information which is particularly useful for modders, mappers and other developers*
 
-[[Useful Links]] • [[Game Entities and Spawns]] • [[Game Limits]] • [[Mapping and Textures]] • [[Player models]] • [[FreeType]] • [Lua Scripting API](http://legacy-lua-api.readthedocs.io/)
+[[Useful Links]] • [[Game Entities and Spawns]] • [[Game Limits]] • [[Mapping and Textures]] • [[Player models]] • [[Weapon files]] • [[FreeType]] • [Lua Scripting API](http://legacy-lua-api.readthedocs.io/)
 
 ## Miscellaneous
 
