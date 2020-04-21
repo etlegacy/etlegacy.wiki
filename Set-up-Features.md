@@ -54,9 +54,10 @@ Cvars:
 
 ### Country flags
 
-Ensure the `GeopIP.da`t file is into your `etmain` (or `legacy`) folder.
-
+Cvar:
 * g_countryflags
+
+Ensure the `GeopIP.da`t file is into your `etmain` (or `legacy`) folder.
 
 ### Luascripts
 
@@ -75,13 +76,20 @@ For listen server users ONLY: Status command lua_status (see List of Commands) i
 
 ### Map rotations
 
-Map voting gametype 6
-g_gametype
-g_excludedMaps
-g_mapVoteFlags
-g_maxMapsVotedFor
-g_minMapAge
-g_resetXPMapCount
+#### Campaign
+
+Cvars:
+* g_gametype 4
+
+#### Map voting
+
+Cvars:
+* g_gametype 6
+* g_excludedMaps
+* g_mapVoteFlags
+* g_maxMapsVotedFor
+* g_minMapAge
+* g_resetXPMapCount
 
 ### Omni-bot
 
