@@ -11,11 +11,13 @@ ET: Legacy is a collaborative effort done in an open, transparent and friendly m
 * Konrad 'morsik' Moson - Infrastructure management
 * Jan 'Radegast' Simek - Project founder, semi-retired
 * Rafal 'RaFal' Pawlak - Almighty Developer
+* Ryven - Almighty Developer
 * Sauli 'Saukko' V. - Quality Assurance
 * 'Spyhawk' - Almighty Developer
 * Are 'Thunder' Kristiansen - 3D artist & Shaders
 * Timo 'Timothy' S. - Administration Suite
 * 'WuTangH' - 3D artist
+* 'Zecklar' - Build infrastructure
 
 ## Hall of fame
 
@@ -79,7 +81,6 @@ Advices, Bug reports, Patches, Translations
 * illwieckz
 * ilm
 * invictus
-* isRyven
 * JenkinS
 * Jonathan Gray
 * Kate
@@ -127,4 +128,3 @@ Advices, Bug reports, Patches, Translations
 * yfcz
 * Zer0
 * Zack 'zturtleman' Middleton
-* Zecklar
