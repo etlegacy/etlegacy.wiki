@@ -24,6 +24,7 @@ See also [[Libs Changelog]].
 * Changed Windows default installation path (to avoid potential trademark issue)
 * Added Raspberry Pi support
 * Enabled IPV6 code by default
+* Optimized DirToByte function conversion
 * Updated libs to 
   * cURL 7.69.1
   * SDL 2.0.12
@@ -302,6 +303,7 @@ See also [[Libs Changelog]].
 * Fixed item stutter while stuck in solid
 * Fixed falling sound event timing
 * Added persistent xp save for campaign
+* Fixed "give health" cmd with negative amount wasn't using damage function
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
