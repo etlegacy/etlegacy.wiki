@@ -303,7 +303,12 @@ See also [[Libs Changelog]].
 * Fixed item stutter while stuck in solid
 * Fixed falling sound event timing
 * Added persistent xp save for campaign
+* Fixed g_voiceChatAllowed spam check time period
+* Added cointoss callvote
+* Added arty command map target display visible to entire team
+* Added GUID format check
 * Fixed "give health" cmd with negative amount wasn't using damage function
+* Fixed total servers count in browser
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
