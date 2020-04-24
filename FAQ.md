@@ -15,6 +15,7 @@ Frequently Asked Questions.
 * [Setting up](#setting-up)
   * [Can I use my ET config files for ET: Legacy?](#can-i-use-my-et-config-files-for-et-legacy)
   * [Why is the field of view different on Legacy mod?](#why-is-the-field-of-view-different-on-legacy-mod)
+  * [Why can't the particles effect be disabled on Legacy mod?](#why-cant-the-particles-effect-be-disabled-on-legacy-mod)
   * [My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?](#my-fps-are-poor-compared-to-wolfenstein-enemy-territory-what-do-i-do)
 * [Troubleshooting](#troubleshooting)
   * [General issues](#general-issues)
@@ -169,6 +170,10 @@ Note however that all ET: Legacy installations will share the same `fs_homepath`
 On Wolfenstein: Enemy Territory, the default **cg_fov** of 90 value gives a horizontal field of view of 90 degrees on old 4:3 screens only. As widescreen resolutions were not on the market yet, different aspect ratios were never taken into account by the game and players had to use a "fake" cg_fov value of 106.27 (16:9 screens) or 100.39 (16:10 screens) to get a "natural" horizontal field of view of 90 degrees.
 
 On Legacy mod, the default **cg_fov** value of 90 results in a horizontal field of view of 90 degrees, regardless of the actual aspect ratio of the screen.
+
+### Why can't the particles effect be disabled on Legacy mod?
+
+The particles effects (**cg_particles**) were allowed to be turned down because not all computers might have had the graphical power to display them. Some other smoke effects  were still be enabled by default for everybody because they were critical to the gameplay (f.e. covops smoke). However, it is clear that in modern days many players disable particles to have a gameplay advantage (f.e. to see better through explosions). The purpose of that cvar doesn't exist anymore, but was still used as a "basic" wallhack.
 
 ### My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?
 
