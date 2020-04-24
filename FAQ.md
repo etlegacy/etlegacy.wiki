@@ -259,7 +259,7 @@ See [Compatibility](#what-about-compatibility) section above.
 
 #### silEnT
 
-Newer silEnT mod whitelists official ET: Legacy releases. If you connect to a silEnT mod server with a client compiled from source, then the admins may tell you that they get a lot of warnings about your client.
+Newer silEnT mod whitelists only old official ET: Legacy releases. If you connect to a silEnT mod server with the latest ET: Legacy client or a client compiled from source, then the admins may tell you that they get a lot of warnings about your client.
 
 #### Nitmod (NxAC)
 
