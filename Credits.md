@@ -94,6 +94,7 @@ Advices, Bug reports, Patches, Translations
 * lonkamikaze
 * lottin
 * Lul3k
+* madsboddum
 * MAN-AT-ARMS
 * Mateos
 * Mathieu Olivier
