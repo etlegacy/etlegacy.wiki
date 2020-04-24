@@ -309,6 +309,7 @@ See also [[Libs Changelog]].
 * Added GUID format check
 * Fixed "give health" cmd with negative amount wasn't using damage function
 * Fixed total servers count in browser
+* Removed cg_wolfparticles cvar
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
