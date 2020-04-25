@@ -19,7 +19,7 @@ ET: Legacy is a collaborative effort done in an open, transparent and friendly m
 * 'WuTangH' - 3D artist
 * 'Zecklar' - Build infrastructure
 
-## Hall of fame
+## Hall of Fame
 
 Many thanks to Splash Damage for their release of the source code, ioWolfET & raedwulf-et (especially Ralph Eastwood) for our code base and ioQuake3 for their inspirations.
 
