@@ -310,6 +310,8 @@ See also [[Libs Changelog]].
 * Fixed "give health" cmd with negative amount wasn't using damage function
 * Fixed total servers count in browser
 * Removed cg_wolfparticles cvar
+* Fixed axis uniform skin for first person view luger and m1 garand weapons models
+* Fixed undercover axis uniform for first person view weapons models
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
