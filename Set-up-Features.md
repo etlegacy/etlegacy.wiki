@@ -12,6 +12,12 @@ Please check the associated pages for more information.
 
 ## Server
 
+To start a server with default config:
+
+```
+./etlded +exec etl_server.cfg +set omnibot_enable 1 +set omnibot_path "./legacy/omni-bot" 
+```
+
 ### Default config
 
 See also the comments in the default config files provided in the `etmain` directory:
