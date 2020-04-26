@@ -57,7 +57,7 @@ Cvars:
 Cvar:
 * g_countryflags
 
-Ensure the `GeopIP.da`t file is into your `etmain` (or `legacy`) folder.
+Ensure the `GeopIP.dat1 file is into your `etmain` (or `legacy`) folder.
 
 ### Luascripts
 
