@@ -312,6 +312,8 @@ See also [[Libs Changelog]].
 * Removed cg_wolfparticles cvar
 * Fixed axis uniform skin for first person view luger and m1 garand weapons models
 * Fixed undercover axis uniform for first person view weapons models
+* Added server version check for etlded
+* Removed vanilla pak1.pk3 and pak2.pk3 dependencies
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
