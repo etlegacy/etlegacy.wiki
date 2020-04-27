@@ -5,6 +5,7 @@ ET: Legacy is a collaborative effort done in an open, transparent and friendly m
 ## ET: Legacy Team
 
 * Arnaud 'Aranud' Marty, - Almighty Developer
+* Ron 'core-c' Driessen - Almighty Developer
 * Olaf 'IR4T4' R. - Almighty Developer
 * Jere 'Jacker' S. - Almighty Developer
 * Cedric 'Kemon' E. - 2D artist & Marketing
