@@ -4,12 +4,12 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 | Mod | Windows | Linux 32 bit | Linux 64 bit | macOS | Raspberry Pi |
 |---|---|---|---|---|---|
-| Legacy | ✅ | ✅ | ✅ | ✅(10.9-10.14)<br/>❌10.15 | ✅ |
-| ETPro  | ❌(client)<br/>✅(server) | ❌(client)<br/>✅(server) | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
-| ETrun | ✅ | ✅ | ✅ | ✅(10.9-10.14)<br/>❌10.15 | ❌ |
-| Others | ✅ | ✅ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
-| TC: Elite | ✅(client)<br/>❌(server) | ✅(client)<br/>❌(server) | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
-| TC: CQB | ✅(client)<br/>❌(server) | ✅(client)<br/>❌(server) | ❌ | ❌ | ❌ |
+| Legacy | ✔ | ✔ | ✔ | ✔(10.9-10.14)<br/>❌10.15 | ✔ |
+| ETPro  | ❌(client)<br/>✔(server) | ❌(client)<br/>✔(server) | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
+| ETrun | ✔ | ✔ | ✔ | ✔(10.9-10.14)<br/>❌10.15 | ❌ |
+| Others | ✔ | ✔ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
+| TC: Elite | ✔(client)<br/>❌(server) | ✔(client)<br/>❌(server) | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
+| TC: CQB | ✔(client)<br/>❌(server) | ✔(client)<br/>❌(server) | ❌ | ❌ | ❌ |
 
 * **Legacy** is the default mod shipped with ET: Legacy.
 * **Others** include ETPub, Jaymod, NoQuarter, Silent, N!tmod, TJMod, ETNam.
