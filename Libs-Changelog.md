@@ -26,4 +26,4 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |Lua	        |Mod	|External	|5.3.5	 |✔|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/383a45f3f8af8d574e4c68b295ace3472f1b05b1)	|https://www.lua.org/
 |LuaSQL	        |Mod	|Internal	|2.5.0	 |✔|adjust [1](https://github.com/etlegacy/etlegacy/commit/1bfae65b93c0ba4879da7a6558372f32660299c5)	|https://github.com/keplerproject/luasql
 |Omni-bot	|Mod	|External	|0.86	 |✔|adjust [1](https://github.com/etlegacy/etlegacy/commit/6fe16c61a8af521734b0e781deeb2f504bf0e710)	|http://omni-bot.invisionzone.com/ https://github.com/jswigart/omni-bot (stable) https://app.assembla.com/spaces/omnibot
-|WolfAdmin	|Mod	|External	|1.2.1	 |⚠|rebase etlegacy fork (Legacy branch)	|https://github.com/timosmit/wolfadmin https://github.com/etlegacy/wolfadmin
+|WolfAdmin	|Mod	|External	|1.2.1	 |✔|rebase etlegacy fork (Legacy branch)	|https://github.com/timosmit/wolfadmin https://github.com/etlegacy/wolfadmin
