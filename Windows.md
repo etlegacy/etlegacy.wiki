@@ -22,3 +22,7 @@ In order to run ET: Legacy, you'll need to copy assets from an original Wolfenst
 Download them legally and for free from the [official Splash Damage website](https://www.splashdamage.com/games/wolfenstein-enemy-territory/).
 
 * Copy the **pak0.pk3**, **pak1.pk3** and **pak2.pk3** files to `etmain` in the directory you previously created.
+
+## Troubleshooting
+
+See [[FAQ|FAQ#troubleshooting]].
