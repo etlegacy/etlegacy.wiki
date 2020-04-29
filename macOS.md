@@ -35,7 +35,7 @@ Download them legally and for free from the [official Splash Damage website](htt
 
 MacOS won't allow running apps that haven't been signed by Apple's Developer Program.
 
-Open the etl.app by `CTRL + click` using _Open_, then click on _Open. This whitelists the app and it can be started by a normal double click.
+Open the etl.app by `CTRL + click` using _Open_, then click on _Open_. This whitelists the app and it can be started by a normal double click.
 
 ### FS_InitFilesystem: Original game data files not found. [...] /private/var/folders/...
 
