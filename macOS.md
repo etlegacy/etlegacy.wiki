@@ -51,4 +51,4 @@ As no success message will appear, you can close the terminal again. The app is 
 
 ### Other issues
 
-See [[FAQ#macos-issues]].
+See [[FAQ|FAQ#macos-issues]].
