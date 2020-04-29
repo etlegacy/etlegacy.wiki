@@ -48,3 +48,7 @@ cd /Applications/ && xattr -dr com.apple.quarantine ET\ Legacy/
 ```
 
 As no success message will appear, you can close the terminal again. The app is now allowed to use its known file structure and thus, finding the correct game data. You can start the game without further interruptions.
+
+### Other issues
+
+See [[FAQ#macos-issues]].
