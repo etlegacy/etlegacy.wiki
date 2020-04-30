@@ -7,6 +7,7 @@ See also [[Libs Changelog]].
 ## 2.77 Capture the city! (work in progress)
 
 *This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.1*
+*Legacy mod is now shipped in a unique pk3*
 
 ### Engine
 
@@ -307,13 +308,17 @@ See also [[Libs Changelog]].
 * Added cointoss callvote
 * Added arty command map target display visible to entire team
 * Added GUID format check
-* Fixed "give health" cmd with negative amount wasn't using damage function
 * Fixed total servers count in browser
+* Fixed inconsistencies between regular and small scoreboard
+* Fixed "give health" cmd with negative amount wasn't using damage function
 * Removed cg_wolfparticles cvar
 * Fixed axis uniform skin for first person view luger and m1 garand weapons models
 * Fixed undercover axis uniform for first person view weapons models
 * Added server version check for etlded
 * Removed vanilla pak1.pk3 and pak2.pk3 dependencies
+* Fixed uncoloured name not possible in spectator labels
+* Added fireteam icon always display
+* Fixed warmup vote ignored when countdown is too short by disabling voting during warmup
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
