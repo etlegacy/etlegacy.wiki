@@ -4,10 +4,10 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.77 Capture the city! (work in progress)
+## 2.77 (work in progress)
 
-*This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.1*
-*Legacy mod is now shipped in a unique pk3*
+> **Notes:** This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.1
+> Legacy mod is now shipped in a unique `.pk3`. The vanilla `pak1.pk3` and `pak2.pk3` are now unneeded on the server side.
 
 ### Engine
 
@@ -332,11 +332,9 @@ See also [[Libs Changelog]].
   * Added CONTENTS, SURF and MASK constants
   * Added G_LuaHook_FixedMGFire,  G_LuaHook_MountedMGFire, G_LuaHook_AAGunFire callbacks
 
-## 2.76 The enemy is weakened! (released 13/01/2019)
+## 2.76 (released 13/01/2019)
 
-We did set up a master server - feedback appreciated!
-
-*This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.0*
+> **Note:** This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.0
 
 ### Engine
 
@@ -650,7 +648,7 @@ For the logbook:
 - At start of October 2018 SGT Pepper managed RPI/ARM to fly with ET: L
 - At the end of December 2018 some very old major bugs have been fixed - this is the best ET:  LEGACY release ever!
 
-## 2.75 Learning to fly! (released 11/09/16)
+## 2.75 (released on 11/09/16)
 
 ### Engine
 
@@ -806,7 +804,7 @@ For the logbook:
 
 For the logbook: In November 2015  coverity scan defect density < 0.25 has been reached (was 0.9 at the beginning of 2014). More than 300 issues are history.
 
-## 2.74 (released)
+## 2.74 (released on Aug 20, 2015)
 
 > ET: L 2.73 wasn't published - see also 2.73
 
@@ -918,7 +916,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and various (tons of!) smaller adjustments and optimizations. Since the last release we have fixed about 150 issues reported by [coverity](http://www.coverity.com)
 
-## 2.72 (released)
+## 2.72 (released on Jan 7, 2015)
 
 ### Engine
 
@@ -953,7 +951,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... we did also fix tons of defects detected by coverity.
 
-## 2.71a (released)
+## 2.71a (released on Dec 21, 2014)
 
 ### Engine
 
@@ -1084,7 +1082,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and various smaller adjustments and optimizations.
 
-## 2.71 rc 4 (released)
+## 2.71 rc 4 (released on Jul 6, 2014)
 
 > The default fs_homepath value has been changed in RC4!
 
@@ -1231,9 +1229,9 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and various smaller adjustments. We have a new logo!
 
-## 2.71 rc 3 (released)
+## 2.71 rc 3 (released on Oct 19, 2013)
 
-Note: ET: L 2.71 rc 2 wasn't published - see also 2.71 rc2
+> Note: ET: L 2.71 rc 2 wasn't published - see also 2.71 rc2
 
 ### Engine
 
@@ -1377,7 +1375,7 @@ Note: ET: L 2.71 rc 2 wasn't published - see also 2.71 rc2
 
 ... and again more clean up in engine and mod.
 
-## 2.71 rc 1 (released)
+## 2.71 rc 1 (released on Feb 25, 2013)
 
 ### Engine
 
