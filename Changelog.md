@@ -7,7 +7,10 @@ See also [[Libs Changelog]].
 ## 2.77 (work in progress)
 
 > **Notes:** This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.1
-> Legacy mod is now shipped in a unique `.pk3`. The vanilla `pak1.pk3` and `pak2.pk3` are now unneeded on the server side.
+
+> Legacy mod is now shipped in a unique `.pk3`.
+
+> The vanilla `pak1.pk3` and `pak2.pk3` are now unneeded on the server side.
 
 ### Engine
 
@@ -317,7 +320,7 @@ See also [[Libs Changelog]].
 * Added server version check for etlded
 * Removed vanilla pak1.pk3 and pak2.pk3 dependencies
 * Fixed uncoloured name not possible in spectator labels
-* Added fireteam icon always display
+* Added fireteam icon always displayed
 * Fixed warmup vote ignored when countdown is too short by disabling voting during warmup
 
 * Lua
