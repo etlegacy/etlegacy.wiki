@@ -11,47 +11,49 @@
 	weaponDef {
 		// This basically fills out weaponInfo_t
 		client {
-			standModel          ""
-			droppedAnglesHack
-			pickupModel         ""
-			pickupSound         ""
-			weaponConfig        ""
-			handsModel          ""
-			flashDlightColor    R G B
-			flashSound          "" *OR* X ""
-			flashEchoSound      "" *OR* X ""
-			lastShotSound       "" *OR* X ""
-			readySound          ""
-			firingSound         ""
-			overheatSound       ""
-			reloadSound         ""
-			reloadFastSound     ""
-			spinupSound         ""
-			spindownSound       ""
-			switchSound         ""
-			noAmmoSound         ""
-			weaponIcon          ""
-			weaponIconScale     X
-			weaponSelectedIcon  ""
-			weaponCardIcon      ""
-			weaponCardScale     X Y
-			weaponCardPointS    X Y
-			weaponCardPointT    X Y
-			missileModel        ""
-			missileSound        ""
-			missileFallSound    "" *OR* X ""
+			standModel            ""
+			droppedAnglesHack     
+			pickupModel           ""
+			pickupSound           ""
+			weaponConfig          ""
+			handsModel            ""
+			flashDlightColor      R G B
+			flashSound            "" *OR* X ""
+			flashEchoSound        "" *OR* X ""
+			lastShotSound         "" *OR* X ""
+			readySound            ""
+			firingSound           ""
+			overheatSound         ""
+			reloadSound           ""
+			reloadFastSound       ""
+			spinupSound           ""
+			spindownSound         ""
+			switchSound           ""
+			noAmmoSound           ""
+			weaponIcon            ""
+			weaponIconScale       X
+			weaponSelectedIcon    ""
+			weaponSimpleIcon	  ""
+			weaponSimpleIconScale X Y
+			weaponCardIcon        ""
+			weaponCardScale       X Y
+			weaponCardPointS      X Y
+			weaponCardPointT      X Y
+			missileModel          ""
+			missileSound          ""
+			missileFallSound      "" *OR* X ""
 			missileBounceSound {
-				    default "" *OR* X ""
-					far     "" *OR* X ""
-                    wood    "" *OR* X ""
-                    metal   "" *OR* X ""
-                    roof    "" *OR* X ""
-					gravel  "" *OR* X ""
-                    glass   "" *OR* X ""
-					snow    "" *OR* X ""
-                    water   "" *OR* X ""
-                    flash   "" *OR* X ""
-                    carpet  "" *OR* X ""
+				default "" *OR* X ""
+				far     "" *OR* X ""
+				wood    "" *OR* X ""
+				metal   "" *OR* X ""
+				roof    "" *OR* X ""
+				gravel  "" *OR* X ""
+				glass   "" *OR* X ""
+				snow    "" *OR* X ""
+				water   "" *OR* X ""
+				flash   "" *OR* X ""
+				carpet  "" *OR* X ""
 			}
 			missileTrailFunc    ""
 			missileDlight       X Y Z
@@ -59,20 +61,20 @@
 			ejectBrassFunc      ""
 			ejectBrassOffset    X Y Z
 			fireRecoil          P Y R
-			adjustLean       P Y R
+			adjustLean          P Y R
 			modModel            X ""
 			impactSound {
-				    default "" *OR* X ""
-					far     "" *OR* X ""
-                    wood    "" *OR* X ""
-                    metal   "" *OR* X ""
-                    roof    "" *OR* X ""
-					gravel  "" *OR* X ""
-                    glass   "" *OR* X ""
-					snow    "" *OR* X ""
-                    water   "" *OR* X ""
-                    flash   "" *OR* X ""
-                    carpet  "" *OR* X ""
+				default "" *OR* X ""
+				far     "" *OR* X ""
+				wood    "" *OR* X ""
+				metal   "" *OR* X ""
+				roof    "" *OR* X ""
+				gravel  "" *OR* X ""
+				glass   "" *OR* X ""
+				snow    "" *OR* X ""
+				water   "" *OR* X ""
+				flash   "" *OR* X ""
+				carpet  "" *OR* X ""
 			}
 			impactMark {
 				default ""
@@ -85,7 +87,7 @@
 				snow    ""
 				water   ""
 				flesh   ""
-                carpet ""
+				carpet ""
 			}
 			firstPerson {
 				model       ""
@@ -375,6 +377,28 @@
 | *Description* | Highlight selected weapon icon used in HUD |
 | *Input Parameters* | Path to image file (*.tga) |
 | *Parameters type* | @String@ |
+| *Scope* | weaponDef -client |
+
+----
+
+### *weaponSimpleIcon* <img src="https://i.imgur.com/T11StpW.png" width=30px>
+
+|||
+| ---------------- | ---------------- |
+| *Description* | Simple weapon icon used to replace model weapon for pickup with "cg_simpleIcon 1" |
+| *Input Parameters* | Path to image file (*.tga) |
+| *Parameters type* | @String@ |
+| *Scope* | weaponDef -client |
+
+----
+
+### *weaponSimpleIconScale* <img src="https://i.imgur.com/T11StpW.png" width=30px>
+
+|||
+| ---------------- | ---------------- |
+| *Description* | Simple weapon icon scale |
+| *Input Parameters* | Width and height values x y |
+| *Parameters type* | @Float Vector 2 (x, y) @ |
 | *Scope* | weaponDef -client |
 
 ----
