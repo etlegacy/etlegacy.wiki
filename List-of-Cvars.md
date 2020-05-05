@@ -1,0 +1,1 @@
+See the [online reference](https://etlegacy.readthedocs.io/en/latest/cvars.html).
