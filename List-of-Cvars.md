@@ -3713,3 +3713,1004 @@ h### *cg_popupStayTime* <img src="https://i.imgur.com/T11StpW.png" width=30px>
 | ---------------- |
 | *Default:* | *Possible values:* |
 | Description needed. |
+
+----
+
+### *r_buildScript*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_cache*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_cacheGathering*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_cacheModels*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_cacheShaders*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_clampToEdge*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_clear*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_colorbits*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_colorMipLevels*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_customaspect*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_customheight*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_customwidth*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_debugLight*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_debugSort*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_debugSurface*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_depthbits*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_detailTextures*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_directedScale*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_displayRefresh*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_dlightBacks*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_drawBuffer*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_drawentities*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_drawfoliage*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_drawSun*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_drawworld*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_dynamiclight*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ext_ATI_pntriangles*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ext_compiled_vertex_array*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ext_compressed_textures*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ext_gamma_control*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ext_multitexture*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ext_NV_fog_dist*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ext_texture_env_add*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ext_texture_filter_anisotropic*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_facePlaneCull*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_fastsky*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_finish*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_flareFade*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_flares*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_flareSize*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_fullscreen*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_gamma*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_glDriver*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_glIgnoreWicked3D*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_highQualityVideo*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ignore*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ignoreFastPath*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ignoreGLErrors*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_ignorehwgamma*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_inGameVideo*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_intensity*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_lightmap*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_lockpvs*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_lodbias*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_lodCurveError*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_lodscale*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_logFile*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_mapOverBrightBits*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_maxpolys*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_maxpolyverts*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_measureOverdraw*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_mode*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_nobind*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_nocull*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_nocurves*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_noportals*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_norefresh*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_normallength*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_novis*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_nv_fogdist_mode*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_offsetFactor*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_offsetUnits*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_oldMode*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_overBrightBits*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_picmip*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_portalOnly*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_portalsky*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_primitives*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_printShaders*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_railCoreWidth*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_railSegmentLength*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_railWidth*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_rmse*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_roundImagesDown*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_saveFontData*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_shadows*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_showcluster*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_showImages*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_shownormals*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_showmodelbounds*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_showsky*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_showSmp*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_showtris*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_simpleMipMaps*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_singleShader*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_skipBackEnd*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_smp*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_speeds*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_stencilbits*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_stereo*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_subdivisions*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_swapInterval*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_textureAnisotropy*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_texturebits*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_textureMode*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_trisColor*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_uiFullScreen*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_verbose*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_wolffog*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_zfar*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
+
+### *r_znear*
+
+||
+| ---------------- |
+| *Default:* | *Possible values:* |
+| Description needed. |
+
+----
