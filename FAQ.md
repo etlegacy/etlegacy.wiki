@@ -163,7 +163,7 @@ Note however that all ET: Legacy installations will share the same `fs_homepath`
 
 ### Can I use my ET config files for ET: Legacy?
 
-**No**. This is likely to produce unwanted side effects, as many cvars have been deleted, changed or added. See [[List of Cvars]]. We have constantly removed unused cvars from the code and because any cvar from your config file is processed at runtime the game does not benefit if you use config files containing more cvars definitions than required. Literally  hundreds of cvars have been removed from the original code while we have added a few.
+**No**. This is likely to produce unwanted side effects, as many cvars have been deleted, changed or added. See [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html). We have constantly removed unused cvars from the code and because any cvar from your config file is processed at runtime the game does not benefit if you use config files containing more cvars definitions than required. Literally  hundreds of cvars have been removed from the original code while we have added a few.
 
 ### Why is the field of view different on Legacy mod?
 
