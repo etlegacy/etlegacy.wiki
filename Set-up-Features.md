@@ -6,7 +6,7 @@ Overview of the important settings and their related cvars to set up for a serve
 
 ## General information
 
-ET: Legacy has new, additional or changed [[cvars|List of Cvars]] and slightly different [[Path and File Structure]]. 
+ET: Legacy has new, additional or changed [cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) and slightly different [[Path and File Structure]]. 
 
 Please check the associated pages for more information.
 
