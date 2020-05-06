@@ -16,13 +16,13 @@ Welcome to the ET:Legacy wiki!
 
 *Instructions for players who want to learn more about ET: Legacy*
 
-[[Installation]] • [[Set up Features|Set up Features#client]] • [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) • [[List of Commands]] • [[List of Vsays]]
+[[Installation]] • [[Set up Features|Set up Features#client]] • [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) • [List of Commands](https://etlegacy.readthedocs.io/en/latest/commands.html) • [[List of Vsays]]
 
 ## Server
 
 *Instructions for server owners who want to run their server with ET: Legacy*
 
-[[Installation]] • [[Set up Features|Set up Features#server]] • [[Updating Servers]] • [Lua Admin Suite](https://dev.timosmit.com/wolfadmin/) • [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) • [[List of Commands]] • [List of Lua Scripts](https://github.com/etlegacy/lua_scripts)
+[[Installation]] • [[Set up Features|Set up Features#server]] • [[Updating Servers]] • [Lua Admin Suite](https://dev.timosmit.com/wolfadmin/) • [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) • [List of Commands](https://etlegacy.readthedocs.io/en/latest/commands.html) • [List of Lua Scripts](https://github.com/etlegacy/lua_scripts)
 
 ## Resources
 
