@@ -142,12 +142,6 @@ Enable team balancing:
 
 Simply press `ALT + TAB` to minimize or maximize the game. This is much faster than Wolfenstein: Enemy Territory.
 
-### New openGL 3.2 renderer
-
-To try the new renderer, launch the client with the `+set cl_renderer opengl2` parameter. Note this is still work in progress!
-
-Use `+set cl_renderer opengl1` to revert back to the original renderer.
-
 ### Surround sound
 
 To enable surround sound, in the `Settings > System` menu, ensure the `Sound Control System` audio option is set to `OpenAL` (default is `SDL2`).
@@ -168,3 +162,11 @@ To set a custom resolution, open your console and enter:
 /r_customwidth 900
 /vid_restart
 ```
+
+### New openGL 3.2 renderer
+
+> **Note:** This is still work in progress!
+
+To try the new renderer, launch the client with the `+set cl_renderer opengl2` parameter.
+
+Use `+set cl_renderer opengl1` to revert back to the original renderer.
