@@ -11,4 +11,4 @@ How to update an existing Enemy Territory dedicated server to ET: Legacy dedicat
 
 > **Note:** Don't use the same path for `fs_homepath` and `fs_basepath`.
 
-Some cvars might need to be adjusted. Please refer to [[List of Cvars]] and the [[FAQ]].
+Some cvars might need to be adjusted. Please refer to [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) and the [[FAQ]].
