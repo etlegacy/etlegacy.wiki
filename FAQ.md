@@ -173,7 +173,7 @@ On Legacy mod, the default **cg_fov** value of 90 results in a horizontal field 
 
 ### Why can't the particles effect be disabled on Legacy mod?
 
-The particles effects (**cg_wolfparticles**) were allowed to be turned down because not all computers might have had the graphical power to display them. Some other smoke effects  were still be enabled by default for everybody because they were critical to the gameplay (f.e. covops smoke). However, it is clear that in modern days many players disable particles to have a gameplay advantage (f.e. to see better through explosions). The purpose of that cvar doesn't exist anymore, but was still used as a "basic" wallhack.
+The particles effects (**cg_wolfparticles**) were allowed to be turned down because not all computers might have had the graphical power to display them. Some other smoke effects  were still enabled by default for everybody because they were critical to the gameplay (f.e. covops smoke). However, it is clear that in modern days many players disable particles to have a gameplay advantage (f.e. to see better through explosions). The purpose of that cvar doesn't exist anymore, but was still used as a "basic" wallhack.
 
 ### My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?
 
