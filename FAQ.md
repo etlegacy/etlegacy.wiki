@@ -250,7 +250,7 @@ SDL might not detect a valid graphical mode automatically. Start ET: Legacy with
 ./etl +set r_fullscreen 1 +set r_mode <MODE_NUMBER>
 ```
 
-Replace `<MODE_NUMBER>` with the right resolution integer from `r_mode` but don't use `r_mode -2`. See [[List of Cvars]].
+Replace `<MODE_NUMBER>` with the right resolution integer from `r_mode` but don't use `r_mode -2`.
 
 #### I can't connect to True Combat: Elite servers on linux
 
