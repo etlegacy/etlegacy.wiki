@@ -258,7 +258,17 @@ You are probably missing `libstdc 5`.
 
 ### macOS issues
 
+#### Compatibility
+
 See [Compatibility](#what-about-compatibility) section above.
+
+#### etl.app can't be opened because it is from an unidentified developer
+
+See [[macOS|macOS#troubleshooting]].
+
+#### FS_InitFilesystem: Original game data files not found. [...] /private/var/folders/...
+
+See [[macOS|macOS#troubleshooting]].
 
 ### Anticheats compatibility
 
