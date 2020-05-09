@@ -1,5 +1,5 @@
 * [[About]]
 * [[FAQ]]
 * [[Installation]]
-* [Download](https://www.etlegacy.com/download)
 * [[Changelog]]
+* [Contributing](https://github.com/etlegacy/etlegacy/blob/master/CONTRIBUTING.md)
