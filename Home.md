@@ -4,7 +4,7 @@ Welcome to the ET:Legacy wiki!
 
 *Everything you need to know about ET: Legacy*
 
-[[About]] • [[FAQ]] • [[Path and File Structure]] • [[Compatible Mods]]
+[[About]] • [[FAQ]] • [Download](https://www.etlegacy.com/download) • [[Path and File Structure]] • [[Compatible Mods]]
 
 ## Development
 
