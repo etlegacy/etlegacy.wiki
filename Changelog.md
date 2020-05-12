@@ -322,6 +322,7 @@ See also [[Libs Changelog]].
 * Fixed uncoloured name not possible in spectator labels
 * Added fireteam icon always displayed
 * Fixed warmup vote ignored when countdown is too short by disabling voting during warmup
+* Fixed revive icon displayed when followed player is not medic
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
