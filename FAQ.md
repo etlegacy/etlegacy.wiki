@@ -97,15 +97,19 @@ You can find all changes in our [[Changelog]]. If you are aware of a security re
 
 The default Legacy mod provided with ET: Legacy aims to be a viable and up-to-date alternative to ETPro. It isn't a carbon copy, but does integrate all useful features for competitive games, along side other modern features for a more user-friendly experience.
 
+#### Improvements
+
+Some issues that were left unfixed for many years have slowly become part of the game mechanics over time, but we are still striving to fix these bugs when it makes sense. Some examples include:
+
+* **Visible leaning:** it is not possible anymore to simply wait around a corner while being completely invisible.
+
+#### Shortcoming
+
 In comparison with ETPro, Legacy currently lacks the following:
 
-#### ETTV support
+* **ETTV support** : ETTV is unfortunately not open source. Therefore, we would have to rebuild its functionality from scratch. There are plans for a similar ETLTV feature, however, due to other priorities and most of all Twitch, it hasn't been fully implemented yet.
 
-ETTV is unfortunately not open source. Therefore, we would have to rebuild its functionality from scratch. There are plans for a similar ETLTV feature, however, due to other priorities and most of all Twitch, it hasn't been fully implemented yet.
-
-#### Anti-Cheat system
-
-The open source nature of ET: Legacy makes it practicably impossible to implement a traditional Anti-Cheat (which can be bypassed anyway). We however implemented the Anti-Wallhack feature by Laszlo Menczel for the Q3 engine. We are also shipping a Lua based server administration module by default to help manual administrative work.
+* **Anti-Cheat system**: The open source nature of ET: Legacy makes it practicably impossible to implement a traditional Anti-Cheat (which can be bypassed anyway). We however implemented the Anti-Wallhack feature by Laszlo Menczel for the Q3 engine. We are also shipping a Lua based server administration module by default to help manual administrative work.
 
 ### Why not putting this project on Steam?  This would surely revive this game!
 
