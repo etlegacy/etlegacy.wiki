@@ -99,7 +99,7 @@ The default Legacy mod provided with ET: Legacy aims to be a viable and up-to-da
 
 #### Improvements
 
-Some issues that were left unfixed for many years have slowly become part of the game mechanics over time, but we are still striving to fix these bugs when it makes sense. Some examples include:
+Along countless bug fixes, some other issues that were left unfixed for many years have slowly become part of the game mechanics over time, but we are still striving to fix these bugs when it makes sense. Such examples include:
 
 * **Visible leaning:** it is not possible anymore to simply wait around a corner while being completely invisible.
 
