@@ -323,6 +323,7 @@ See also [[Libs Changelog]].
 * Added fireteam icon always displayed
 * Fixed warmup vote ignored when countdown is too short by disabling voting during warmup
 * Fixed revive icon displayed when followed player is not medic
+* Fixed ammo count when dropping ticking grenade when killed then revived
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
