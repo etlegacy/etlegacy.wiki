@@ -10,7 +10,7 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |:-:|:-:|:-:|:-:|:-:|:-:|---|
 |cURL	        |Engine	|External	|7.68.0	 |❌(msvc)|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/aec78b159aa16a8162001e8331efaec808a2e807)	|https://curl.haxx.se/
 |OpenSSL	|Engine	|External (Optional)	|1.1.1e	 |⚠|adjust [1](f2ed71aca3105ad8679472ffd70b865424abae0d)	|https://www.openssl.org/
-|FreeType2	|Engine	|External	|2.10.1	 |✔|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/36ae3e5fec80cdc238586d11253c3c5064285b59)	|https://www.freetype.org/
+|FreeType2	|Engine	|External	|2.10.1	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/36ae3e5fec80cdc238586d11253c3c5064285b59)	|https://www.freetype.org/
 |GLEW	        |Engine	|External	|2.1.0		|✔||http://glew.sourceforge.net/
 |SDL2	        |Engine	|External	|2.0.12		|✔||https://www.libsdl.org/
 |ZLib	        |Engine	|External	|1.2.11		|✔||http://www.zlib.net/
