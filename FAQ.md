@@ -52,7 +52,9 @@ There are, however, some limitations:
 
 *ET 2.55 is not supported.*
 
-As Wolfenstein: Enemy Territory version 2.55 is not open source, we can't support this game version with all necessary fixes of security exploits, only the latest 2.60b version is supported. There are good reasons as to why the official game download and the official source are only available as 2.60b: 2.55 clients are outdated, bugged and insecure! Like Splash Damage and Id Software, we do not recommend their use!
+As Wolfenstein: Enemy Territory version 2.55 is not open source, we can't support this game version with all necessary fixes of security exploits. Only the latest 2.60b version is supported.
+
+There are good reasons as to why the official game download and the official source are only available as 2.60b: 2.55 clients are outdated, bugged and insecure! Like Splash Damage and Id Software, we do not recommend their use!
 
 #### PunkBuster
 
