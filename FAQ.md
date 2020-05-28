@@ -3,6 +3,11 @@ Frequently Asked Questions.
 * [General questions](#general-questions)
   * [What is ET: Legacy?](#what-is-et-legacy)
   * [What about compatibility?](#what-about-compatibility)
+    * [ET 2.55](#et-255)
+    * [PunkBuster](#punkbuster)
+    * [ETPro mod](#etpro-mod)
+    * [macOS](#macos)
+    * [Linux 64 bit](#linux-64-bit)
   * [What about security?](#what-about-security)
   * [How does Legacy compare to ETPro?](#how-does-legacy-compare-to-etpro)
   * [Why not putting this project on Steam? This would surely revive this game!](#why-not-putting-this-project-on-steam--this-would-surely-revive-this-game)
@@ -43,23 +48,31 @@ ET: Legacy is aiming to remain backwards **compatible with ET 2.60b** servers an
 
 There are, however, some limitations:
 
-#### ET 2.55 is not supported
+#### ET 2.55
 
-As Wolfenstein: Enemy Territory 2.55 is not open source, we can't support this game version with all necessary fixes of security exploits. There are good reasons as to why the official game download and the official source are only available as 2.60b: 2.55 clients are outdated, bugged and insecure! Like Splash Damage and id Software, we do not recommend their use!
+*ET 2.55 is not supported.*
 
-#### PunkBuster is not supported
+As Wolfenstein: Enemy Territory version 2.55 is not open source, we can't support this game version with all necessary fixes of security exploits, only the latest 2.60b version is supported. There are good reasons as to why the official game download and the official source are only available as 2.60b: 2.55 clients are outdated, bugged and insecure! Like Splash Damage and Id Software, we do not recommend their use!
+
+#### PunkBuster
+
+*PunkBuster is not supported.*
 
 Before the GPL release, the PunkBuster code parts of Wolfenstein: Enemy Territory were stripped from the source code. Therefore, ET: Legacy does not and will never be able to work on servers where PunkBuster is enabled. On the plus side however, there is no system-wide, permanently running, potentially lag inducing service installed.
 
 Note that PunkBuster support for Wolfenstein: Enemy Territory has been discontinued since 2011.
 
-#### ETPro is only compatible on the server, not the client side
+#### ETPro mod
+
+*ETPro mod is only compatible on the server, not the client side.*
 
 The built-in Anti-Cheat of ETPro prohibits all client game version binaries except ET 2.60(b) clients from connecting. As a server admin you can, however, run ETPro mod on an ET: Legacy server. Unfortunately, it is unlikely that either the ETPro source code or that a new ETPro version will be released, whitelisting ET: Legacy binaries. Therefore, it is doubtful that ET: Legacy and ETPro will ever be compatible.
 
 Note the Legacy mod provided with ET: Legacy aims to be a viable and up-to-date alternative. Give it a try!
 
-#### macOS is _barely_ compatible
+#### macOS
+
+*macOS is _barely_ compatible.*
 
 * macOS is only compatible with mods that provide mac binaries, like our default Legacy mod. However, at least for Legacy, the binaries are only compatible with macOS 10.9 Mavericks or better, and some newer version of macOS are troublesome.
 
@@ -71,7 +84,9 @@ Note the Legacy mod provided with ET: Legacy aims to be a viable and up-to-date 
 
 [[Read more|Compatible Mods]].
 
-#### Linux 64 bit is only compatible with 64 bit mods
+#### Linux 64 bit
+
+*Linux 64 bit is only compatible with 64 bit mods.*
 
 Linux 64 bit ET: Legacy clients can only connect to servers running mods providing a 64 bit version, like our default Legacy mod. 
 
