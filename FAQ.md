@@ -66,7 +66,7 @@ Note that PunkBuster support for Wolfenstein: Enemy Territory has been discontin
 
 #### ETPro mod
 
-*ETPro mod is only compatible on the server, not the client side.*
+*ETPro mod is only compatible on the server, not on the client side.*
 
 The built-in Anti-Cheat of ETPro prohibits all client game version binaries except ET 2.60(b) clients from connecting. As a server admin you can, however, run ETPro mod on an ET: Legacy server. Unfortunately, it is unlikely that either the ETPro source code or that a new ETPro version will be released, whitelisting ET: Legacy binaries. Therefore, it is doubtful that ET: Legacy and ETPro will ever be compatible.
 
