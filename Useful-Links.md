@@ -27,6 +27,7 @@
 * [Omni-Bot](http://www.omni-bot.com)
 * [Quake III code review by Fabien Sanglard](http://fabiensanglard.net/quake3/index.php)
 * [Focus on mod programming in Quake III Arena](https://q3k.org/gentoomen/Game%20Development/Programming/Focus%20on%20Mod%20Programming%20In%20Quake%20III%20Arena.pdf)
+* [The Quake III Arena Bot](https://fabiensanglard.net/fd_proxy/quake3/The-Quake-III-Arena-Bot.pdf)
 
 ## Tech
 
