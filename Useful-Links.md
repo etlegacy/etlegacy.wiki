@@ -36,10 +36,6 @@
 * [Qio Engine](http://sourceforge.net/p/qio/code/commit_browser)
 * [spearmint](https://github.com/zturtleman/spearmint)
 
-### General
-
-* [Official Wolfenstein: Enemy Territory Documentation](http://magics-territory.com/et/et_info/level_designers_reference/etdocs/)
-
 ### Network
 
 * [Server Discovery for Quake III Arena, Wolfenstein Enemy Territory and Quake 4](http://caia.swin.edu.au/reports/070730A/CAIA-TR-070730A.pdf) [PDF] 
@@ -50,6 +46,10 @@
 * [XQF source code](https://github.com/XQF/xqf)
 * [Quake 3 Smoothness Guide](https://www.mikemartin.co/gaming_guides/quake3_smoothness_guide)
 
+### Maps
+
+* [Unofficial Quake 3 Map Specs](http://www.mralligator.com/q3/)
+
 ### Models & Textures
 
 * [Q3 shader manual](http://www.heppler.com/shader/)
@@ -58,7 +58,6 @@
 * [Misfit Model 3D](http://www.misfitcode.com/misfitmodel3d/main.html) and [md3 documentation](http://www.misfitcode.com/misfitmodel3d/olh_quakemd3.html)
 * [KatsBits 3D modelling import & export scripts, tools and utilities](http://www.katsbits.com/tools/)
 * [MD3 format](https://icculus.org/homepages/phaethon/q3a/formats/md3format.html)
-* [ET: Legacy models on github by Thunder](https://github.com/thunderpwn/ET-Legacy-models/)
 * [[Player Models]]
 
 ### Hitboxes
