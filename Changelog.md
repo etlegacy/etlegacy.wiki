@@ -330,10 +330,10 @@ See also [[Libs Changelog]].
 * Fixed SR and PR rewards gained without playing time
 * Fixed broken cover ops line of sight computation
 * Fixed prepare sound announcement played too late
-* Fixed debris on epxlosion effect too large
-* Added WITHBITS and WITHOUTBITS support in cvar restrictions
-* Added dynamite chaining when in blast radius
+* Fixed debris on explosion effects too large
+* Added WITHBITS and WITHOUTBITS support in cvar restriction
 * Fixed missing defusing team in logged popup message
+* Added dynamite chaining when in blast radius
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
