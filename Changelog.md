@@ -22,23 +22,23 @@ See also [[Libs Changelog]].
 * Removed obsolete curses support
 * Ensure swap-endiness functions compile to bswap instruction
 * Added timestamp in dedicated console and logs
-* Fixed incorrect packets and user movements encoding due to  unstripped UTF8 commands sent to 2.60b clients from the server if legacy mod was in use.
+* Fixed incorrect packets and user movements encoding due to unstripped UTF8 commands sent to 2.60b clients from the server if legacy mod was in use.
 * Fixed 1 byte overflow with packaged messages
 * Added upstream metainfo.xml for AppStream
 * Changed Windows default installation path (to avoid potential trademark issue)
 * Added Raspberry Pi support
 * Enabled IPV6 code by default
-* Optimized DirToByte function conversion
 * Updated libs to 
-  * cURL 7.69.1
+  * cURL 7.68.0
   * SDL 2.0.12
     * Fixed NUMLOCK 5 status fails
-  * OpenSSL 1.1.1e
+  * FreeType 2.10.2
+  * OpenSSL 1.1.1g
   * libjpeg-turbo 2.0.4
   * libpng 1.6.37
   * libogg 1.3.4
   * LuaSQL 2.5.0
-  * SQLite 3.31.1
+  * SQLite 3.32.1
 
 #### Client
 
@@ -62,8 +62,10 @@ See also [[Libs Changelog]].
 * Added PNG output for screenshots
 * Fixed window location and display used not remembered
 * Removed anachronistic r_highQualityVideo cvar
-* Fixed openal causing a crash when the file is missing
+* Fixed OpenAL causing a crash when the file is missing
 * Fixed small and full console toggling
+* Allow setting multisample to 8x for increased visual quality
+* Fixed global vars for GCC 10 compatibility
 
 #### Server
 
@@ -324,6 +326,14 @@ See also [[Libs Changelog]].
 * Fixed warmup vote ignored when countdown is too short by disabling voting during warmup
 * Fixed revive icon displayed when followed player is not medic
 * Fixed ammo count when dropping ticking grenade when killed then revived
+* Reworked explosion effects
+* Fixed SR and PR rewards gained without playing time
+* Fixed broken cover ops line of sight computation
+* Fixed prepare sound announcement played too late
+* Fixed debris on epxlosion effect too large
+* Added WITHBITS and WITHOUTBITS support in cvar restrictions
+* Added dynamite chaining when in blast radius
+* Fixed missing defusing team in logged popup message
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
