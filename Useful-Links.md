@@ -67,6 +67,7 @@
 
 ### Map making
 
+* [GtkRadiant](https://icculus.org/gtkradiant/)
 * [[Mapping and Textures]]
 * [Loffy's excellent video tutorial How to make a document run custom map](https://www.youtube.com/watch?v=40STqP1AOwg)
 * [simonoc's start-up guide Tutorials and et mapping resources](http://forums.warchest.com/showthread.php/1270-Tutorials-and-et-mapping-resources?p=9560&viewfull=1#post9560)
