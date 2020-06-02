@@ -334,6 +334,7 @@ See also [[Libs Changelog]].
 * Added WITHBITS and WITHOUTBITS support in cvar restriction
 * Fixed missing defusing team in logged popup message
 * Added dynamite chaining when in blast radius
+* Fixed sorting of browser when servers use leading spaces
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
