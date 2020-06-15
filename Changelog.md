@@ -337,6 +337,8 @@ See also [[Libs Changelog]].
 * Fixed sorting of browser when servers use leading spaces
 * Added color to fireteam icon of selected members
 * Fixed fireteam member icons not colored on command map
+* Fixed enemy wounded can block team wounded for revive
+* Fixed no tick sound when scoreboard is open
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
