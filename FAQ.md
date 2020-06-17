@@ -138,7 +138,7 @@ We have tried to contact the IP owners asking for the release of the original ga
 
 ### When will the next version be released?
 
-There is no ETA and it will be released when it is ready. You can however help make it happen sooner by becoming involved in the project. Check the [current milestone](https://github.com/etlegacy/etlegacy/issues) to get an overview of what needs to be done before the next release.
+There is no ETA and it will be released when it is ready. You can however help make it happen sooner by becoming involved in the project. Check the [current milestone](https://github.com/etlegacy/etlegacy/milestones) to get an overview of what needs to be done before the next release.
 
 ## Installation
 
