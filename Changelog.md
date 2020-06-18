@@ -339,6 +339,7 @@ See also [[Libs Changelog]].
 * Fixed fireteam member icons not colored on command map
 * Fixed enemy wounded can block team wounded for revive
 * Fixed no tick sound when scoreboard is open
+* Fixed minimap icons flickering when near compass edge
 
 * Lua
   * Fixed/removed static classname of Lua entity create/fixed possible crash
