@@ -53,7 +53,8 @@
 
 ### Models & Textures
 
-* [Q3 shader manual](http://www.heppler.com/shader/)
+* [Q3A Shader Manual](http://www.heppler.com/shader/)
+* [Q3Map2 Shader Manual](http://q3map2.robotrenegade.com/docs/shader_manual/)
 * [Prefab generator](http://www.ruizzz.nl/prefabgenerator/)
 * [Open Asset Import Library](http://assimp.sourceforge.net/)
 * [Misfit Model 3D](http://www.misfitcode.com/misfitmodel3d/main.html) and [md3 documentation](http://www.misfitcode.com/misfitmodel3d/olh_quakemd3.html)
