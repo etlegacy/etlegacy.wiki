@@ -342,6 +342,7 @@ See also [[Libs Changelog]].
 * Fixed minimap icons flickering when near compass edge
 
 * Lua
+  * Updated to Lua lib 5.4.0
   * Fixed/removed static classname of Lua entity create/fixed possible crash
   * Fixed Lua vm stack was uncontrollably growing after each hook callback call
   * Added constants for gamestates, teams and skills
