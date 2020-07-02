@@ -119,6 +119,8 @@ The default Legacy mod provided with ET: Legacy aims to be a viable and up-to-da
 Along countless bug fixes, some other issues that were left unfixed for many years have slowly become part of the game mechanics over time, but we are still striving to fix these bugs when it makes sense. Such examples include:
 
 * **Visible leaning:** it is not possible anymore to simply wait around a corner while being completely invisible.
+* **Smaller hitboxes:** body boxes have been lowered to shoulder level. It is not possible anymore to get body hits when missing headshots.
+* **Mandatory explosions:** explosions display cannot be disabled entirely anymore, but the effect has been reworked to be less intrusive.
 
 #### Shortcoming
 
