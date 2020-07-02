@@ -190,9 +190,9 @@ Note however that all ET: Legacy installations will share the same `fs_homepath`
 
 ### Why is the field of view different on Legacy mod?
 
-On Wolfenstein: Enemy Territory, the default **cg_fov** of 90 value gives a horizontal field of view of 90 degrees on old 4:3 screens only. As widescreen resolutions were not on the market yet, different aspect ratios were never taken into account by the game and players had to use a "fake" cg_fov value of 106.27 (16:9 screens) or 100.39 (16:10 screens) to get a "natural" horizontal field of view of 90 degrees.
+On Wolfenstein: Enemy Territory, the default **cg_fov** of 90 value gives a "correct" horizontal field of view on old 4:3 screens only. As widescreen resolutions were not on the market yet, different aspect ratios were never taken into account by the game and players had to use a cg_fov value of 106.27 (16:9 screens) or 100.39 (16:10 screens) to get a "natural" horizontal field of view of 90 degrees.
 
-On Legacy mod, the default **cg_fov** value of 90 results in a horizontal field of view of 90 degrees, regardless of the actual aspect ratio of the screen.
+On Legacy mod, the default **cg_fov** value results in a natural horizontal field of view, regardless of the actual aspect ratio of the screen.
 
 ### Why can't the particles effect be disabled on Legacy mod?
 
