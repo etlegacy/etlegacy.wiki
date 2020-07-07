@@ -340,6 +340,7 @@ See also [[Libs Changelog]].
 * Fixed enemy wounded can block team wounded for revive
 * Fixed no tick sound when scoreboard is open
 * Fixed minimap icons flickering when near compass edge
+* Added intermission time to ready button
 
 * Lua
   * Updated to Lua lib 5.4.0
