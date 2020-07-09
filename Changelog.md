@@ -341,6 +341,8 @@ See also [[Libs Changelog]].
 * Fixed no tick sound when scoreboard is open
 * Fixed minimap icons flickering when near compass edge
 * Added intermission time to ready button
+* Fixed Dynamite, Landmines and Satchel Bounding Box to match their models (keep hitbox as original BBox values)
+* Fixed distance triggers for pliers and activate action to match hint icon showing
 
 * Lua
   * Updated to Lua lib 5.4.0
