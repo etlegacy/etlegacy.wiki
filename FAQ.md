@@ -226,7 +226,8 @@ This means you do not have `pak3.pk3` in your path or the legacy client mod file
 
 #### ERROR: VM_Create on UI failed
 
-Make sure you installed your game correctly and that the proper [[path and file structure]] is preserved.
+This can have two causes. Either your game didn't install correctly or your Windows username contains non-ASCII characters. For the first case, make sure you installed your game correctly and that the proper [[path and file structure]] is preserved.
+For the second case, you can move your Documents folder out of /User/ to work around the invalid characters. Do this in the properties of the Documents folder.
 
 #### Mouse movement is too slow/fast! I cannot aim!
 
