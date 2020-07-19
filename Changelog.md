@@ -356,6 +356,7 @@ See also [[Libs Changelog]].
   * Added PM and STATS constants
   * Added CONTENTS, SURF and MASK constants
   * Added G_LuaHook_FixedMGFire,  G_LuaHook_MountedMGFire, G_LuaHook_AAGunFire callbacks
+  * Renamed et_LuaSpawnEntitiesFromString callback to et_SpawnEntitiesFromString for consistency
 
 ## 2.76 (released 13/01/2019)
 
