@@ -19,7 +19,7 @@ On Windows:
 $ git config --global core.autocrlf true
 ```
 
-On Linux and Mac OS X:
+On Linux and macOS:
 
 ```
 $ git config --global core.autocrlf input
