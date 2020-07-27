@@ -6,7 +6,7 @@ Unlike vanilla ET, on Windows ET: Legacy split files between install files and g
 
 Thus, game data are now stored:
 * in `%%userprofile%%\Documents\ETLegacy` (Windows)
-* in `$HOME/.etlegacy` (Linux and Mac OS X)
+* in `$HOME/.etlegacy` (Linux and macOS)
 
 > **Note:** do **not** use the same *fs_homepath* for both vanilla ET and ET: Legacy.
 
@@ -21,7 +21,7 @@ Defaults on:
 * Windows 32-bit: `C:\Program Files\Enemy Territory - Legacy`
 * Windows 64-bit: `C:\Program Files (x86)\Enemy Territory - Legacy`
 * Linux: `@$HOME/etlegacy` (official binaries install path, distribution packages should use the default `/usr/lib/etlegacy` path)
-* Mac OS X: `/Applications/ET Legacy/` containing `ETL.app`
+* macOS: `/Applications/ET Legacy/` containing `ETL.app`
 
 > **Important:** The install path of mods is **fs_basepath**. If you want to install [[third party mods|Compatible Mods]] on your server, put the installation files of the mod into *fs_basepath* similarly to the path structure of the Legacy mod path.
 
@@ -62,7 +62,7 @@ Windows and Linux:
 * librenderer_opengl2_x86_64
 ```
 
-Mac OS X:
+macOS:
 
 ```
 * ETL.app (client)
@@ -87,7 +87,7 @@ Contains all downloaded pk3, log, config and extracted binary files.
 Defaults on:
 * `%userprofile%\Documents\ETLegacy\` (Windows)
 * `$HOME/.etlegacy` (Linux)
-* `~/Library/Application Support/etlegacy` (Mac OS X)
+* `~/Library/Application Support/etlegacy` (macOS)
 
 ### fs_homepath content
 
