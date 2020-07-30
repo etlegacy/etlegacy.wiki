@@ -15,10 +15,10 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |SDL2	        |Engine	|External	|2.0.12		|✔||https://www.libsdl.org/
 |ZLib	        |Engine	|External	|1.2.11		|✔||http://www.zlib.net/
 |minizip	|Engine	|External	|1.1		|✔||http://www.zlib.net/
-|libjpeg-turbo	|Engine	|External	|2.0.4	 |✔|adjust [1](d556a992d658803acccb69837ce3ced8f17a2e0b)|http://libjpeg-turbo.virtualgl.org/
+|libjpeg-turbo	|Engine	|External	|2.0.5	 |⚠|adjust [1](d556a992d658803acccb69837ce3ced8f17a2e0b)|http://libjpeg-turbo.virtualgl.org/
 |libpng	        |Engine	|External	|1.6.37		|✔||http://www.libpng.org/pub/png/libpng.html
 |libogg	        |Engine	|External	|1.3.4		|✔||http://www.xiph.org/downloads/
-|libvorbis	|Engine	|External	|1.3.6		|✔||http://www.xiph.org/downloads/
+|libvorbis	|Engine	|External	|1.3.6		|⚠||http://www.xiph.org/downloads/
 |libtheora	|Engine	|External	|1.1.1		|✔||http://www.xiph.org/downloads/
 |OpenAL	        |Engine	|External	|1.19.1		|❌(mingw)||https://github.com/kcat/openal-soft
 |SQLite	        |Engine	|External	|3.32.1		|⚠||https://www.sqlite.org/download.html
