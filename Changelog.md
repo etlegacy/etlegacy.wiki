@@ -353,6 +353,7 @@ See also [[Libs Changelog]].
 * Improved reinforcement timer colors with a yellow-red gradient
 * Added hide map voting results while in progress
 * Added gradient color to identify third most voted maps in progress
+* Fixed bounding box height for prone and dead position
 
 * Lua
   * Updated to Lua lib 5.4.0
