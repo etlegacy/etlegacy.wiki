@@ -66,6 +66,8 @@ See also [[Libs Changelog]].
 * Fixed small and full console toggling
 * Allow setting multisample to 8x for increased visual quality
 * Fixed global vars for GCC 10 compatibility
+* Removed r_primitives
+* Fixed issue with not playing server demo at 1st try
 
 #### Server
 
@@ -343,6 +345,11 @@ See also [[Libs Changelog]].
 * Added intermission time to ready button
 * Fixed Dynamite, Landmines and Satchel Bounding Box to match their models (keep hitbox as original BBox values)
 * Fixed distance triggers for pliers and activate action to match hint icon
+* Added display name of player to be followed on activate
+* Adjusted compass map icon tolerance
+* Added missing map icon shaders for some popular maps
+* Fixed phantom artillery marker at map start
+* Fixed fireteam icon of disguised enemy reveals him if he has same uniform as player
 
 * Lua
   * Updated to Lua lib 5.4.0
