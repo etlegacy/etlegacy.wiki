@@ -350,6 +350,7 @@ See also [[Libs Changelog]].
 * Added missing map icon shaders for some popular maps
 * Fixed phantom artillery marker at map start
 * Fixed fireteam icon of disguised enemy reveals him if he has same uniform as player
+* Improved reinforcement timer colors with a yellow-red gradient
 
 * Lua
   * Updated to Lua lib 5.4.0
