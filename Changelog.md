@@ -351,6 +351,8 @@ See also [[Libs Changelog]].
 * Fixed phantom artillery marker at map start
 * Fixed fireteam icon of disguised enemy reveals him if he has same uniform as player
 * Improved reinforcement timer colors with a yellow-red gradient
+* Added hide map voting results while in progress
+* Added gradient color to identify third most voted maps in progress
 
 * Lua
   * Updated to Lua lib 5.4.0
