@@ -68,6 +68,7 @@ See also [[Libs Changelog]].
 * Fixed global vars for GCC 10 compatibility
 * Removed r_primitives
 * Fixed issue with not playing server demo at 1st try
+* Changed map filter field to server name filter field in server browser
 
 #### Server
 
