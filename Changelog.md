@@ -355,7 +355,8 @@ See also [[Libs Changelog]].
 * Added hide map voting results while in progress
 * Added gradient color to identify third most voted maps in progress
 * Fixed bounding box height for prone and dead position
-* Fixed players marker over head shines through Covert smoke
+* Fixed player markers over head shines through Covert smoke
+* Fixed player markers over head reveals position of hiding player
 
 * Lua
   * Updated to Lua lib 5.4.0
