@@ -354,6 +354,8 @@ See also [[Libs Changelog]].
 * Improved reinforcement timer colors with a yellow-red gradient
 * Added hide map voting results while in progress
 * Added gradient color to identify third most voted maps in progress
+* Improved vote timout result display
+* Used remaining countdown (warmup / timelimit) as vote time countdown
 * Fixed bounding box height for prone and dead position
 * Fixed player markers over head shines through Covert smoke
 * Fixed player markers over head reveals position of hiding player
