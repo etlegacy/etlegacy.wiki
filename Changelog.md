@@ -74,6 +74,7 @@ See also [[Libs Changelog]].
 
 * Removed never used tracker feature
 * Fixed bots being affected by limit of sv_ipMaxClients value
+* Added invalid GUID check at client connection
 
 #### Renderer2
 
@@ -224,7 +225,6 @@ See also [[Libs Changelog]].
 * Fixed weapons reload faster animations
 * Fixed centerprint inserts awkward newlines
 * Fixed cabinets are not affected by cg_autoActivate 0
-* Added invalid GUID check at client connection (avoid some issue with Skill Rating system)
 * Fixed pick-up weapon when player doesn't have a primary weapon to drop
 * Removed required tapout when doing selfkill in warmup
 * Fixed cg_gibs cvar
@@ -315,7 +315,6 @@ See also [[Libs Changelog]].
 * Fixed g_voiceChatAllowed spam check time period
 * Added cointoss callvote
 * Added arty command map target display visible to entire team
-* Added GUID format check
 * Fixed total servers count in browser
 * Fixed inconsistencies between regular and small scoreboard
 * Fixed "give health" cmd with negative amount wasn't using damage function
