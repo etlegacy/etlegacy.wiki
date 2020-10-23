@@ -351,7 +351,7 @@ See also [[Libs Changelog]].
 * Fixed phantom artillery marker at map start
 * Fixed fireteam icon of disguised enemy reveals him if he has same uniform as player
 * Improved reinforcement timer colors with a yellow-red gradient
-* Added hide map voting results while in progress
+* Added hide map voting results while in progress until vote is send
 * Added gradient color to identify third most voted maps in progress
 * Improved vote timout result display
 * Used remaining countdown (warmup / timelimit) as vote time countdown
