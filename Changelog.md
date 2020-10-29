@@ -358,6 +358,7 @@ See also [[Libs Changelog]].
 * Fixed bounding box height for prone and dead position
 * Fixed player markers over head shines through Covert smoke
 * Fixed player markers over head reveals position of hiding player
+* Allowed head shot on wounded player
 
 * Lua
   * Updated to Lua lib 5.4.0
