@@ -357,7 +357,7 @@ See also [[Libs Changelog]].
 * Used remaining countdown (warmup / timelimit) as vote time countdown
 * Fixed bounding box height for prone and dead position
 * Fixed player markers over head shines through Covert smoke
-* Fixed player markers over head reveals position of hiding player
+* Fixed objectif marker over head reveals position of hiding player
 
 * Lua
   * Updated to Lua lib 5.4.0
