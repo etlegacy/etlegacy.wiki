@@ -358,6 +358,8 @@ See also [[Libs Changelog]].
 * Fixed bounding box height for prone and dead position
 * Fixed player markers over head shines through Covert smoke
 * Fixed objectif marker over head reveals position of hiding player
+* Added map vote auto filtering by players count using mapvoteplayerscount.cfg
+* Fixed set mg crosshair discrepancy
 
 * Lua
   * Updated to Lua lib 5.4.0
