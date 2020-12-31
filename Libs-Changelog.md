@@ -12,7 +12,7 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |OpenSSL	|Engine	|External (Optional)	|1.1.1g	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/37e6c5eba94a54782177d4fd5911969bb2e63e73)	|https://www.openssl.org/
 |FreeType2	|Engine	|External	|2.10.2	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/36ae3e5fec80cdc238586d11253c3c5064285b59)	|https://www.freetype.org/
 |GLEW	        |Engine	|External	|2.1.0		|✔||http://glew.sourceforge.net/
-|SDL2	        |Engine	|External	|2.0.12		|✔||https://www.libsdl.org/
+|SDL2	        |Engine	|External	|2.0.12		|⚠||https://www.libsdl.org/
 |ZLib	        |Engine	|External	|1.2.11		|✔||http://www.zlib.net/
 |minizip	|Engine	|External	|1.1		|✔||http://www.zlib.net/
 |libjpeg-turbo	|Engine	|External	|2.0.4	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/d556a992d658803acccb69837ce3ced8f17a2e0b)|http://libjpeg-turbo.virtualgl.org/
@@ -25,5 +25,5 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |tinygettext	|Engine	|Internal	|git [commit 44f906a](https://github.com/tinygettext/tinygettext/commit/44f906a2a01a7246de66b5b94c65d48cc6bacf3e)|⚠|adjust [1](https://github.com/etlegacy/etlegacy/commit/e7ab8d1f7ab65b30e2a99f3839589eed78073cd6) [2](https://github.com/etlegacy/etlegacy/commit/7a2ab7fdc5519a10cb04e74a04e9ee975009b024) [3](https://github.com/etlegacy/etlegacy/commit/011cd14841de86bdc4d041cdb5f61cb1b0ef02ba) [4](https://github.com/etlegacy/etlegacy/commit/54a4c7d8c85fb0502c1675ccc3af5cdacac6e8a9) [5](https://github.com/etlegacy/etlegacy/commit/bb72b87858e5d1891ccc782de14374a2a4ac78d6)	|https://github.com/tinygettext/tinygettext
 |Lua	        |Mod	|External	|5.4.0	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/bd042b835069ee4c6dfc2e9b391285558016bc08)	|https://www.lua.org/
 |LuaSQL	        |Mod	|Internal	|2.5.0	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy/commit/1bfae65b93c0ba4879da7a6558372f32660299c5)	|https://github.com/keplerproject/luasql
-|Omni-bot	|Mod	|External	|0.86	 |✔|adjust [1](https://github.com/etlegacy/etlegacy/commit/6fe16c61a8af521734b0e781deeb2f504bf0e710)	|http://omni-bot.invisionzone.com/ https://github.com/jswigart/omni-bot (stable) https://app.assembla.com/spaces/omnibot
+|Omni-bot	|Mod	|External	|0.86	 |✔|adjust [1](https://github.com/etlegacy/etlegacy/commit/6fe16c61a8af521734b0e781deeb2f504bf0e710)	|https://mygamingtalk.com/forums/forum/82-omnibot-development-and-discussion/ https://github.com/jswigart/omni-bot (stable) https://app.assembla.com/spaces/omnibot
 |WolfAdmin	|Mod	|External	|1.2.1	 |✔|rebase etlegacy fork (Legacy branch)	|https://github.com/timosmit/wolfadmin https://github.com/etlegacy/wolfadmin
