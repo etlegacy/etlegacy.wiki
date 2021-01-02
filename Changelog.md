@@ -360,6 +360,11 @@ See also [[Libs Changelog]].
 * Fixed objectif marker over head reveals position of hiding player
 * Added map vote auto filtering by players count using mapvoteplayerscount.cfg
 * Fixed set mg crosshair discrepancy
+* Improved forcetapout of wounded players on /kill
+* Fixed permanently disabled buttons in vote menu
+* Fixed dead players can capture flags
+* Fixed newbie award computation for differential XPs only
+* Added visual vote indicator in main debriefing
 
 * Lua
   * Updated to Lua lib 5.4.0
