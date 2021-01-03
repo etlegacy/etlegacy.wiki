@@ -365,6 +365,8 @@ See also [[Libs Changelog]].
 * Fixed dead players can capture flags
 * Fixed newbie award computation for differential XPs only
 * Added visual vote indicator in main debriefing
+* Added map name and total map time on scoreboard
+* Added separate cg_drawSpectatorNames cvar to display spectator labels
 
 * Lua
   * Updated to Lua lib 5.4.0
