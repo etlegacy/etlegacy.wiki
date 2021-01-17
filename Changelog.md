@@ -69,6 +69,7 @@ See also [[Libs Changelog]].
 * Removed r_primitives
 * Fixed issue with not playing server demo at 1st try
 * Changed map filter field to server name filter field in server browser
+* Added private slots counter for server browser
 
 #### Server
 
@@ -366,7 +367,11 @@ See also [[Libs Changelog]].
 * Fixed newbie award computation for differential XPs only
 * Added visual vote indicator in main debriefing
 * Added map name and total map time on scoreboard
+* Added displaying player names over players in demo playback
 * Added separate cg_drawSpectatorNames cvar to display spectator labels
+* Added private slots display in server browser
+* Fixed missing players name in main intermission screen by scaling flag sizes with playercount
+* Improved hitsounds latency by moving them to the event messages
 
 * Lua
   * Updated to Lua lib 5.4.0
