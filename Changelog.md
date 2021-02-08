@@ -373,6 +373,7 @@ See also [[Libs Changelog]].
 * Fixed missing players name in main intermission screen by scaling flag sizes with playercount
 * Improved hitsounds latency by moving them to the event messages
 * Added special trail for grenade, rifle grenade andd smoke grenade for shoutcasters
+* Added player names bind to demo menu player (EDV)
 
 * Lua
   * Updated to Lua lib 5.4.0
