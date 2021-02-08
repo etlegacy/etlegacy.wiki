@@ -372,6 +372,7 @@ See also [[Libs Changelog]].
 * Added private slots display in server browser
 * Fixed missing players name in main intermission screen by scaling flag sizes with playercount
 * Improved hitsounds latency by moving them to the event messages
+* Added special trail for grenade, rifle grenade andd smoke grenade for shoutcasters
 
 * Lua
   * Updated to Lua lib 5.4.0
