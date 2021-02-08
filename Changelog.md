@@ -372,8 +372,10 @@ See also [[Libs Changelog]].
 * Added private slots display in server browser
 * Fixed missing players name in main intermission screen by scaling flag sizes with playercount
 * Improved hitsounds latency by moving them to the event messages
-* Added special trail for grenade, rifle grenade andd smoke grenade for shoutcasters
-* Added player names bind to demo menu player (EDV)
+* Added special trail for grenade, rifle grenade andd smoke grenade for shoutcasters (cg_shoutcastGrenadeTrail)
+* Added players names bind to demo menu player (EDV)
+* Added players health as floating text or health bar to shoutcaster (cg_shoutcastDrawHealth)
+* Changed limbo times instead of warmup in reinforcement time HUD element
 
 * Lua
   * Updated to Lua lib 5.4.0
