@@ -376,6 +376,7 @@ See also [[Libs Changelog]].
 * Added players names bind to demo menu player (EDV)
 * Added players health as floating text or health bar to shoutcaster (cg_shoutcastDrawHealth)
 * Changed limbo times instead of warmup in reinforcement time HUD element
+* Improved spawn timer period by game
 
 * Lua
   * Updated to Lua lib 5.4.0
