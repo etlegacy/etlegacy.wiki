@@ -379,6 +379,7 @@ See also [[Libs Changelog]].
 * Changed limbo times instead of warmup in reinforcement time HUD element
 * Improved spawn timer period by game
 * Added shoutcast overlay
+* Fixed dynamite armed on pause
 
 * Lua
   * Updated to Lua lib 5.4.0
