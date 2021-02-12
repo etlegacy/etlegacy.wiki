@@ -76,7 +76,7 @@ See also [[Libs Changelog]].
 
 * Removed never used tracker feature
 * Fixed bots being affected by limit of sv_ipMaxClients value
-* Added invalid GUID check at client connection
+* Added invalid GUID check at client connection (sv_guidCheck)
 
 #### Renderer2
 
