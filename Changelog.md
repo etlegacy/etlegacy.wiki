@@ -70,7 +70,7 @@ See also [[Libs Changelog]].
 * Fixed issue with not playing server demo at 1st try
 * Changed map filter field to server name filter field in server browser
 * Added private slots counter for server browser
-* Fixed VM_Create when player had utf-8 chars in his username (Windows)
+* Fixed VM_Create when player had utf-8 chars in their username (Windows)
 
 #### Server
 
