@@ -312,3 +312,12 @@ Cvar: r_nv_fogdist_mode INCLUDE NV ()
 ```
 
 Although we do keep several dummy cvars in the source code to remain compatible with W:ET 2.60b, in this particular case a better solution would be to contact the server admins or N!tmod authors and tell them their anticheat is badly configured.
+
+#### Server Browser List is Empty
+
+From time to time original Master Server is not accessible (etmaster.idsoftware.com) and we cannot do anything about it here. And that is why ETL comes with own master (master.etlegacy.com) so when you run into that issue with your ETL Client make sure you have correctly set cvars:
+
+```
+sv_master1 etmaster.idsoftware.com
+sv_master2 master.etlegacy.com
+```
