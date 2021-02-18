@@ -18,7 +18,7 @@ ET: Legacy is a collaborative effort done in an open, transparent and friendly m
 * Are 'Thunder' Kristiansen - 3D artist & Shaders
 * Timo 'Timothy' S. - Administration Suite
 * 'WuTangH' - 3D artist
-* 'Zecklar' - Build infrastructure, macOS compatibility
+* 'mukmuk' - Build infrastructure, macOS compatibility
 
 ## Hall of Fame
 
