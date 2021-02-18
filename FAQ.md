@@ -321,3 +321,8 @@ From time to time original Master Server is not accessible (etmaster.idsoftware.
 sv_master1 etmaster.idsoftware.com
 sv_master2 master.etlegacy.com
 ```
+
+and if issue still persist run etl client with extra param
+```
+etl +set sv_master2 master.etlegacy.com
+```
