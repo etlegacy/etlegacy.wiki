@@ -6,7 +6,7 @@ See also [[Libs Changelog]].
 
 ## 2.77 (work in progress)
 
-> **Notes:** This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.1
+> **Notes:** This release is also shipping OmniBot v0.87 and WolfAdmin v1.2.1
 
 > Legacy mod is now shipped in a unique `.pk3`.
 
