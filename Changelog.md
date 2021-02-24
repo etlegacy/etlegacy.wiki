@@ -28,6 +28,8 @@ See also [[Libs Changelog]].
 * Changed Windows default installation path (to avoid potential trademark issue)
 * Added Raspberry Pi support
 * Enabled IPV6 code by default
+* Fixed etconfig.cfg was no more created/loaded
+* Fixed files weren't created with 664 permissions (*nix only)
 * Updated libs to 
   * cURL 7.68.0
   * SDL 2.0.12
@@ -381,6 +383,8 @@ See also [[Libs Changelog]].
 * Improved spawn timer period by game
 * Added shoutcast overlay
 * Fixed dynamite armed on pause
+* Added option to set player position and pov
+* Hided vehicle healthbar when setdamagable 0
 
 * Lua
   * Updated to Lua lib 5.4.0
