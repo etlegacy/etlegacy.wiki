@@ -78,6 +78,7 @@ See also [[Libs Changelog]].
 
 * Removed never used tracker feature
 * Fixed bots being affected by limit of sv_ipMaxClients value
+* Added mapvoteplayerscount.cfg file for filtering map depending of players count
 * Added invalid GUID check at client connection (sv_guidCheck)
 * Reduced warning spam from approaching cs limit
 
