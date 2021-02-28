@@ -32,7 +32,7 @@ See also [[Libs Changelog]].
 * Fixed files weren't created with 664 permissions (*nix only)
 * Updated libs to 
   * cURL 7.68.0
-  * SDL 2.0.12
+  * SDL 2.0.14
     * Fixed NUMLOCK 5 status fails
   * FreeType 2.10.2
   * OpenSSL 1.1.1g
