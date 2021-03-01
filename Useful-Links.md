@@ -111,6 +111,7 @@
 * 22-08-2015 [ET:Legacy 2.74 Released With Better Unicode Support, Lua 5.3](https://www.phoronix.com/scan.php?page=news_item&px=ET-Legacy-2.74-Released)
 * 13-11-2016 [ETLegacy Continues Advancing Enemy Territory With OpenGL 3, OpenAL Surround Sound](https://www.phoronix.com/scan.php?page=news_item&px=ETLegacy-2.75-Game)
 * 14-01-2019 [ET: Legacy 2.76 Released For Letting Enemy Territory Live On In 2019](https://www.phoronix.com/scan.php?page=news_item&px=ET-Legacy-2.76-Released)
+* 01-03-2021 [ET: Legacy 2.77 Released For Letting Wolfenstein Enemy Territory Live On In 2021](https://phoronix.com/scan.php?page=news_item&px=ET-Legacy-2.77-Released)
 
 ### GamingOnLinux
 
