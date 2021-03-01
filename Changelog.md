@@ -8,7 +8,7 @@ See also [[Libs Changelog]].
 
 ## 2.77
 
-> released 01/03/2019
+> released 01/03/2021
 
 > **Notes:** This release is also shipping OmniBot v0.87 and WolfAdmin v1.2.1
 
