@@ -6,6 +6,18 @@ See also [[Libs Changelog]].
 
 ## 2.78 (work in progress)
 
+### Engine
+
+#### Client
+
+#### Server
+
+#### Renderer
+
+### Mod
+
+* Fixed bouncing entity velocity was too high
+
 ## 2.77
 
 > released 01/03/2021
