@@ -8,8 +8,10 @@ See also [[Libs Changelog]].
 
 ### Engine
 
+* Added clipboard to console
+* Fixed compatibility with ETJump shared cvar
 * Fixed asset MD5 checksum failed pop-up during installation
-* Fixed couldn't load official pak file error when connecting to servers
+* Fixed load official pak file error when connecting to servers
 * Fixed infinite download loop when connecting to server
 
 #### Client
