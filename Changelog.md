@@ -17,6 +17,14 @@ See also [[Libs Changelog]].
 ### Mod
 
 * Fixed bouncing entity velocity was too high
+* Fixed ready status disappearing
+* Fixed console scrolling to bottom on map load working only on localhost
+* Enhanced shoutcaster mod:
+
+  * Added culling for player spawn counts on minimap (When zoomed the text was sometimes drawn outside of minimap)
+  * Fixed icons being drawn over minimap border
+  * Hided followed player overlay when topshots window is on
+
 
 ## 2.77
 
