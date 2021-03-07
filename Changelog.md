@@ -8,7 +8,14 @@ See also [[Libs Changelog]].
 
 ### Engine
 
+* Fixed asset MD5 checksum failed pop-up during installation
+* Fixed couldn't load official pak file error when connecting to servers
+* Fixed infinite download loop when connecting to server
+
 #### Client
+
+* Fixed Alt+Tab Minimiser doesn't work
+* Fixed console scrolling to bottom on map load working only on localhost
 
 #### Server
 
@@ -18,7 +25,6 @@ See also [[Libs Changelog]].
 
 * Fixed bouncing entity velocity was too high
 * Fixed ready status disappearing
-* Fixed console scrolling to bottom on map load working only on localhost
 * Enhanced shoutcaster mod:
 
   * Added culling for player spawn counts on minimap (When zoomed the text was sometimes drawn outside of minimap)
