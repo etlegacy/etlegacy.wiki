@@ -13,7 +13,6 @@ See also [[Libs Changelog]].
 * Fixed asset MD5 checksum failed pop-up during installation
 * Fixed load official pak file error when connecting to servers
 * Fixed infinite download loop when connecting to server
-* Fixed pushing players through solids
 
 #### Client
 
@@ -29,6 +28,7 @@ See also [[Libs Changelog]].
 * Fixed bouncing entity velocity was too high
 * Fixed ready status disappearing
 * Fixed entities stuck inside construction point (now, player are crushed and items deleted)
+* Fixed pushing players through solids
 * Enhanced shoutcaster mod:
 
   * Added culling for player spawn counts on minimap (When zoomed the text was sometimes drawn outside of minimap)
