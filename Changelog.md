@@ -27,6 +27,7 @@ See also [[Libs Changelog]].
 
 * Fixed bouncing entity velocity was too high
 * Fixed ready status disappearing
+* Fixed entities stuck inside construction point (now, player are crushed and items deleted)
 * Enhanced shoutcaster mod:
 
   * Added culling for player spawn counts on minimap (When zoomed the text was sometimes drawn outside of minimap)
