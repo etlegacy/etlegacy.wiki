@@ -29,6 +29,8 @@ See also [[Libs Changelog]].
 * Fixed ready status disappearing
 * Fixed entities stuck inside construction point (now, player are crushed and items deleted)
 * Fixed pushing players through solids
+* Fixed body and corpses hindered picking items
+* Fixed un-reset trace ignore cause trace issues
 * Enhanced shoutcaster mod:
 
   * Added culling for player spawn counts on minimap (When zoomed the text was sometimes drawn outside of minimap)
