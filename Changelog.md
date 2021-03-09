@@ -31,6 +31,7 @@ See also [[Libs Changelog]].
 * Fixed pushing players through solids
 * Fixed body and corpses hindered picking items
 * Fixed un-reset trace ignore cause trace issues
+* Fixed multi votes send on team change during intermission
 * Enhanced shoutcaster mod:
 
   * Added culling for player spawn counts on minimap (When zoomed the text was sometimes drawn outside of minimap)
