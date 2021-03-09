@@ -13,6 +13,7 @@ See also [[Libs Changelog]].
 * Fixed asset MD5 checksum failed pop-up during installation
 * Fixed load official pak file error when connecting to servers
 * Fixed infinite download loop when connecting to server
+* Fixed pushing players through solids
 
 #### Client
 
