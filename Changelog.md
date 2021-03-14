@@ -20,6 +20,7 @@ See also [[Libs Changelog]].
 * Fixed console scrolling to bottom on map load working only on localhost
 
 #### Server
+* Fixed crash in RE_AddRefEntityToScene
 
 #### Renderer
 
