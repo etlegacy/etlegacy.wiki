@@ -21,9 +21,9 @@ See also [[Libs Changelog]].
 * Fixed un-reset timeout after getinfo command was retrieved from server
 
 #### Server
-* Fixed crash in RE_AddRefEntityToScene
 
 #### Renderer
+* Fixed crash in RE_AddRefEntityToScene
 
 ### Mod
 
