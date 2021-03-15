@@ -18,6 +18,7 @@ See also [[Libs Changelog]].
 
 * Fixed Alt+Tab Minimiser doesn't work
 * Fixed console scrolling to bottom on map load working only on localhost
+* Fixed un-reset timeout after getinfo command was retrieved from server
 
 #### Server
 * Fixed crash in RE_AddRefEntityToScene
