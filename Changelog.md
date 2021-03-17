@@ -8,6 +8,18 @@ See also [[Libs Changelog]].
 
 ### Engine
 
+#### Client
+
+#### Server
+
+#### Renderer
+
+### Mod
+
+## 2.77.1 (released 17/03/2021)
+
+### Engine
+
 * Added clipboard to console
 * Fixed compatibility with ETJump shared cvar
 * Fixed asset MD5 checksum failed pop-up during installation
@@ -23,6 +35,7 @@ See also [[Libs Changelog]].
 #### Server
 
 #### Renderer
+
 * Fixed crash in RE_AddRefEntityToScene
 
 ### Mod
@@ -41,9 +54,7 @@ See also [[Libs Changelog]].
   * Hided followed player overlay when topshots window is on
 
 
-## 2.77
-
-> released 01/03/2021
+## 2.77 (released 01/03/2021)
 
 > **Notes:** This release is also shipping OmniBot v0.87 and WolfAdmin v1.2.1
 
