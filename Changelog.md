@@ -20,11 +20,13 @@ See also [[Libs Changelog]].
 
 ### Engine
 
+* Enhanced installer
 * Added clipboard to console
 * Fixed compatibility with ETJump shared cvar
 * Fixed asset MD5 checksum failed pop-up during installation
 * Fixed load official pak file error when connecting to servers
 * Fixed infinite download loop when connecting to server
+* Fixed pack isolation with no pure servers
 * Added conversion for extended chars to utf-8 chars in output printing
 
 #### Client
@@ -32,6 +34,7 @@ See also [[Libs Changelog]].
 * Fixed Alt+Tab Minimiser doesn't work
 * Fixed console scrolling to bottom on map load working only on localhost
 * Fixed un-reset timeout after getinfo command was retrieved from server
+* Fixed issues with maximizing a window with a non desktop resolution
 
 #### Server
 
