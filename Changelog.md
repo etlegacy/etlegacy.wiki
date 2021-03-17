@@ -20,7 +20,7 @@ See also [[Libs Changelog]].
 
 ### Engine
 
-* Enhanced installer
+* Enhanced installer for all platform
 * Added clipboard to console
 * Fixed compatibility with ETJump shared cvar
 * Fixed asset MD5 checksum failed pop-up during installation
