@@ -6,6 +6,11 @@ See also [[Libs Changelog]].
 
 ## 2.78 (work in progress)
 
+### Android
+
+* Fix legacy pk3 not being copied to Internal Storage of Phone
+* Initial Support
+
 ### Engine
 
 * Random crashes that were caused by non ascii characters
