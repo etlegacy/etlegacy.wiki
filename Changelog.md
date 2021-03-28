@@ -28,6 +28,8 @@ See also [[Libs Changelog]].
 * Demo listing in the UI supports subfolders
 * Auto demos and screenshots are no placed in subfolders based on the year and month
 * Fixed some translations getting nuked
+* Reworked HUD blood effects 
+* Added directional damage
 
 ## 2.77.1 (released 17/03/2021)
 
