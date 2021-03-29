@@ -30,6 +30,7 @@ See also [[Libs Changelog]].
 * Fixed some translations getting nuked
 * Reworked HUD blood effects 
 * Added directional damage
+* Added cg_bloodFlashTime
 
 ## 2.77.1 (released 17/03/2021)
 
