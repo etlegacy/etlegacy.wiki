@@ -204,6 +204,16 @@ By default ET: Legacy sets the game resolution to the used OS desktop resolution
 * If you want to compare FPS (ET vs. ET: Legacy), choose the same resolution as used in vanilla ET.
 * If you want to increase FPS in general, lower the game resolution but keep your aspect ratio.
 
+### Raspberry Pi 4
+
+When you want to run ET: Legacy on your RPI 4, you need to be sure that correct OS is installed. As for now its only armv7 based OS and you need to
+
+```
+export LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/ 
+```
+
+You will have to do this everytime you shutdown/restart your RPI unless you add it to ```.bashrc``` file and load it ```source ~/.bashrc```
+
 ## Troubleshooting
 
 ### General issues
