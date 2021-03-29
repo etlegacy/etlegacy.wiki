@@ -1,4 +1,4 @@
-> The current installer and archive is compiled with RPI 2/3 compability but also it is possible to run it with RPI 4.
+> The current installer and archive is compiled with RPI 2/3 compability but also it is possible to run it with RPI 4 See [[FAQ#raspberry-pi-4]].
 And its only legacy mod only no other mods support.
 
 ## Raspberry Pi Installer
