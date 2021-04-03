@@ -26,7 +26,7 @@ See also [[Libs Changelog]].
 ### Mod
 
 * Demo listing in the UI supports subfolders
-* Auto demos and screenshots are no placed in subfolders based on the year and month
+* Auto demos and screenshots are now placed in subfolders based on the year and month
 * Fixed some translations getting nuked
 * Reworked HUD blood effects 
 * Added directional damage
