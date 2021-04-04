@@ -32,6 +32,8 @@ See also [[Libs Changelog]].
 * Added directional damage
 * Added cg_bloodFlashTime
 * Fixed LogExit possibly triggered twice with adverse effects (such as Prestige points autocollected)
+* Lua
+  * Updated to Lua lib 5.4.3
 
 ## 2.77.1 (released 17/03/2021)
 
