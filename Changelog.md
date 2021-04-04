@@ -31,6 +31,7 @@ See also [[Libs Changelog]].
 * Reworked HUD blood effects 
 * Added directional damage
 * Added cg_bloodFlashTime
+* Fixed LogExit possibly triggered twice with adverse effects (such as Prestige points autocollected)
 
 ## 2.77.1 (released 17/03/2021)
 
