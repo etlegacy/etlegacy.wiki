@@ -8,8 +8,8 @@ See also [[Libs Changelog]].
 
 ### Android
 
-* Fix legacy pk3 not being copied to Internal Storage of Phone
-* Initial Support
+* Fixed Legacy pk3 not being copied to internal storage of phone
+* Initial support
 
 ### Engine
 
