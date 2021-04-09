@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 * Added directional damage
 * Added cg_bloodFlashTime
 * Fixed LogExit possibly triggered twice with adverse effects (such as Prestige points autocollected)
+* Fixed adrenaline animation
 * Lua
   * Updated to Lua lib 5.4.3
 
