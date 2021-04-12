@@ -31,6 +31,8 @@ See also [[Libs Changelog]].
 * Reworked HUD blood effects 
 * Added directional damage
 * Added cg_bloodFlashTime
+* Added teams chat icons directional (revive/medic/ammo/objectif) on HUD
+* Added cg_drawEnvAwareness
 * Fixed LogExit possibly triggered twice with adverse effects (such as Prestige points autocollected)
 * Fixed adrenaline animation
 * Lua
