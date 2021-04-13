@@ -7,18 +7,18 @@ ET: Legacy is a collaborative effort done in an open, transparent and friendly m
 * Arnaud 'Aranud' Marty, - Almighty Developer
 * Ron 'core-c' Driessen - Almighty Developer
 * Olaf 'IR4T4' R. - Almighty Developer
+* 'isRyven' - Almighty Developer
 * Jere 'Jacker' S. - Almighty Developer
 * Cedric 'Kemon' E. - 2D artist & Marketing
 * Konrad 'morsik' Moson - Infrastructure management
 * Jan 'Radegast' Simek - Project founder, semi-retired
 * Rafal 'RaFal' Pawlak - Almighty Developer
-* 'isRyven' - Almighty Developer
+* 'mukmuk' - Build infrastructure, macOS compatibility
 * Sauli 'Saukko' V. - Quality Assurance
 * 'Spyhawk' - Almighty Developer
 * Are 'Thunder' Kristiansen - 3D artist & Shaders
 * Timo 'Timothy' S. - Administration Suite
 * 'WuTangH' - 3D artist
-* 'mukmuk' - Build infrastructure, macOS compatibility
 
 ## Hall of Fame
 
