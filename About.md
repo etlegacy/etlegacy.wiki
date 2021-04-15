@@ -32,8 +32,8 @@ While ET: Legacy is aiming to remain backwards compatible with ET 2.60b, do note
 ### Legacy mod
 
 The *Legacy mod* is the default mod shipped with ET: Legacy. It aims to:
-* fix vanilla bugs
-* add many useful features and improvements while staying close to the original gameplay
-* stay lightweight and be extensible through Lua scripts
-* an admin toolset in Lua, easily extensible
-* be a viable and up-to-date alternative to the popular ETPro mod - Just plain and pure ET experience
+* fix vanilla bugs.
+* add many useful features and improvements while staying close to the original gameplay.
+* stay lightweight and be extensible through Lua scripts.
+* provide an easily extensible admin toolset in Lua.
+* be a viable and up-to-date alternative to the popular ETPro mod - Just plain and pure ET experience.
