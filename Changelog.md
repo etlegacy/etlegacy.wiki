@@ -35,6 +35,7 @@ See also [[Libs Changelog]].
 * Added cg_drawEnvAwareness
 * Fixed LogExit possibly triggered twice with adverse effects (such as Prestige points autocollected)
 * Fixed adrenaline animation
+* Fixed map vote disable after regular vote
 * Lua
   * Updated to Lua lib 5.4.3
 
