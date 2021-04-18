@@ -8,6 +8,7 @@ See also [[Libs Changelog]].
 
 ### Android
 
+* Fixed Android Back Button breaking keyboard input
 * Fixed Legacy pk3 not being copied to internal storage of phone
 * Initial support
 
