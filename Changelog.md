@@ -37,6 +37,11 @@ See also [[Libs Changelog]].
 * Fixed LogExit possibly triggered twice with adverse effects (such as Prestige points autocollected)
 * Fixed adrenaline animation
 * Fixed map vote disable after regular vote
+* Fixed arty/airstrike impact timing to 750ms (vanilla)
+* Fixed arty/airstrike falling sounds wasn't played on some maps
+* Fixed arty/airstrike exploding inside room on some maps
+* Fixed arty/airstrike exploding in mid-air on some maps
+* Fixed airstrike plane wasn't visible on some maps
 * Lua
   * Updated to Lua lib 5.4.3
 
