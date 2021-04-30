@@ -18,6 +18,9 @@ See also [[Libs Changelog]].
 
 #### Client
 
+* Fixed ui_r_intensity/ui_r_mapoverbrightbits/ui_r_overBrightBits/com_fps option from UI trigger default config load
+* Fixed ui_r_intensity option from UI doesn't trigger vid_restart
+
 #### Server
 
 #### Renderer
@@ -42,6 +45,7 @@ See also [[Libs Changelog]].
 * Fixed arty/airstrike exploding inside room on some maps
 * Fixed arty/airstrike exploding in mid-air on some maps
 * Fixed airstrike plane wasn't visible on some maps
+* Added objectif indicator on HUD and compass
 * Lua
   * Updated to Lua lib 5.4.3
 
