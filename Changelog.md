@@ -49,6 +49,7 @@ See also [[Libs Changelog]].
 * Adjusted prone rotation
 * Adjusted proning transition
 * Fixed target_remove_powerups not updating flag counters
+* Fixed ready state flag
 * Lua
   * Updated to Lua lib 5.4.3
 
