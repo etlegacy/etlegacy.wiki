@@ -46,6 +46,9 @@ See also [[Libs Changelog]].
 * Fixed arty/airstrike exploding in mid-air on some maps
 * Fixed airstrike plane wasn't visible on some maps
 * Added objectif indicator on HUD and compass
+* Adjusted prone rotation
+* Adjusted proning transition
+* Fixed target_remove_powerups not updating flag counters
 * Lua
   * Updated to Lua lib 5.4.3
 
