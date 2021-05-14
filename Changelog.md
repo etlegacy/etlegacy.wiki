@@ -51,6 +51,7 @@ See also [[Libs Changelog]].
 * Adjusted proning transition
 * Fixed target_remove_powerups not updating flag counters
 * Fixed ready state flag
+* Fixed hit region registering
 * Lua
   * Updated to Lua lib 5.4.3
 
