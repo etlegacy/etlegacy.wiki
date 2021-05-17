@@ -52,6 +52,7 @@ See also [[Libs Changelog]].
 * Fixed target_remove_powerups not updating flag counters
 * Fixed ready state flag
 * Fixed hit region registering
+* Fixed wrong spreadscale when pitching or yawing across 0 degrees
 * Lua
   * Updated to Lua lib 5.4.3
 
