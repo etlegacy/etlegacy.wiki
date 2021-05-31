@@ -22,6 +22,7 @@ See also [[Libs Changelog]].
 * Fixed opening of URL's on Android Devices
 * Fixed ui_r_intensity/ui_r_mapoverbrightbits/ui_r_overBrightBits/com_fps option from UI trigger default config load
 * Fixed ui_r_intensity option from UI doesn't trigger vid_restart
+* Changed default IRC network to Libera.chat
 
 #### Server
 
