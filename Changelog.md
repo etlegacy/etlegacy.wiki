@@ -55,6 +55,7 @@ See also [[Libs Changelog]].
 * Fixed ready state flag
 * Fixed hit region registering
 * Fixed wrong spreadscale when pitching or yawing across 0 degrees
+* Fixed 'players sticking to each other' prediction errors
 * Lua
   * Updated to Lua lib 5.4.3
 
