@@ -56,7 +56,8 @@ See also [[Libs Changelog]].
 * Fixed hit region registering
 * Fixed wrong spreadscale when pitching or yawing across 0 degrees
 * Fixed 'players sticking to each other' prediction errors
-* Fixed flame chunck trajectory to be fps independant
+* Fixed flame chunck trajectory to be fps independent
+* Fixed steals disguises to be fps independent
 * Lua
   * Updated to Lua lib 5.4.3
 
