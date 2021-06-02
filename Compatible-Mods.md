@@ -25,7 +25,7 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 ### Linux
 
-* The Linux 64-bit version of ET: Legacy is only compatible with Legacy mod and ETrun.
+* The Linux 64-bit version of ET: Legacy clients can only connect to servers running mods providing a 64 bit version.
 
 ### macOS
 
