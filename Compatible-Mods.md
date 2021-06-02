@@ -8,6 +8,7 @@ This page describes the compatibility of third party mods with ET: Legacy client
 | ETPro  | ❌(client)<br/>✔(server) | ❌(client)<br/>✔(server) | ❌ | ❌ | ❌ |
 | ETrun | ✔ | ✔ | ✔ | ✔(10.9-10.14)<br/>❌10.15 | ❌ |
 | ETJump | ✔ | ✔ | ✔ | ❌ | ❌ |
+| N!tmod | ✔ | ✔ | ✔ | ✔(10.9-10.14)<br/>❌10.15 | ❌ |
 | Others | ✔ | ✔ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
 | TC: Elite | ✔(client)<br/>❌(server) | ✔(client)<br/>❌(server) | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
 | TC: CQB | ✔(client)<br/>❌(server) | ✔(client)<br/>❌(server) | ❌ | ❌ | ❌ |
