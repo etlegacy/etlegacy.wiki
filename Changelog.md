@@ -58,6 +58,7 @@ See also [[Libs Changelog]].
 * Fixed 'players sticking to each other' prediction errors
 * Fixed flame chunck trajectory to be fps independent
 * Fixed steals disguises to be fps independent
+* Fixed muzzleTrace was snapped for nothing since it's not sent over network
 * Lua
   * Updated to Lua lib 5.4.3
 
