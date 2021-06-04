@@ -1,6 +1,6 @@
 # Introduction
 
-In map vote game mode, you have the possibility to setup the map containte in the map vote list depending on the players numbers connected on the server by using the configuration file named `mapvoteplayerscount.cfg`.
+In map vote game mode, you have the possibility to setup the maps containt in the map vote list depending on the players numbers connected on the server by using the configuration file named `mapvoteplayerscount.cfg`.
 
 # Installation
 
