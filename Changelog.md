@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 
 ### Mod
 
+* Reworked server demo record (tons of fix)
 * Demo listing in the UI supports subfolders
 * Auto demos and screenshots are now placed in subfolders based on the year and month
 * Fixed some translations getting nuked
@@ -59,6 +60,7 @@ See also [[Libs Changelog]].
 * Fixed flame chunck trajectory to be fps independent
 * Fixed steals disguises to be fps independent
 * Fixed muzzleTrace was snapped for nothing since it's not sent over network
+* Fixed lagometer with sv_fps different from 20
 * Lua
   * Updated to Lua lib 5.4.3
 
