@@ -32,7 +32,7 @@ See also [[Libs Changelog]].
 
 ### Mod
 
-* Reworked server demo record (tons of fix)
+* Reworked server demo record (tons of fixes)
 * Demo listing in the UI supports subfolders
 * Auto demos and screenshots are now placed in subfolders based on the year and month
 * Fixed some translations getting nuked
