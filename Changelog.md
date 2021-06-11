@@ -16,6 +16,7 @@ See also [[Libs Changelog]].
 ### Engine
 
 * Random crashes that were caused by non ascii characters
+* Fixed Sys_DestroyConsole was never call on quit
 
 #### Client
 
