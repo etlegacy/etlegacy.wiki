@@ -2,37 +2,37 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 ## Overview
 
-| Mod | Windows | Linux 32 bit | Linux 64 bit | macOS | Raspberry Pi |
+| Mod | Windows | Linux 32-bit | Linux 64-bit | macOS | Raspberry Pi |
 |---|---|---|---|---|---|
-| Legacy | ✔ | ✔ | ✔ | ✔(10.9-10.14)<br/>❌10.15 | ✔ |
-| ETPro  | ❌(client)<br/>✔(server) | ❌(client)<br/>✔(server) | ❌ | ❌ | ❌ |
-| ETrun | ✔ | ✔ | ✔ | ✔(10.9-10.14)<br/>❌10.15 | ❌ |
-| ETJump | ✔ | ✔ | ✔ | ❌ | ❌ |
-| N!tmod | ✔ | ✔ | ✔ | ✔(10.9-10.14)<br/>❌10.15 | ❌ |
-| Others | ✔ | ✔ | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
-| TC: Elite | ✔(client)<br/>❌(server) | ✔(client)<br/>❌(server) | ❌ | ❓(10.9-10.14)<br/>❌10.15+ | ❌ |
-| TC: CQB | ✔(client)<br/>❌(server) | ✔(client)<br/>❌(server) | ❌ | ❌ | ❌ |
+| Legacy | ✔️ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ✔️ |
+| ETPro  | ❌client<br/>✔️server | ❌client<br/>✔️server | ❌ | ❌ | ❌ |
+| ETrun | ✔️ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ❌ |
+| ETJump | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| N!tmod | ✔️ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ❌ |
+| Others | ✔️ | ✔️ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ |
+| TC: Elite | ✔️client<br/>❌server | ✔️client<br/>❌server | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ |
+| TC: CQB | ✔️client<br/>❌server | ✔️client<br/>❌server | ❌ | ❌ | ❌ |
 
 * **Legacy** is the default mod shipped with ET: Legacy.
-* **Others** include ETPub, Jaymod, NoQuarter, Silent, N!tmod, TJMod, ETNam.
+* **Others** include ETPub, Jaymod, NoQuarter, Silent, TJMod, ETNam.
 
 ## Notes
 
 ### General
 
-* Punkbuster enabled servers are not compatible. Read more [[here|FAQ#what-about-compatibility]].
+* PunkBuster enabled servers are not compatible. Read more [[here|FAQ#what-about-compatibility]].
 * ETPro does not work with the ET: Legacy client. ETPro servers without PunkBuster start fine. Read more [[here|FAQ#what-about-compatibility]].
 * True Combat: Elite and True Combat: CQB need server patches. Read more at [etlmodexep](https://github.com/illwieckz/etlmodexep) and [pimi](https://github.com/illwieckz/pimi) projects.
 
 ### Linux
 
-* The Linux 64-bit version of ET: Legacy clients can only connect to servers running mods providing a 64 bit version.
+* The Linux 64-bit version of ET: Legacy clients can only connect to servers running mods providing a 64-bit version.
 
 ### macOS
 
 * macOS 10.8 and older are not compatible.
 * On macOS 10.9 to 10.14, only Legacy mod is fully compatible. Other mods might or might not work. macOS 10.14+ seems especially problematic with other mods.
-* Starting with macOS 10.15, only 64 bit mod are compatible.
+* Starting with macOS 10.15, only 64-bit mods are compatible.
 * There is no Omni-bot available for macOS. You will not be able to spawn bots.
 
 ### Raspberry Pi
