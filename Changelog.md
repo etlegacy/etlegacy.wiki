@@ -62,6 +62,7 @@ See also [[Libs Changelog]].
 * Fixed steals disguises to be fps independent
 * Fixed muzzleTrace was snapped for nothing since it's not sent over network
 * Fixed lagometer with sv_fps different from 20
+* Made body hitbox height follow head animation
 * Lua
   * Updated to Lua lib 5.4.3
 
