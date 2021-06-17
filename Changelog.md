@@ -63,6 +63,7 @@ See also [[Libs Changelog]].
 * Fixed muzzleTrace was snapped for nothing since it's not sent over network
 * Fixed lagometer with sv_fps different from 20
 * Made body hitbox height follow head animation
+* Fix OID entity was ignored for construction box
 * Lua
   * Updated to Lua lib 5.4.3
 
