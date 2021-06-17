@@ -44,6 +44,7 @@ See also [[Libs Changelog]].
 * Added cg_drawEnvAwareness
 * Fixed LogExit possibly triggered twice with adverse effects (such as Prestige points autocollected)
 * Fixed adrenaline animation
+* Adjusted z velocity to emulate framerate-dependent behavior in g_fixedPhysics
 * Fixed map vote disable after regular vote
 * Fixed arty/airstrike impact timing to 750ms (vanilla)
 * Fixed arty/airstrike falling sounds wasn't played on some maps
