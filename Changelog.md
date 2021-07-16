@@ -24,6 +24,7 @@ See also [[Libs Changelog]].
 * Fixed ui_r_intensity/ui_r_mapoverbrightbits/ui_r_overBrightBits/com_fps option from UI trigger default config load
 * Fixed ui_r_intensity option from UI doesn't trigger vid_restart
 * Changed default IRC network to Libera.chat
+* Fixed player name buffer in CL_ServerStatusResponse
 
 #### Server
 
@@ -64,7 +65,9 @@ See also [[Libs Changelog]].
 * Fixed muzzleTrace was snapped for nothing since it's not sent over network
 * Fixed lagometer with sv_fps different from 20
 * Made body hitbox height follow head animation
-* Fix OID entity was ignored for construction box
+* Fixed OID entity was ignored for construction box
+* Fixed player name buffer length is some location
+* Changed bad userinfo client drop timeout to 0
 * Lua
   * Updated to Lua lib 5.4.3
 
