@@ -70,6 +70,7 @@ See also [[Libs Changelog]].
 * Changed bad userinfo client drop timeout to 0
 * Improved picking up weapon
 * Fixed 3rd person view by not applying zoom from weapon
+* Fixed entity num when trace start in solid
 * Lua
   * Updated to Lua lib 5.4.3
 
