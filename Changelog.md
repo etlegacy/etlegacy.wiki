@@ -15,7 +15,7 @@ See also [[Libs Changelog]].
 
 ### Engine
 
-* Random crashes that were caused by non ascii characters
+* Fixed random crashes caused by non ascii characters
 * Fixed Sys_DestroyConsole was never call on quit
 
 #### Client
@@ -41,7 +41,7 @@ See also [[Libs Changelog]].
 * Reworked HUD blood effects 
 * Added directional damage
 * Added cg_bloodFlashTime
-* Added teams chat icons directional on HUD (revive/medic/ammo/objectif) 
+* Added teams chat icons directional on HUD (revive/medic/ammo/objective) 
 * Added cg_drawEnvAwareness
 * Fixed LogExit possibly triggered twice with adverse effects (such as Prestige points autocollected)
 * Fixed adrenaline animation
@@ -52,7 +52,7 @@ See also [[Libs Changelog]].
 * Fixed arty/airstrike exploding inside room on some maps
 * Fixed arty/airstrike exploding in mid-air on some maps
 * Fixed airstrike plane wasn't visible on some maps
-* Added objectif indicator on HUD and compass
+* Added objective indicator on HUD and compass
 * Adjusted prone rotation
 * Adjusted proning transition
 * Fixed target_remove_powerups not updating flag counters
