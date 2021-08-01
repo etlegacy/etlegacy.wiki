@@ -25,6 +25,7 @@ See also [[Libs Changelog]].
 * Fixed ui_r_intensity option from UI doesn't trigger vid_restart
 * Changed default IRC network to Libera.chat
 * Fixed player name buffer in CL_ServerStatusResponse
+* Added con_background cvar to set solid color for console background.
 
 #### Server
 
@@ -68,9 +69,11 @@ See also [[Libs Changelog]].
 * Fixed OID entity was ignored for construction box
 * Fixed player name buffer length is some location
 * Changed bad userinfo client drop timeout to 0
+* Fixed g_fixedphysics slope
 * Improved picking up weapon
 * Fixed 3rd person view by not applying zoom from weapon
 * Fixed entity num when trace start in solid
+* Fixed rank computation with higher skill skipped
 * Lua
   * Updated to Lua lib 5.4.3
 
