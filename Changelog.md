@@ -89,6 +89,7 @@ See also [[Libs Changelog]].
 * Fixed infinite download loop when connecting to server
 * Fixed pack isolation with no pure servers
 * Added conversion for extended chars to utf-8 chars in output printing
+* Fixed skill rating score 0 displays as negative value
 
 #### Client
 
