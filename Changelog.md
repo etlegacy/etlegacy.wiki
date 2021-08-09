@@ -26,6 +26,10 @@ See also [[Libs Changelog]].
 * Changed default IRC network to Libera.chat
 * Fixed player name buffer in CL_ServerStatusResponse
 * Added con_background cvar to set solid color for console background.
+* OpenAl:
+  * Fixed source gain was too high
+  * Fixed minimal and maximum range source attenuation
+  * Changed attenuation model from Inverse (Doubling the distance halves the source gain) to Linear
 
 #### Server
 
@@ -76,6 +80,7 @@ See also [[Libs Changelog]].
 * Fixed rank computation with higher skill skipped
 * Fixed skill rating score 0 displays as negative value
 * Added dynamite sudden death (g_suddendeath)
+* Fixed framerate dependence issues
 * Lua
   * Updated to Lua lib 5.4.3
 
