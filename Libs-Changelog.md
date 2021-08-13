@@ -22,7 +22,7 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |libtheora	|Engine	|External	|1.1.1		|✔||http://www.xiph.org/downloads/
 |OpenAL	        |Engine	|External	|1.19.1		|❌(mingw)||https://github.com/kcat/openal-soft
 |SQLite	        |Engine	|External	|3.32.1		|⚠||https://www.sqlite.org/download.html
-|tinygettext	|Engine	|Internal	|git [commit 51d1adc](https://github.com/tinygettext/tinygettext/commit/51d1adc139568ca8bb50a9eecaf62ac0fbfa9803)|✔|adjust for pre-C++17, C++11 compatibility of older compilers	|https://github.com/tinygettext/tinygettext
+|tinygettext	|Engine	|Internal	|git [commit 51d1adc](https://github.com/tinygettext/tinygettext/commit/51d1adc139568ca8bb50a9eecaf62ac0fbfa9803)|✔|adjust for pre-C++17, C++11 compatibility|https://github.com/tinygettext/tinygettext
 |Lua	        |Mod	|External	|5.4.3	 |✔|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/2b774f0193c979fb699448c70b398cb8a6c5e93f)	|https://www.lua.org/
 |LuaSQL	        |Mod	|Internal	|2.6.0	 |✔|adjust [1](https://github.com/etlegacy/etlegacy/commit/1bfae65b93c0ba4879da7a6558372f32660299c5)	|https://github.com/keplerproject/luasql
 |Omni-bot	|Mod	|External	|0.86	 |✔|adjust [1](https://github.com/etlegacy/etlegacy/commit/6fe16c61a8af521734b0e781deeb2f504bf0e710)	|https://mygamingtalk.com/forums/forum/82-omnibot-development-and-discussion/ https://github.com/jswigart/omni-bot (stable) https://app.assembla.com/spaces/omnibot
