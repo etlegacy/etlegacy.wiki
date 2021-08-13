@@ -9,8 +9,8 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |Library   |Component   |Location   |Version   |Status   |Notes   |Link   |
 |:-:|:-:|:-:|:-:|:-:|:-:|---|
 |cURL	        |Engine	|External	|7.75.0	 |⚠||https://curl.haxx.se/
-|WolfSSL	|Engine	|External (Optional)	|4.7.0	 |⚠||https://www.wolfssl.com/
-|OpenSSL	|Engine	|External (Optional)	|1.1.1j	 |⚠||https://www.openssl.org/
+|WolfSSL	|Engine	|External 	|4.7.0	 |⚠||https://www.wolfssl.com/
+|OpenSSL	|Engine	|External 	|1.1.1j	 |⚠||https://www.openssl.org/
 |FreeType2	|Engine	|External	|2.10.2	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/36ae3e5fec80cdc238586d11253c3c5064285b59)	|https://www.freetype.org/
 |GLEW	        |Engine	|External	|2.1.0		|✔||http://glew.sourceforge.net/
 |SDL2	        |Engine	|External	|2.0.14		|⚠||https://www.libsdl.org/
