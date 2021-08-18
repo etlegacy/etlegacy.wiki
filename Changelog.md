@@ -17,6 +17,9 @@ See also [[Libs Changelog]].
 
 * Fixed random crashes caused by non ascii characters
 * Fixed Sys_DestroyConsole was never call on quit
+* Updated libs to
+  * LuaSQL 2.6.0
+  * latest tinygettext
 
 #### Client
 
