@@ -18,8 +18,7 @@ See also [[Libs Changelog]].
 * Fixed random crashes caused by non ascii characters
 * Fixed Sys_DestroyConsole was never call on quit
 * Updated libs to
-  * LuaSQL 2.6.0
-  * latest tinygettext
+  * Latest tinygettext
 
 #### Client
 
@@ -86,6 +85,7 @@ See also [[Libs Changelog]].
 * Fixed framerate dependence issues
 * Lua
   * Updated to Lua lib 5.4.3
+  * Updated to LuaSQL 2.6.0
 
 ## 2.77.1 (released 17/03/2021)
 
@@ -165,7 +165,6 @@ See also [[Libs Changelog]].
   * libjpeg-turbo 2.0.4
   * libpng 1.6.37
   * libogg 1.3.4
-  * LuaSQL 2.5.0
   * SQLite 3.32.1
 
 #### Client
@@ -515,6 +514,7 @@ See also [[Libs Changelog]].
 
 * Lua
   * Updated to Lua lib 5.4.0
+  * Updated to LuaSQL 2.5.0
   * Fixed/removed static classname of Lua entity create/fixed possible crash
   * Fixed Lua vm stack was uncontrollably growing after each hook callback call
   * Added constants for gamestates, teams and skills
