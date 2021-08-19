@@ -83,6 +83,8 @@ See also [[Libs Changelog]].
 * Fixed skill rating score 0 displays as negative value
 * Added dynamite sudden death (g_suddendeath)
 * Fixed framerate dependence issues
+* Fixed skill levels -1 display
+* Removed entities optimization hack
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
