@@ -86,6 +86,7 @@ See also [[Libs Changelog]].
 * Fixed skill levels -1 display
 * Removed entities optimization hack
 * Fixed unable to change follow when followed team went into limbo
+* Fixed scoped FG42 giving light weapons xp
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
