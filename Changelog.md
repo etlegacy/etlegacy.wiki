@@ -85,6 +85,7 @@ See also [[Libs Changelog]].
 * Fixed framerate dependence issues
 * Fixed skill levels -1 display
 * Removed entities optimization hack
+* Fixed unable to change follow when followed team went into limbo
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
