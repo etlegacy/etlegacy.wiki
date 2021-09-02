@@ -28,7 +28,7 @@ See also [[Libs Changelog]].
 * Changed default IRC network to Libera.chat
 * Fixed player name buffer in CL_ServerStatusResponse
 * Added con_background cvar to set solid color for console background.
-* OpenAl:
+* OpenAL:
   * Fixed source gain was too high
   * Fixed minimal and maximum range source attenuation
   * Changed attenuation model from Inverse (Doubling the distance halves the source gain) to Linear
