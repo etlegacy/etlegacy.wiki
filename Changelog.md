@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
   * Fixed source gain was too high
   * Fixed minimal and maximum range source attenuation
   * Changed attenuation model from Inverse (Doubling the distance halves the source gain) to Linear
+* Changed default sound backend to SDL2
 
 #### Server
 
