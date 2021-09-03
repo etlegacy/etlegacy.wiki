@@ -88,6 +88,8 @@ See also [[Libs Changelog]].
 * Removed entities optimization hack
 * Fixed unable to change follow when followed team went into limbo
 * Fixed scoped FG42 giving light weapons xp
+* Changed allowed FOV range to [75 - 160]
+* Fixed instant dynamite throw when switched to it and fire button is held down
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
