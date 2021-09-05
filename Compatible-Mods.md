@@ -2,9 +2,9 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 ## Overview
 
-| Mod | Windows | Linux 32-bit | Linux 64-bit | macOS | Raspberry Pi |
+| Mod | Windows | Linux 32-bit | Linux 64-bit | macOS (Intel) | Raspberry Pi |
 |---|---|---|---|---|---|
-| Legacy | ✔️ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ✔️ |
+| Legacy | ✔️ | ✔️ | ✔️ | ✔️10.9-10.15 | ✔️ |
 | ETPro  | ❌client<br/>✔️server | ❌client<br/>✔️server | ❌ | ❌ | ❌ |
 | ETrun | ✔️ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ❌ |
 | ETJump | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -30,9 +30,11 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 ### macOS
 
-* macOS 10.8 and older are not compatible.
-* On macOS 10.9 to 10.14, only Legacy mod is fully compatible. Other mods might or might not work. macOS 10.14+ seems especially problematic with other mods.
-* Starting with macOS 10.15, only 64-bit mods are compatible.
+* macOS version compatibility
+  * 10.8 and older: not compatible.
+  * 10.9 to 10.14: only Legacy mod is fully compatible. Other mods might or might not work.
+  * 10.15 and newer: only 64-bit mods are compatible.
+* Apple M1 SoC machines are not natively compatible.
 * There is no Omni-bot available for macOS. You will not be able to spawn bots.
 
 ### Raspberry Pi
