@@ -90,6 +90,10 @@ See also [[Libs Changelog]].
 * Fixed scoped FG42 giving light weapons xp
 * Changed allowed FOV range to [75 - 160]
 * Fixed instant dynamite throw when switched to it and fire button is held down
+* Fixed overkill damage counting towards stats
+* Changed height of dead and wounded players bounding box (from 24 to 0)
+* Added cg_simpleItemsScale (range 0.25-1.5)
+* Fixed dynamite being thrown inadvertently in some case
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
