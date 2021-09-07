@@ -94,6 +94,8 @@ See also [[Libs Changelog]].
 * Changed height of dead and wounded players bounding box (from 24 to 0)
 * Added cg_simpleItemsScale (range 0.25-1.5)
 * Fixed dynamite being thrown inadvertently in some case
+* Fixed FT weapon icons when player use tank/MG nest
+* Fixed wounded player stuck in solid while mid-air
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
