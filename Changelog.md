@@ -96,6 +96,7 @@ See also [[Libs Changelog]].
 * Fixed dynamite being thrown inadvertently in some case
 * Fixed FT weapon icons when player use tank/MG nest
 * Fixed wounded player stuck in solid while mid-air
+* Added fireteam name and location customization cvars
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
