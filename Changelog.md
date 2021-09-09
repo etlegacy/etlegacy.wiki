@@ -97,6 +97,7 @@ See also [[Libs Changelog]].
 * Fixed FT weapon icons when player use tank/MG nest
 * Fixed wounded player stuck in solid while mid-air
 * Added fireteam name and location customization cvars
+* Fixed ammo not despawning after pickup for fieldop that changed class
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
