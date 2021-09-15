@@ -79,7 +79,6 @@ See also [[Libs Changelog]].
 * Fixed g_fixedphysics slope
 * Improved picking up weapon
 * Fixed 3rd person view by not applying zoom from weapon
-* Fixed entity num when trace start in solid
 * Fixed rank computation with higher skill skipped
 * Fixed skill rating score 0 displays as negative value
 * Added dynamite sudden death (g_suddendeath)
@@ -95,9 +94,12 @@ See also [[Libs Changelog]].
 * Added cg_simpleItemsScale (range 0.25-1.5)
 * Fixed dynamite being thrown inadvertently in some case
 * Fixed FT weapon icons when player use tank/MG nest
-* Fixed wounded player stuck in solid while mid-air
 * Added fireteam name and location customization cvars
 * Fixed ammo not despawning after pickup for fieldop that changed class
+* Fixed trace failing when start point inside bbox
+* Fixed knife hits being blocked by corpses bbox
+* Fixed wounded players getting stuck in solids
+* Fixed corpses clipping to solids on suicide animation
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
