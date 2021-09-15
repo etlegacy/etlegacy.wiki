@@ -79,7 +79,6 @@ See also [[Libs Changelog]].
 * Fixed g_fixedphysics slope
 * Improved picking up weapon
 * Fixed 3rd person view by not applying zoom from weapon
-* Fixed rank computation with higher skill skipped
 * Fixed skill rating score 0 displays as negative value
 * Added dynamite sudden death (g_suddendeath)
 * Fixed framerate dependence issues
