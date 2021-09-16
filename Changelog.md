@@ -99,6 +99,7 @@ See also [[Libs Changelog]].
 * Fixed knife hits being blocked by corpses bbox
 * Fixed wounded players getting stuck in solids
 * Fixed corpses clipping to solids on suicide animation
+* Fixed items falling through some surfaces
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
