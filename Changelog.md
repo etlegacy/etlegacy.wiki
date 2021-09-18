@@ -28,6 +28,7 @@ See also [[Libs Changelog]].
 * Changed default IRC network to Libera.chat
 * Fixed player name buffer in CL_ServerStatusResponse
 * Added con_background cvar to set solid color for console background.
+* Fixed vanilla patch collision on 2.60b servers
 * OpenAL:
   * Fixed source gain was too high
   * Fixed minimal and maximum range source attenuation
@@ -105,6 +106,7 @@ See also [[Libs Changelog]].
 * Fixed divide by 0 crash with g_heavyWeaponRestriction set to 0
 * Fixed dynamite chaining deleting non armed dynamites
 * Fixed dynamite chaining on multi-stage objs
+* Removed g_dynamiteChaining 
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
