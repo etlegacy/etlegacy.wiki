@@ -59,6 +59,7 @@ See also [[Libs Changelog]].
 * Fixed arty/airstrike falling sounds wasn't played on some maps
 * Fixed arty/airstrike exploding inside room on some maps
 * Fixed arty/airstrike exploding in mid-air on some maps
+* Fixed arty/airstrike shells getting stuck on patch meshes
 * Fixed airstrike plane wasn't visible on some maps
 * Added objective indicator on HUD and compass
 * Adjusted prone rotation
@@ -98,8 +99,12 @@ See also [[Libs Changelog]].
 * Fixed trace failing when start point inside bbox
 * Fixed knife hits being blocked by corpses bbox
 * Fixed wounded players getting stuck in solids
-* Fixed corpses clipping to solids on suicide animation
 * Fixed items falling through some surfaces
+* Fixed corpses clipping to solids on suicide animation
+* Fixed corpses going underground when selfkilling mid-air
+* Fixed divide by 0 crash with g_heavyWeaponRestriction set to 0
+* Fixed dynamite chaining deleting non armed dynamites
+* Fixed dynamite chaining on multi-stage objs
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
