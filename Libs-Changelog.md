@@ -27,8 +27,8 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |minizip	|Engine	|External	|1.1		|✔||http://www.zlib.net/
 |libjpeg-turbo	|Engine	|External	|2.0.4	 |⚠|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/d556a992d658803acccb69837ce3ced8f17a2e0b)|http://libjpeg-turbo.virtualgl.org/
 |libpng	        |Engine	|External	|1.6.37		|✔||http://www.libpng.org/pub/png/libpng.html
-|libogg	        |Engine	|External	|1.3.4		|⚠||http://www.xiph.org/downloads/
-|libvorbis	|Engine	|External	|1.3.6		|⚠||http://www.xiph.org/downloads/
+|libogg	        |Engine	|External	|1.3.5		|✔||http://www.xiph.org/downloads/
+|libvorbis	|Engine	|External	|1.3.7		|✔||http://www.xiph.org/downloads/
 |libtheora	|Engine	|External	|1.1.1		|✔||http://www.xiph.org/downloads/
 |OpenAL	        |Engine	|External	|1.19.1		|❌(mingw)||https://github.com/kcat/openal-soft
 |SQLite	        |Engine	|External	|3.36.1		|✔||https://www.sqlite.org/download.html
