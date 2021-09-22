@@ -18,6 +18,11 @@ See also [[Libs Changelog]].
 * Fixed random crashes caused by non ascii characters
 * Fixed Sys_DestroyConsole was never call on quit
 * Updated libs to
+  * WolfSSL 4.8.1
+  * OpenSSL 1.1.1l
+  * libogg 1.3.5
+  * libvorbis 1.3.7
+  * SQLite 3.36.1
   * Latest tinygettext
 
 #### Client
