@@ -23,6 +23,7 @@ See also [[Libs Changelog]].
   * libogg 1.3.5
   * libvorbis 1.3.7
   * SQLite 3.36.1
+  * SDL 2.0.16
   * Latest tinygettext
 
 #### Client
