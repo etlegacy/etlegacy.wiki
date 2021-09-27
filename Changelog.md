@@ -119,6 +119,9 @@ See also [[Libs Changelog]].
 * Fixed client set firing flag while noclipping
 * Fixed rifle swapping to riflenade when out of ammo
 * Fixed antiwarp locking players in place on respawn forever on high pings
+* Improved stand suicides animation (slight faster)
+* Added crouch and prone suicide animations
+
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
