@@ -112,7 +112,10 @@ See also [[Libs Changelog]].
 * Fixed divide by 0 crash with g_heavyWeaponRestriction set to 0
 * Fixed dynamite chaining deleting non armed dynamites
 * Fixed dynamite chaining on multi-stage objs
-* Removed g_dynamiteChaining 
+* Removed g_dynamiteChaining
+* Fixed axis soldier spawning with extra flamethrower ammo
+* Fixed client set firing flag while noclipping
+* Fixed rifle swapping to riflenade when out of ammo
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
