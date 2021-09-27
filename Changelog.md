@@ -11,6 +11,7 @@ See also [[Libs Changelog]].
 * Enabled Relative Mouse by default when greater than Android 6.0.1 Version
 * Fixed Android Back Button breaking keyboard input
 * Fixed Legacy pk3 not being copied to internal storage of phone
+* Support for armeabi-v7a and arm64-v8a
 * Initial support
 
 ### Engine
