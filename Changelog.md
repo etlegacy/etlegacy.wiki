@@ -116,6 +116,7 @@ See also [[Libs Changelog]].
 * Fixed axis soldier spawning with extra flamethrower ammo
 * Fixed client set firing flag while noclipping
 * Fixed rifle swapping to riflenade when out of ammo
+* Fixed antiwarp locking players in place on respawn forever on high pings
 * Lua
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
