@@ -121,6 +121,9 @@ See also [[Libs Changelog]].
 * Fixed antiwarp locking players in place on respawn forever on high pings
 * Improved stand suicides animation (slight faster)
 * Added crouch and prone suicide animations
+* Added g_dropObjDelay for delay time when dropping and picking obj back up
+* Changed crouch bbox height (slightly raise from 18 to 21)
+* Added creating/joining a fireteam automatic (g_autoFireteams 2)
 
 * Lua
   * Updated to Lua lib 5.4.3
