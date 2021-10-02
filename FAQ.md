@@ -207,9 +207,15 @@ By default ET: Legacy sets the game resolution to the used OS desktop resolution
 ### Raspberry Pi 4
 
 When you want to run ET: Legacy on your RPI 4, you need to be sure that correct OS is installed. As for now its only armv7 based OS and you need to
+set/enable/disable few thing.
 
+1. Comment dtoverlay=vc4-kms-v3d in config.txt
+2. Set memory_split for your GPU to 192 minimum (You can use raspi-config to do it or config.txt)
+3. Set Fake-KMS GL Driver
+4. Reboot
+5. Type below command
 ```
-export LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/ 
+export LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/libGLESv1_CM.so.1
 ```
 
 You will have to do this everytime you shutdown/restart your RPI unless you add it to ```.bashrc``` file and load it ```source ~/.bashrc```
