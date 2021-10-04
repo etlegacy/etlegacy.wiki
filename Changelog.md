@@ -4,7 +4,22 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.78 (work in progress)
+## 2.79 (work in progress)
+
+### Android
+
+### Engine
+
+#### Client
+
+#### Server
+
+### Mod
+
+* Adjusted cg_simpleItems values (1 = Yes except objectives, 2 = Yes)
+
+
+## 2.78 (released 01/10/2021)
 
 ### Android
 
