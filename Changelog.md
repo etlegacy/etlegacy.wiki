@@ -12,6 +12,8 @@ See also [[Libs Changelog]].
 
 #### Client
 
+* Adjusted Linux menu launcher to automatically start with the dedicated GPU instead of iGPU
+
 #### Server
 
 ### Mod
