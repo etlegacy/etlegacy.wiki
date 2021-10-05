@@ -29,7 +29,7 @@ On Mac or Linux:
 
 ### git pre-commit hook
 
-Git can execute scripts before doing the actual commit. This pre-commit script can be saved as .git/hooks/pre-commit and will check all modified files if they can be uncrustified.
+Git can execute scripts before doing the actual commit. This pre-commit script can be saved as `.git/hooks/pre-commit` and will check all modified files if they can be uncrustified.
 
 If there are crustified files, it will issue a warning and abort the commit.
 
