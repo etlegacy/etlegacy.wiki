@@ -40,7 +40,7 @@ There are two aspects to this project:
 * An updated game engine, **ET: Legacy**, which aims to fix bugs and security exploits, remove old dependencies, add useful features and modernize its graphics while still remaining compatible with ET 2.60b and as many of its mods as possible.
 * A new mod, **Legacy**, which aims to add many useful features and improvements while staying close to the original gameplay, as well as being lightweight and extensible through Lua scripts.
 
-[[Read more|About]].
+See [[About]].
 
 ### What about compatibility?
 
@@ -84,7 +84,7 @@ Note the Legacy mod provided with ET: Legacy aims to be a viable and up-to-date 
 
 * Omni-bot is not compatible with macOS and you will therefore not be able to spawn bots on a local server.
 
-[[Read more|Compatible Mods]].
+See [[Compatible Mods]].
 
 #### Linux 64 bit
 
@@ -94,7 +94,7 @@ Linux 64 bit ET: Legacy clients can only connect to servers running mods providi
 
 Note that if you want to **be able to play 32 bit only mods**, you should **install the Linux 32 bit version**. Don't forget to install the required 32 bit libraries on your 64 bit machine!
 
-[[Read more|Compatible Mods]].
+See [[Compatible Mods]].
 
 ### What about security?
 
@@ -136,7 +136,7 @@ While the engine and game source code have been released under a free and open s
 
 We have tried to contact the IP owners asking for the release of the original game assets under a license permitting use, modification and redistribution, but without much success.
 
-[[Read more|Open letter]].
+See [[Open letter]].
 
 ### When will the next version be released?
 
@@ -156,7 +156,7 @@ In order to run ET: Legacy, you'll **need to copy assets** from an original Wolf
 
 Our installer do it for you, but you can also manually download them legally and for free from the [official Splash Damage website](http://www.splashdamage.com/content/download-wolfenstein-enemy-territory).
 
-Make sure the following genuine Wolf: ET files are copied to the `etmain` folder of your ET: Legacy installation directory ([[fs_basepath|Path and File Structure]]):
+Make sure the following genuine Wolf: ET files are copied to the `etmain` folder of your ET: Legacy installation directory (`fs_basepath`):
 
 * pak0.pk3
 * pak1.pk3
@@ -164,11 +164,13 @@ Make sure the following genuine Wolf: ET files are copied to the `etmain` folder
 
 > Only add the files to your `fs_basepath`! Having them in both the `fs_basepath` and `fs_homepath` will lead to an error.
 
+See [[Path and File Structure]].
+
 ### Can I overwrite my previous Wolfenstein: Enemy Territory installation?
 
 **No**. Don't try to overwrite an existing Wolfenstein: Enemy Territory installation. Choose a different folder! Also, do not try to overwrite a previous ET: Legacy version. Uninstall it first!
 
-[[Read more|Installation]].
+See [[Installation]].
 
 ### Can I install ET: Legacy alongside the original Wolfenstein: Enemy Territory installation?
 
@@ -180,7 +182,7 @@ Make sure the following genuine Wolf: ET files are copied to the `etmain` folder
 
 Note however that all ET: Legacy installations will share the same `fs_homepath` by default.
 
-[[Read more|Path and File Structure]].
+See [[Path and File Structure]].
 
 ## Setting up
 
@@ -206,19 +208,19 @@ By default ET: Legacy sets the game resolution to the used OS desktop resolution
 
 ### Raspberry Pi 4
 
-When you want to run ET: Legacy on your RPI 4, you need to be sure that correct OS is installed. As for now its only armv7 based OS and you need to
-set/enable/disable few thing.
+When you want to run ET: Legacy on your RPI 4, you need to be sure that the correct OS is installed. As for now its only armv7 based OS and you need to
+set/enable/disable a few things:
 
-1. Comment dtoverlay=vc4-kms-v3d in config.txt
-2. Set memory_split for your GPU to 192 minimum (You can use raspi-config to do it or config.txt)
-3. Set Fake-KMS GL Driver
+1. Comment `dtoverlay=vc4-kms-v3d` in `config.txt`
+2. Set `memory_split` for your GPU to `192` minimum (you can use `raspi-config` to do it or edit `config.txt`)
+3. Set the Fake-KMS GL driver
 4. Reboot
-5. Type below command
+5. Type the below command
 ```
 export LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/libGLESv1_CM.so.1
 ```
 
-You will have to do this everytime you shutdown/restart your RPI unless you add it to ```.bashrc``` file and load it ```source ~/.bashrc```
+This change will not be permanent and lost at each restart, but it can be automatically enabled by adding it to the `.bashrc` file. Load it immediately with `source ~/.bashrc`.
 
 ## Troubleshooting
 
@@ -226,7 +228,9 @@ You will have to do this everytime you shutdown/restart your RPI unless you add 
 
 #### ERROR: Connection aborted - corrupt/duplicate official pak file server installation
 
-This is a server side issue and clients can't fix it. In most cases there are duplicate .pk3 files in `fs_homepath` *and* `fs_basepath` on the server. Admins should remove the files from `fs_homepath`. See [[Path and File Structure]].
+This is a server side issue and clients can't fix it. In most cases there are duplicate .pk3 files in `fs_homepath` *and* `fs_basepath` on the server. Admins should remove the files from `fs_homepath`.
+
+See [[Path and File Structure]].
 
 #### Unknown Event: 129
 
@@ -235,10 +239,6 @@ When you have a dll of a mod in `fs_homepath` and you connect to a server the ve
 #### Axis players hear allied sound announcements and vice versa
 
 Same reason as for the **Unknown Event** issue.
-
-#### ERROR: BG_IndexForString: unknown token 'Tripmine’
-
-This means you do not have `pak3.pk3` in your path or the legacy client mod file (cgame) is not loaded.
 
 #### ERROR: VM_Create on UI failed
 
@@ -262,6 +262,8 @@ The Windows installer will propose you to install it if it is not detected on yo
 #### I can't connect with the Linux 64-bit client
 
 As mentioned above, Linux 64 bit clients are only compatible with mods providing a 64 bit version. Opt for the 32 bit version if you want to play other mods.
+
+See [[Compatible Mods]].
 
 #### I have extremely low FPS on my AMD Radeon graphics card
 
