@@ -92,6 +92,8 @@ You can manually download them legally and for free from the [official Splash Da
 
 You need `pak0.pk3`, `pak1.pk3` and `pak2.pk3` and these files must be placed either in `~/.etlegacy/etmain` or in the `/usr/lib/etlegacy/etmain/` directory.
 
+> **Note:**: Only the `pak0.pk3` is technically required for a server running Legacy mod, but other third-party mods might require `pak1.pk3` and `pak2.pk3` as well.
+
 ## Package testing
 
 Run the game:
