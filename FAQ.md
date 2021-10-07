@@ -283,10 +283,6 @@ As mentioned above, Linux 64 bit clients are only compatible with mods providing
 
 See [[Compatible Mods]].
 
-#### I have extremely low FPS on my AMD Radeon graphics card
-
-Try using `r_primitives 2`. Don't forget to restart the renderer with `vid_restart`.
-
 #### No sound - audio driver not found
 
 If you get the following, ensure you have PulseAudio installed.
