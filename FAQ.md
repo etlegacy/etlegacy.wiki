@@ -19,6 +19,7 @@ Frequently Asked Questions.
   * [Can I have multiple installations in parallel?](#can-i-have-multiple-installations-in-parallel)
   * [I want to play ET: Legacy on my Linux system. Which version should I use, 32 or 64 bit?](#i-want-to-play-et-legacy-on-my-linux-system-which-version-should-i-use-32-or-64-bit)
   * [I want to install ET: Legacy on my Linux server. Which version should I use, 32 or 64 bit?](#i-want-to-install-et-legacy-on-my-linux-server-which-version-should-i-use-32-or-64-bit)
+  * [How to install on Raspberry Pi 4?](#how-to-install-on-raspberry-pi-4)
 * [Setting up](#setting-up)
   * [Can I use my ET config files for ET: Legacy?](#can-i-use-my-et-config-files-for-et-legacy)
   * [Why is the field of view different on Legacy mod?](#why-is-the-field-of-view-different-on-legacy-mod)
@@ -200,6 +201,23 @@ If you want to install a third party mods that is only available in 32 bit, then
 
 See [[Compatible Mods]].
 
+
+### How to install on Raspberry Pi 4?
+
+When you want to run ET: Legacy on your RPI 4, you need to be sure that the correct OS is installed. As for now its only armv7 based OS and you need to
+set/enable/disable a few things:
+
+1. Comment `dtoverlay=vc4-kms-v3d` in `config.txt`
+2. Set `memory_split` for your GPU to `192` minimum (you can use `raspi-config` to do it or edit `config.txt`)
+3. Set the Fake-KMS GL driver
+4. Reboot
+5. Type the below command
+```
+export LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/libGLESv1_CM.so.1
+```
+
+This change will not be permanent and lost at each restart, but it can be automatically enabled by adding it to the `.bashrc` file. Load it immediately with `source ~/.bashrc`.
+
 ## Setting up
 
 ### Can I use my ET config files for ET: Legacy?
@@ -221,22 +239,6 @@ The particles effects (**cg_wolfparticles**) were allowed to be turned down beca
 By default ET: Legacy sets the game resolution to the used OS desktop resolution. This wasn't the default behaviour of vanilla ET and the resolution set by ET: Legacy might be higher compared to vanilla ET especially when widescreen devices are plugged in. But higher resolutions require more calculations and as result FPS may not be satisfactory anymore.
 * If you want to compare FPS (ET vs. ET: Legacy), choose the same resolution as used in vanilla ET.
 * If you want to increase FPS in general, lower the game resolution but keep your aspect ratio.
-
-### Raspberry Pi 4
-
-When you want to run ET: Legacy on your RPI 4, you need to be sure that the correct OS is installed. As for now its only armv7 based OS and you need to
-set/enable/disable a few things:
-
-1. Comment `dtoverlay=vc4-kms-v3d` in `config.txt`
-2. Set `memory_split` for your GPU to `192` minimum (you can use `raspi-config` to do it or edit `config.txt`)
-3. Set the Fake-KMS GL driver
-4. Reboot
-5. Type the below command
-```
-export LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/libGLESv1_CM.so.1
-```
-
-This change will not be permanent and lost at each restart, but it can be automatically enabled by adding it to the `.bashrc` file. Load it immediately with `source ~/.bashrc`.
 
 ## Troubleshooting
 
