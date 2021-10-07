@@ -17,6 +17,8 @@ Frequently Asked Questions.
   * [Can I overwrite my previous Wolfenstein: Enemy Territory installation?](#can-i-overwrite-my-previous-wolfenstein-enemy-territory-installation)
   * [Can I install ET: Legacy alongside the original Wolfenstein: Enemy Territory installation?](#can-i-install-et-legacy-alongside-the-original-wolfenstein-enemy-territory-installation)
   * [Can I have multiple installations in parallel?](#can-i-have-multiple-installations-in-parallel)
+  * [I want to play ET: Legacy on my Linux system. Which version should I use, 32 or 64 bit?](#i-want-to-play-et-legacy-on-my-linux-system-which-version-should-i-use-32-or-64-bit)
+  * [I want to install ET: Legacy on my Linux server. Which version should I use, 32 or 64 bit?](#i-want-to-install-et-legacy-on-my-linux-server-which-version-should-i-use-32-or-64-bit)
 * [Setting up](#setting-up)
   * [Can I use my ET config files for ET: Legacy?](#can-i-use-my-et-config-files-for-et-legacy)
   * [Why is the field of view different on Legacy mod?](#why-is-the-field-of-view-different-on-legacy-mod)
@@ -183,6 +185,20 @@ See [[Installation]].
 Note however that all ET: Legacy installations will share the same `fs_homepath` by default.
 
 See [[Path and File Structure]].
+
+### I want to play ET: Legacy on my Linux system. Which version should I use, 32 or 64 bit?
+
+**It depends**. If you only want to play Legacy mod, or one of the other mods provided in 64 bit, install the 64 bit version.
+If you want to be able to play third party mods that are only available in 32 bit, install the 32 bit version. In that case, you will have to install all required libs in 32 bits, including the entire graphics stack.
+
+See [[Compatible Mods]].
+
+### I want to install ET: Legacy on my Linux server. Which version should I use, 32 or 64 bit?
+
+**It depends**. If you only want to install Legacy mod, or one of the other mods provided in 64 bit, install the 64 bit version. It is much simpler.
+If you want to install a third party mods that is only available in 32 bit, then install the 32 bit version. In that case, you will have to install all required libs in 32 bits.
+
+See [[Compatible Mods]].
 
 ## Setting up
 
