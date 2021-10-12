@@ -234,6 +234,8 @@ On Legacy mod, the default **cg_fov** value results in a natural horizontal fiel
 
 The particles effects (**cg_wolfparticles**) were allowed to be turned down because not all computers might have had the graphical power to display them. Some other smoke effects  were still enabled by default for everybody because they were critical to the gameplay (f.e. covops smoke). However, it is clear that in modern days many players disable particles to have a gameplay advantage (f.e. to see better through explosions). The purpose of that cvar doesn't exist anymore, but was still used as a "basic" wallhack.
 
+In addition to being mandatory, the particles effect has been reworked to be less visually intrusive. It should therefore provide a good balance between fair and pleasant gameplay.
+
 ### My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?
 
 By default ET: Legacy sets the game resolution to the used OS desktop resolution. This wasn't the default behaviour of vanilla ET and the resolution set by ET: Legacy might be higher compared to vanilla ET especially when widescreen devices are plugged in. But higher resolutions require more calculations and as result FPS may not be satisfactory anymore.
