@@ -13,13 +13,18 @@ See also [[Libs Changelog]].
 #### Client
 
 * Adjusted Linux menu launcher to automatically start with the dedicated GPU instead of iGPU
+* Fixed mouse focus issue due to HDPI scaling by temporarily reverting to SDL 2.0.14 (windows only)
 
 #### Server
 
 ### Mod
 
 * Adjusted cg_simpleItems values (1 = Yes except objectives, 2 = Yes)
-
+* Added chat customizability options
+* Changed demo status message to a HUD element and simplified it by default
+* Added mission time in warmup on scoreboard and HUD
+* Added selective weapon animations display
+* Added delta time display in 2nd round of SW mode
 
 ## 2.78 (released 01/10/2021)
 
