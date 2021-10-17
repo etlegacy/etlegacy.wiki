@@ -4,7 +4,7 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.79 (work in progress)
+## 2.78.1 (work in progress)
 
 ### Android
 
