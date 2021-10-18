@@ -14,6 +14,7 @@ See also [[Libs Changelog]].
 
 * Adjusted Linux menu launcher to automatically start with the dedicated GPU instead of iGPU
 * Fixed mouse focus issue due to HDPI scaling by temporarily reverting to SDL 2.0.14 (windows only)
+* Fixed brightness changing multiple times while loading map
 
 #### Server
 
@@ -25,6 +26,9 @@ See also [[Libs Changelog]].
 * Added mission time in warmup on scoreboard and HUD
 * Added selective weapon animations display
 * Added delta time display in 2nd round of SW mode
+* Added cg_drawUnit to set unit system
+* Changed cg_drawspeed to work with cg_drawUnit
+* Added unit distances to objective awarness
 
 ## 2.78 (released 01/10/2021)
 
