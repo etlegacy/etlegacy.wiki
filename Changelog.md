@@ -15,6 +15,7 @@ See also [[Libs Changelog]].
 * Adjusted Linux menu launcher to automatically start with the dedicated GPU instead of iGPU
 * Fixed mouse focus issue due to HDPI scaling by temporarily reverting to SDL 2.0.14 (windows only)
 * Fixed brightness changing multiple times while loading map
+* Fixed raw input on Linux
 
 #### Server
 
@@ -68,7 +69,6 @@ See also [[Libs Changelog]].
   * Fixed minimal and maximum range source attenuation
   * Changed attenuation model from Inverse (Doubling the distance halves the source gain) to Linear
 * Changed default sound backend to SDL2
-* Fixed raw input on Linux
 
 #### Server
 
