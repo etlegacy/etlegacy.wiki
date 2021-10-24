@@ -123,7 +123,7 @@ Along countless bug fixes, some other issues that were left unfixed for many yea
 
 * **Visible leaning:** it is not possible anymore to simply wait around a corner while being completely invisible.
 * **Smaller hitboxes:** body boxes have been lowered to shoulder level. It is not possible anymore to get body hits when missing headshots.
-* **Mandatory explosions:** explosions display cannot be disabled entirely anymore, but the effect has been reworked to be less intrusive.
+* **Mandatory explosions:** explosions display cannot be disabled entirely anymore, but the effects have been reworked to be less intrusive.
 
 #### Shortcoming
 
@@ -166,6 +166,8 @@ Make sure the following genuine Wolf: ET files are copied to the `etmain` folder
 * pak2.pk3
 
 > Only add the files to your `fs_basepath`! Having them in both the `fs_basepath` and `fs_homepath` will lead to an error.
+
+> Legacy mod technically only requires the pak0.pk3 file, but some third party mods might additionally require the pak1.pk3 and pak2.pk3 files.
 
 See [[Path and File Structure]].
 
