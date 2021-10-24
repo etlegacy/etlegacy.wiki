@@ -23,6 +23,7 @@ To start a server with default config:
 See also the comments in the default config files provided in the `etmain` directory:
 
 * [etl_server.cfg](https://raw.githubusercontent.com/etlegacy/etlegacy/master/misc/etmain/etl_server.cfg)
+* [etl_server_comp.cfg](https://raw.githubusercontent.com/etlegacy/etlegacy/master/misc/etmain/etl_server_comp.cfg)
 * [legacy.cfg](https://raw.githubusercontent.com/etlegacy/etlegacy/master/misc/etmain/legacy.cfg)
 
 Ensure values are surrounded by quotation marks.
