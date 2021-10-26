@@ -30,6 +30,9 @@ See also [[Libs Changelog]].
 * Added cg_drawUnit to set unit system
 * Changed cg_drawspeed to work with cg_drawUnit
 * Added unit distances to objective awarness
+* Fixed demo grenadecam bind not being drawn
+* Fixed cursor hint position on ultra wide screen
+* Changed objective status icons and separated from powerups to lessen potential confusion
 
 ## 2.78 (released 01/10/2021)
 
