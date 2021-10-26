@@ -25,6 +25,7 @@ Frequently Asked Questions.
   * [Why is the field of view different on Legacy mod?](#why-is-the-field-of-view-different-on-legacy-mod)
   * [Why can't the particles effect be disabled on Legacy mod?](#why-cant-the-particles-effect-be-disabled-on-legacy-mod)
   * [My FPS are poor compared to Wolfenstein: Enemy Territory. What do I do?](#my-fps-are-poor-compared-to-wolfenstein-enemy-territory-what-do-i-do)
+  * [I don't like any of the default HUDs layout. Can I use my own?](#i-dont-like-any-of-the-default-huds-layout-can-i-use-my-own)
 * [Troubleshooting](#troubleshooting)
   * [General issues](#general-issues)
   * [Windows issues](#windows-issues)
@@ -243,6 +244,10 @@ In addition to being mandatory, the particles effect has been reworked to be les
 By default ET: Legacy sets the game resolution to the used OS desktop resolution. This wasn't the default behaviour of vanilla ET and the resolution set by ET: Legacy might be higher compared to vanilla ET especially when widescreen devices are plugged in. But higher resolutions require more calculations and as result FPS may not be satisfactory anymore.
 * If you want to compare FPS (ET vs. ET: Legacy), choose the same resolution as used in vanilla ET.
 * If you want to increase FPS in general, lower the game resolution but keep your aspect ratio.
+
+### I don't like any of the default HUDs layout. Can I use my own?
+
+Yes. The HUD can be personalized. See [[Set-up-Features|Set-up-Features#custom-huds]].
 
 ## Troubleshooting
 
