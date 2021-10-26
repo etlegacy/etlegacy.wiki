@@ -139,6 +139,26 @@ Enable team balancing:
 
 ## Client
 
+### Custom HUD
+
+Custom HUDs can be written by copying and editing the [huds.hud](https://github.com/etlegacy/etlegacy/blob/master/etmain/ui/huds.hud) to `<fs_homepath>/legacy/huds.dat`.
+
+Each HUD requires a unique HUD number and then each element can be modified:
+
+* position x
+* position y
+* width
+* height
+* component style
+* visibility (boolean)
+
+A single file can contain multiple HUD configurations.
+> The **hudnumber** value must be unique, if not then the HUD will be discarded
+
+To lead the HUD, you can 
+* switch to it with `/cg_altHud <hudnumber>`
+* live reload it with `/readhuds`
+
 ### Built-in minimizer
 
 Simply press `ALT + TAB` to minimize or maximize the game. This is much faster than Wolfenstein: Enemy Territory.
