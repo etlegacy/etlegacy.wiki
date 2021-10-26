@@ -139,7 +139,7 @@ Enable team balancing:
 
 ## Client
 
-### Custom HUD
+### Custom HUDs
 
 Custom HUDs can be written by copying and editing the [huds.hud](https://github.com/etlegacy/etlegacy/blob/master/etmain/ui/huds.hud) to `<fs_homepath>/legacy/huds.dat`.
 
