@@ -35,6 +35,7 @@ See also [[Libs Changelog]].
 * Changed objective status icons and separated from powerups to lessen potential confusion
 * Added UI warning for old ET:L clients
 * Fixed fireteam icon displayed upside-down in 2.60b client
+* Changed cg_drawEnvAwareness to draw only static objectives
 
 ## 2.78 (released 01/10/2021)
 
