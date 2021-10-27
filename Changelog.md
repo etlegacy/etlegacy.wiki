@@ -36,6 +36,7 @@ See also [[Libs Changelog]].
 * Added UI warning for old ET:L clients
 * Fixed fireteam icon displayed upside-down in 2.60b client
 * Changed cg_drawEnvAwareness to draw only static objectives
+* Fixed activate when trace starts inside BBox
 
 ## 2.78 (released 01/10/2021)
 
