@@ -16,7 +16,6 @@ See also [[Libs Changelog]].
 * Fixed mouse focus issue due to HDPI scaling by temporarily reverting to SDL 2.0.14 (windows only)
 * Fixed brightness changing multiple times while loading map
 * Fixed raw input on Linux
-* Fixed system taskbar appears over game window when in "Windowed Fullscreen" mode on Linux
 
 #### Server
 
