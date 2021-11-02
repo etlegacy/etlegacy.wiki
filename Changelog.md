@@ -4,7 +4,11 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.78.1 (work in progress)
+## 2.79.0 (work in progress)
+
+WIP
+
+## 2.78.1 (released 01/11/2021)
 
 ### Android
 
