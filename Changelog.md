@@ -37,6 +37,7 @@ See also [[Libs Changelog]].
 * Fixed fireteam icon displayed upside-down in 2.60b client
 * Changed cg_drawEnvAwareness to draw only static objectives
 * Fixed activate when trace starts inside BBox
+* Changed BBox height to prevent player from getting stuck into the world
 
 ## 2.78 (released 01/10/2021)
 
