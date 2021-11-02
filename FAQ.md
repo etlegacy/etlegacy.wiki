@@ -341,7 +341,13 @@ See [[macOS|macOS#troubleshooting]].
 
 Newer silEnT mod whitelists only old official ET: Legacy releases. If you connect to a silEnT mod server with the latest ET: Legacy client or a client compiled from source, then the admins may tell you that they get a lot of warnings about your client.
 
-#### Nitmod (NxAC)
+#### Nitmod NxAC VIOLATION: [UNKNOWN_CLIENT_BINARY]
+
+Nitmod servers blacklist new ET: Legacy official releases. You need to ask the server admin to configure NxAC properly.
+
+See [[NxAC Setup Tutorial|http://etmods.net/nxac_setup.php]].
+
+#### Nitmod NxAC VIOLATION: [UNEXPECTED CVAR SCAN DATA]
 
 NxAC Client Cvars Scanner searches for some cvars which were unused or obsolete and therefore removed from ET: Legacy.
 
