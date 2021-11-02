@@ -18,10 +18,15 @@ WIP
 
 * Adjusted Linux menu launcher to automatically start with the dedicated GPU instead of iGPU
 * Fixed mouse focus issue due to HDPI scaling by temporarily reverting to SDL 2.0.14 (windows only)
-* Fixed brightness changing multiple times while loading map
 * Fixed raw input on Linux
 
 #### Server
+
+#### Renderer
+
+* Fixed brightness changing multiple times while loading map
+* Reintroduced support for r_overBrightBits
+* Added renderer scaling via r_scale (experimental, still has bugs)
 
 ### Mod
 
