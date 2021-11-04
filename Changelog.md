@@ -6,7 +6,10 @@ See also [[Libs Changelog]].
 
 ## 2.79.0 (work in progress)
 
-WIP
+
+### Mod
+
+* Fixed knockback for dead framerate independent
 
 ## 2.78.1 (released 01/11/2021)
 
