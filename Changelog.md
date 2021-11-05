@@ -6,10 +6,29 @@ See also [[Libs Changelog]].
 
 ## 2.79.0 (work in progress)
 
+### Android
+
+### Engine
+
+#### Client
+
+#### Server
+
+* Enhanced server demo record
+
+#### Renderer
+
+* Fixed bit shifting bug causing a black map
+* Fixed screenshot filaname with duplicate extension
+* Fixed screenshot command wasn't using correct format
 
 ### Mod
 
 * Fixed knockback for dead framerate independent
+* Added reset stats and stop recording on map restart / match reset
+* Changed cg_skybox from CVAR_CHEAT to CVAR_ARCHIVE
+* Fixed missing map_restart reset when loading config
+* Fixed dynamite/landmines/satchel hitbox for pliers (missing link entity)
 
 ## 2.78.1 (released 01/11/2021)
 
