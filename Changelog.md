@@ -15,6 +15,7 @@ See also [[Libs Changelog]].
 #### Server
 
 * Enhanced server demo record
+* Removed server side GUID check (moved to mod side)
 
 #### Renderer
 
@@ -29,6 +30,7 @@ See also [[Libs Changelog]].
 * Changed cg_skybox from CVAR_CHEAT to CVAR_ARCHIVE
 * Fixed missing map_restart reset when loading config
 * Fixed dynamite/landmines/satchel hitbox for pliers (missing link entity)
+* Added g_guidCheck for mod side GUID check
 
 ## 2.78.1 (released 01/11/2021)
 
