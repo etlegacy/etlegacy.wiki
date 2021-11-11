@@ -1,4 +1,4 @@
-This page used for tracking [libraries versions](https://github.com/etlegacy/etlegacy-libs) used for the official static version.
+This page used for tracking [libraries versions](https://github.com/etlegacy/etlegacy-libs) used for the latest snapshot version.
 
 **Location**
 * Internal - in [etlegacy](https://github.com/etlegacy/etlegacy) repo
