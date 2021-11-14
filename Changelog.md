@@ -10,7 +10,12 @@ See also [[Libs Changelog]].
 
 ### Engine
 
+* Added cvar_trim command
+* Fixed Q_ColorizeString overflowing
+
 #### Client
+
+* Fixed directional sound issue with SDL2 backend
 
 #### Server
 
@@ -31,6 +36,13 @@ See also [[Libs Changelog]].
 * Fixed missing map_restart reset when loading config
 * Fixed dynamite/landmines/satchel hitbox for pliers (missing link entity)
 * Added g_guidCheck for mod side GUID check
+* Fixed wounded players collision issues
+* Fixed losing keyboard and mouse input after intermission
+* Allowed shoutcasters to use setviewpos
+* Added cg_popupShadow
+* Fixed client crash when dynamite explodes
+* Fixed vote timeout logic
+* Fixed client crash due to name length
 
 ## 2.78.1 (released 01/11/2021)
 
