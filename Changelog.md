@@ -43,6 +43,10 @@ See also [[Libs Changelog]].
 * Fixed client crash when dynamite explodes
 * Fixed vote timeout logic
 * Fixed client crash due to name length
+* Added automatic vertical scrolling
+* Added map description on map vote debriefing page
+* Fixed 'Details' map description in 'Host Hame' menu exceeds its box
+
 
 ## 2.78.1 (released 01/11/2021)
 
