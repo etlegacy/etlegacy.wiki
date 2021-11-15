@@ -46,7 +46,7 @@ See also [[Libs Changelog]].
 * Added automatic vertical scrolling
 * Added map description on map vote debriefing page
 * Fixed 'Details' map description in 'Host Hame' menu exceeds its box
-
+* Fixed spread bar not draw while firing with scoped weapon
 
 ## 2.78.1 (released 01/11/2021)
 
