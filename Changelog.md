@@ -50,6 +50,14 @@ See also [[Libs Changelog]].
 * Added custom map location editor
 * Added prone animation transitions through crouching
 * Added cancel start match vote if countdown starts
+* Removed g_playerHitBoxHeight
+* Fixed losing mouse input after intermission on demo playback
+* Added selection of minor spawnpoint per major spawnpoint
+* Fixed constructions decaying after pause
+* Fixed gib stats from explosions when player was still alive
+* Allowed moving when using scoped weapon but cap speed to walking 128u speed
+* Increased FG 42 scoped fire rate from 400ms to 200ms
+* Decreased scoped Garand/K43 spread scale from 10 to 5 (half the spread recovery time)
 
 ## 2.78.1 (released 01/11/2021)
 
