@@ -12,15 +12,21 @@ See also [[Libs Changelog]].
 
 * Added cvar_trim command
 * Fixed Q_ColorizeString overflowing
+* Fixed pk3 locations loading from filesystem
+* Fixed the mounting of the dlcache folder instead of the files inside of it 
 
 #### Client
 
 * Fixed directional sound issue with SDL2 backend
+* Fixed demo folder deletion
+* Fixed defaultprofile.dat file not properly created
+* Moved the local directories to the top of the search path
 
 #### Server
 
 * Enhanced server demo record
 * Removed server side GUID check (moved to mod side)
+* Allowed large amount of pk3 files on the server without breaking sv_pure
 
 #### Renderer
 
@@ -30,6 +36,7 @@ See also [[Libs Changelog]].
 
 ### Mod
 
+* Enhanced shoutcaster mod
 * Fixed knockback for dead framerate independent
 * Added reset stats and stop recording on map restart / match reset
 * Changed cg_skybox from CVAR_CHEAT to CVAR_ARCHIVE
@@ -58,6 +65,18 @@ See also [[Libs Changelog]].
 * Allowed moving when using scoped weapon but cap speed to walking 128u speed
 * Increased FG 42 scoped fire rate from 400ms to 200ms
 * Decreased scoped Garand/K43 spread scale from 10 to 5 (half the spread recovery time)
+* Fixed speakereditor axis picking not supporting widescreen
+* Fixed wounded players not dropping down when on ladders
+* Added usage of square minimap for compass (merge from shoutcaster minimap)
+* Fixed voice chat position and drawing outside of command map
+* Fixed objective icons being affected by picmip
+* Added camera editor 
+* Fixed demo freecam
+* Fixed rotate player's view only when ON rotating mover
+* Changed movers to not kill players or destroy items
+* Added SVG weapon icons files
+* Disabled activatelean by default, and add a switch to the menu
+* Adjusted engineers to pickup up to 8 grenades even without any level upgrades
 
 ## 2.78.1 (released 01/11/2021)
 
