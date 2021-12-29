@@ -24,11 +24,11 @@ See also [[Libs Changelog]].
 * Fixed missing hitsound when player has exactly FORCE_LIMBO_HEALTH health (-113 HP)
 
 #### UI
-* Fixed disconnect icon drawing through walls
+* Fixed disconnect icon rendering through walls
 
 #### Gameplay
-* Fixed players were not set unready when they swap team
-* Fixed wait command was not matching the correct time on higher sv_fps (comparing to sv_fps 20) and certain gameplay elements were breaked
+* Fixed players not set 'unready' after swapping teams
+* Fixed `wait` map-script command not matching the correct time on higher `sv_fps` (comparing to `sv_fps 20`) and certain gameplay elements were broken
 
 ## 2.79.0 (realeased 23/12/2021)
 
