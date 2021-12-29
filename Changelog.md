@@ -10,6 +10,8 @@ See also [[Libs Changelog]].
 
 ### Engine
 
+* Fixed infinite loop in filesystem initalization when `pak0.pk3` was missing
+
 ### Client
 
 ### Server
