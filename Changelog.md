@@ -6,11 +6,15 @@ See also [[Libs Changelog]].
 
 ## 2.80.0 (work in progress)
 
-### Android
-
 ### Engine
 
+#### General 
 * Fixed infinite loop in filesystem initalization when `pak0.pk3` was missing
+
+#### MacOS
+* Fixed omnibot loading
+
+#### Android
 
 ### Client
 
@@ -21,12 +25,16 @@ See also [[Libs Changelog]].
 ### Mod
 
 #### Stability & Performance
+* Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings.
 
 #### Audio
 * Fixed missing hitsound when player has exactly FORCE_LIMBO_HEALTH health (-113 HP)
 
 #### UI
 * Fixed disconnect icon rendering through walls
+
+#### Graphics
+* Fixed players breath puffs effect missing completely
 
 #### Gameplay
 * Fixed players not set 'unready' after swapping teams
