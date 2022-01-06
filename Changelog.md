@@ -17,6 +17,8 @@ See also [[Libs Changelog]].
 #### Android
 
 ### Client
+#### SDL2 Audio backend
+* Fixed double played sound in one frame increasing sound (i.e mg42)
 
 ### Server
 
