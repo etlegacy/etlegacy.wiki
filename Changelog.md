@@ -24,6 +24,10 @@ See also [[Libs Changelog]].
 
 ### Mod
 
+#### General
+* Fixed players not set 'unready' after swapping teams
+* Fixed `wait` map-script command not matching the correct time on higher `sv_fps` _(comparing to `sv_fps 20`)_, which affected and broke certain gameplay elements
+
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings.
 
@@ -35,10 +39,6 @@ See also [[Libs Changelog]].
 
 #### Graphics
 * Fixed players breath puffs effect missing completely
-
-#### Gameplay
-* Fixed players not set 'unready' after swapping teams
-* Fixed `wait` map-script command not matching the correct time on higher `sv_fps` _(comparing to `sv_fps 20`)_, which affected and broke certain gameplay elements
 
 ## 2.79.0 (realeased 23/12/2021)
 
