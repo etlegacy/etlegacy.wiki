@@ -11,10 +11,14 @@ See also [[Libs Changelog]].
 #### General 
 * Fixed infinite loop in filesystem initalization when `pak0.pk3` was missing
 
+#### Android
+
 #### MacOS
 * Fixed omnibot loading
 
-#### Android
+#### Unix
+
+#### Windows
 
 ### Client
 #### SDL2 Audio backend
