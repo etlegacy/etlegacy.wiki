@@ -10,6 +10,7 @@ See also [[Libs Changelog]].
 
 #### General 
 * Fixed infinite loop in filesystem initalization when `pak0.pk3` was missing
+* Changed default URI from ET:// (upper case) to et:// (lower case) and made case insensitive for compatibility / flexibility
 
 #### Android
 
@@ -40,11 +41,14 @@ See also [[Libs Changelog]].
 #### Audio
 * Fixed missing hitsound when player has exactly FORCE_LIMBO_HEALTH health (-113 HP)
 
+#### Graphics
+* Fixed players breath puffs effect missing completely
+
 #### UI
 * Fixed disconnect icon rendering through walls
 
-#### Graphics
-* Fixed players breath puffs effect missing completely
+#### Weapons
+* Increase landmine splash radius by 25 (225 -> 250) to match etpro
 
 ## 2.79.0 (realeased 23/12/2021)
 
