@@ -48,7 +48,8 @@ See also [[Libs Changelog]].
 * Fixed disconnect icon rendering through walls
 
 #### Weapons
-* Increase landmine splash radius by 25 (225 -> 250) to match etpro
+* Increased landmine splash radius by 25 (225 -> 250) to match etpro
+* Fixed picking up rifle with full riflenade ammo was restoring 4 riflenade instead of 5
 
 ## 2.79.0 (realeased 23/12/2021)
 
