@@ -46,6 +46,7 @@ See also [[Libs Changelog]].
 
 #### UI
 * Fixed disconnect icon rendering through walls
+* Added hud componement scale and color configurability from hud file
 
 #### Weapons
 * Increased landmine splash radius by 25 (225 -> 250) to match etpro
