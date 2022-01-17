@@ -34,6 +34,7 @@ See also [[Libs Changelog]].
 #### General
 * Fixed players not set 'unready' after swapping teams
 * Fixed `wait` map-script command not matching the correct time on higher `sv_fps` _(comparing to `sv_fps 20`)_, which affected and broke certain gameplay elements
+* Updated game command list and related help in console
 
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings.
@@ -43,14 +44,17 @@ See also [[Libs Changelog]].
 
 #### Graphics
 * Fixed players breath puffs effect missing completely
+* Fixed pause weapon animation in 1st person during pause
 
 #### UI
 * Fixed disconnect icon rendering through walls
 * Added hud componement scale and color configurability from hud file
+* Fixed fireteam highlight overlay spacing on top edge
 
 #### Weapons
 * Increased landmine splash radius by 25 (225 -> 250) to match etpro
 * Fixed picking up rifle with full riflenade ammo was restoring 4 riflenade instead of 5
+* Fixed throwable missiles (i.e: grenade, satchel, dynamite, landmine) infinite bouncing
 
 ## 2.79.0 (realeased 23/12/2021)
 
