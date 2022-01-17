@@ -50,6 +50,7 @@ See also [[Libs Changelog]].
 * Fixed disconnect icon rendering through walls
 * Added hud componement scale and color configurability from hud file
 * Fixed fireteam highlight overlay spacing on top edge
+* Fixed '*' characters in map description were not replaced by line feed
 
 #### Weapons
 * Increased landmine splash radius by 25 (225 -> 250) to match etpro
