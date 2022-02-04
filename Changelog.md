@@ -35,6 +35,7 @@ See also [[Libs Changelog]].
 * Fixed players not set 'unready' after swapping teams
 * Fixed `wait` map-script command not matching the correct time on higher `sv_fps` _(comparing to `sv_fps 20`)_, which affected and broke certain gameplay elements
 * Updated game command list and related help in console
+* Fixed accuracy calculation for splashdamage weapons
 
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings.
@@ -51,6 +52,7 @@ See also [[Libs Changelog]].
 * Added hud componement scale and color configurability from hud file
 * Fixed fireteam highlight overlay spacing on top edge
 * Fixed '*' characters in map description were not replaced by line feed
+* Added cg_popupTime and cg_numPopups cvar to control popups more thoroughly
 
 #### Weapons
 * Increased landmine splash radius by 25 (225 -> 250) to match etpro
