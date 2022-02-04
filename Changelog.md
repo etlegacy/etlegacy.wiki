@@ -46,6 +46,7 @@ See also [[Libs Changelog]].
 #### Graphics
 * Fixed players breath puffs effect missing completely
 * Fixed pause weapon animation in 1st person during pause
+* Fixed viewmodel FOV calculation wasn't lowering enough 1st person weapon draw on FOV > 90
 
 #### UI
 * Fixed disconnect icon rendering through walls
