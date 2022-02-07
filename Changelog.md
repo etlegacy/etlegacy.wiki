@@ -55,6 +55,7 @@ See also [[Libs Changelog]].
 * Fixed fireteam highlight overlay spacing on top edge
 * Fixed '*' characters in map description were not replaced by line feed
 * Added cg_popupTime and cg_numPopups cvar to control popups more thoroughly
+* Added "sharetimer"/"sharetimer_buddy" commands and cg_sharetimerText cvar share the spawntimer you have set for when you think the enemy spawns
 
 #### Weapons
 * Increased landmine splash radius by 25 (225 -> 250) to match etpro
