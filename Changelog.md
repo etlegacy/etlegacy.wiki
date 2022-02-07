@@ -22,6 +22,9 @@ See also [[Libs Changelog]].
 #### Windows
 
 ### Client
+#### General
+* Removed cl_activateLean cvar (moved behaviour to mod (cg_activateLean))
+
 #### SDL2 Audio backend
 * Fixed double played sound in one frame increasing sound (i.e mg42)
 
@@ -37,9 +40,11 @@ See also [[Libs Changelog]].
 * Updated game command list and related help in console
 * Fixed accuracy calculation for splashdamage weapons
 * Fixed dropping objective was allowed during pause
+* Added cg_activateLean, allowing all clients activate lean usage
 
 #### Stability & Performance
-* Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings.
+* Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings
+* Added commands flood protection (g_floodProtection / g_floodLimit / g_floodWait cvars)
 
 #### Audio
 * Fixed missing hitsound when player has exactly FORCE_LIMBO_HEALTH health (-113 HP)
@@ -56,6 +61,13 @@ See also [[Libs Changelog]].
 * Fixed '*' characters in map description were not replaced by line feed
 * Added cg_popupTime and cg_numPopups cvar to control popups more thoroughly
 * Added "sharetimer"/"sharetimer_buddy" commands and cg_sharetimerText cvar share the spawntimer you have set for when you think the enemy spawns
+* Removed grid drawing on compass
+* Added cg_fireteamBgAlpha cvar to control fireteam background alpha value
+* Enhanced squared compass
+  * Fixed icon scaling to match regular compass
+  * Fixed slightly incorrect out of bounds check for icons
+  * Icons are now drawn when they're inside the map and respect map zoom
+  * Added indicators for N, S, E, W
 
 #### Weapons
 * Increased landmine splash radius by 25 (225 -> 250) to match etpro
