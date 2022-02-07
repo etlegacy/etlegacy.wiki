@@ -36,6 +36,7 @@ See also [[Libs Changelog]].
 * Fixed `wait` map-script command not matching the correct time on higher `sv_fps` _(comparing to `sv_fps 20`)_, which affected and broke certain gameplay elements
 * Updated game command list and related help in console
 * Fixed accuracy calculation for splashdamage weapons
+* Fixed dropping objective was allowed during pause
 
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings.
