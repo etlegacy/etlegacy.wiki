@@ -7,6 +7,8 @@ See also [[Libs Changelog]].
 ## 2.80.0 (work in progress)
 
 ### Engine
+* Updated libs to
+  * SDL 2.0.20
 
 #### General 
 * Fixed infinite loop in filesystem initalization when `pak0.pk3` was missing
