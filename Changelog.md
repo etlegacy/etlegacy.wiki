@@ -12,7 +12,7 @@ See also [[Libs Changelog]].
 
 #### General 
 * Fixed infinite loop in filesystem initalization when `pak0.pk3` was missing
-* Changed default URI from ET:// (upper case) to et:// (lower case) and made case insensitive for compatibility / flexibility
+* Changed default URI from `ET://` (upper case) to `et://` (lower case) and made case insensitive for compatibility / flexibility
 
 #### Android
 
@@ -25,7 +25,7 @@ See also [[Libs Changelog]].
 
 ### Client
 #### General
-* Removed cl_activateLean cvar (moved behaviour to mod (cg_activateLean))
+* Removed `cl_activateLean` cvar (moved behaviour to mod (`cg_activateLean`))
 
 #### SDL2 Audio backend
 * Fixed double played sound in one frame increasing sound (i.e mg42)
@@ -37,19 +37,19 @@ See also [[Libs Changelog]].
 ### Mod
 
 #### General
-* Fixed players not set 'unready' after swapping teams
+* Fixed players not set `unready` after swapping teams
 * Fixed `wait` map-script command not matching the correct time on higher `sv_fps` _(comparing to `sv_fps 20`)_, which affected and broke certain gameplay elements
 * Updated game command list and related help in console
 * Fixed accuracy calculation for splashdamage weapons
 * Fixed dropping objective was allowed during pause
-* Added cg_activateLean, allowing all clients activate lean usage
+* Added `cg_activateLean`, allowing all clients activate lean usage
 
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings
-* Added commands flood protection (g_floodProtection / g_floodLimit / g_floodWait cvars)
+* Added commands flood protection (`g_floodProtection` / `g_floodLimit` / `g_floodWait cvars`)
 
 #### Audio
-* Fixed missing hitsound when player has exactly FORCE_LIMBO_HEALTH health (-113 HP)
+* Fixed missing hitsound when player has exactly `FORCE_LIMBO_HEALTH` health (-113 HP)
 
 #### Graphics
 * Fixed players breath puffs effect missing completely
@@ -60,11 +60,11 @@ See also [[Libs Changelog]].
 * Fixed disconnect icon rendering through walls
 * Added hud componement scale and color configurability from hud file
 * Fixed fireteam highlight overlay spacing on top edge
-* Fixed '*' characters in map description were not replaced by line feed
-* Added cg_popupTime and cg_numPopups cvar to control popups more thoroughly
-* Added "sharetimer"/"sharetimer_buddy" commands and cg_sharetimerText cvar share the spawntimer you have set for when you think the enemy spawns
+* Fixed `*` characters in map description were not replaced by line feed
+* Added `cg_popupTime` and `cg_numPopups` cvar to control popups more thoroughly
+* Added `sharetimer`/`sharetimer_buddy` commands and `cg_sharetimerText` cvar share the spawntimer you have set for when you think the enemy spawns
 * Removed grid drawing on compass
-* Added cg_fireteamBgAlpha cvar to control fireteam background alpha value
+* Added `cg_fireteamBgAlpha` cvar to control fireteam background alpha value
 * Enhanced squared compass
   * Fixed icon scaling to match regular compass
   * Fixed slightly incorrect out of bounds check for icons
