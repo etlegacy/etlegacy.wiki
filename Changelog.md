@@ -43,6 +43,7 @@ See also [[Libs Changelog]].
 * Fixed accuracy calculation for splashdamage weapons
 * Fixed dropping objective was allowed during pause
 * Added `cg_activateLean`, allowing all clients activate lean usage
+* Added `g_shoveNoZ` to allow disabling Z shove completely
 
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings
@@ -55,6 +56,8 @@ See also [[Libs Changelog]].
 * Fixed players breath puffs effect missing completely
 * Fixed pause weapon animation in 1st person during pause
 * Fixed viewmodel FOV calculation wasn't lowering enough 1st person weapon draw on FOV > 90
+* Remove `g_altSuicideAnim` and default to the normal death anim on player suiciding
+* Fixed a crash with `cg_drawgun 2` and `cg_weapanims 0` combination
 
 #### UI
 * Fixed disconnect icon rendering through walls
@@ -75,6 +78,8 @@ See also [[Libs Changelog]].
 * Increased landmine splash radius by 25 (225 -> 250) to match etpro
 * Fixed picking up rifle with full riflenade ammo was restoring 4 riflenade instead of 5
 * Fixed throwable missiles (i.e: grenade, satchel, dynamite, landmine) infinite bouncing
+* Removed hardcoded sensitivity on mounted mg's and use common sensitivity
+* Added `cg_scopedSensitivityScaler` to scale sensitivity when scoped
 
 ## 2.79.0 (realeased 23/12/2021)
 
