@@ -27,6 +27,9 @@ See also [[Libs Changelog]].
 #### General
 * Removed `cl_activateLean` cvar (moved behaviour to mod (`cg_activateLean`))
 
+#### UI
+* Added cvar name tooltip in option menus
+
 #### SDL2 Audio backend
 * Fixed double played sound in one frame increasing sound (i.e mg42)
 
@@ -44,6 +47,7 @@ See also [[Libs Changelog]].
 * Fixed dropping objective was allowed during pause
 * Added `cg_activateLean`, allowing all clients activate lean usage
 * Added `g_shoveNoZ` to allow disabling Z shove completely
+* Added binds for shifting enemy spawn timer and requesting artillery 
 
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings
@@ -68,6 +72,7 @@ See also [[Libs Changelog]].
 * Added `sharetimer`/`sharetimer_buddy` commands and `cg_sharetimerText` cvar share the spawntimer you have set for when you think the enemy spawns
 * Removed grid drawing on compass
 * Added `cg_fireteamBgAlpha` cvar to control fireteam background alpha value
+* Added missile camera for practice
 * Enhanced squared compass
   * Fixed icon scaling to match regular compass
   * Fixed slightly incorrect out of bounds check for icons
