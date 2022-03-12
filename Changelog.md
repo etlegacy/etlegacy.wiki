@@ -27,9 +27,6 @@ See also [[Libs Changelog]].
 #### General
 * Removed `cl_activateLean` cvar (moved behaviour to mod (`cg_activateLean`))
 
-#### UI
-* Added cvar name tooltip in option menus
-
 #### SDL2 Audio backend
 * Fixed double played sound in one frame increasing sound (i.e mg42)
 
@@ -72,6 +69,7 @@ See also [[Libs Changelog]].
 * Added `sharetimer`/`sharetimer_buddy` commands and `cg_sharetimerText` cvar share the spawntimer you have set for when you think the enemy spawns
 * Removed grid drawing on compass
 * Added `cg_fireteamBgAlpha` cvar to control fireteam background alpha value
+* Added cvar name tooltip in option menus
 * Added missile camera for practice
 * Enhanced squared compass
   * Fixed icon scaling to match regular compass
