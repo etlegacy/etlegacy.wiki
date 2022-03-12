@@ -59,6 +59,10 @@ See also [[Libs Changelog]].
 * Fixed viewmodel FOV calculation wasn't lowering enough 1st person weapon draw on FOV > 90
 * Remove `g_altSuicideAnim` and default to the normal death anim on player suiciding
 * Fixed a crash with `cg_drawgun 2` and `cg_weapanims 0` combination
+* Added voice chat icons for : 
+  * Affirmative / Negative
+  * Hold your fire
+  * Say player class
 
 #### UI
 * Fixed disconnect icon rendering through walls
