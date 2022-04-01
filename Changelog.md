@@ -45,6 +45,7 @@ See also [[Libs Changelog]].
 * Added `cg_activateLean`, allowing all clients activate lean usage
 * Added `g_shoveNoZ` to allow disabling Z shove completely
 * Added binds for shifting enemy spawn timer and requesting artillery 
+* Changed the way for displaying help command by swapping arguments order (Before: <command_name> ?) (After: ? <command_name>)
 
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings
