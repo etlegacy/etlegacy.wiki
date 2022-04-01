@@ -49,6 +49,7 @@ See also [[Libs Changelog]].
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings
 * Added commands flood protection (`g_floodProtection` / `g_floodLimit` / `g_floodWait cvars`)
+* Added unprotect flood for team cmd so class cmd doesn't get dropped
 
 #### Audio
 * Fixed missing hitsound when player has exactly `FORCE_LIMBO_HEALTH` health (-113 HP)
