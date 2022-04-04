@@ -46,12 +46,12 @@ See also [[Libs Changelog]].
 * Added `g_shoveNoZ` to allow disabling Z shove completely
 * Added binds for shifting enemy spawn timer and requesting artillery 
 * Changed the way for displaying help command by swapping arguments order (Before: <command_name> ?) (After: ? <command_name>)
-* Fixed prediction error by changing `cg_errorDecay` flag with `CVAR_CHEAT`
 
 #### Stability & Performance
 * Fixed hitsounds reduced network performance and sometimes get duplicated, especially with high pings
 * Added commands flood protection (`g_floodProtection` / `g_floodLimit` / `g_floodWait cvars`)
 * Changed unprotect flood for team cmd so class cmd doesn't get dropped
+* Fixed prediction error by changing `cg_errorDecay` flag with `CVAR_CHEAT`
 
 #### Audio
 * Fixed missing hitsound when player has exactly `FORCE_LIMBO_HEALTH` health (-113 HP)
