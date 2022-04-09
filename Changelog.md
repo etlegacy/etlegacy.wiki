@@ -4,7 +4,7 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.80.0 (work in progress)
+## 2.80.0
 
 ### Engine
 * Updated libs to
