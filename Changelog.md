@@ -4,7 +4,7 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.81.0
+## 2.80.1
 
 ### Engine
 #### General 
@@ -19,6 +19,7 @@ See also [[Libs Changelog]].
 
 ### Client
 #### General
+* Restored vanilla `activatelean` behavior for consistency with 2.60b client with mods which do not implement a toggle.
 
 #### SDL2 Audio backend
 
