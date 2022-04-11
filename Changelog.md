@@ -4,7 +4,42 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.80.0
+## 2.81.0
+
+### Engine
+#### General 
+
+#### Android
+
+#### MacOS
+
+#### Unix
+
+#### Windows
+
+### Client
+#### General
+
+#### SDL2 Audio backend
+
+### Server
+
+### Renderer
+
+### Mod
+#### General
+
+#### Stability & Performance
+
+#### Audio
+
+#### Graphics
+
+#### UI
+
+#### Weapons
+
+## 2.80.0 (realeased 09/04/2022)
 
 ### Engine
 * Updated libs to
