@@ -37,6 +37,7 @@ See also [[Libs Changelog]].
 #### Graphics
 
 #### UI
+* Fixed new voicechat sprites drawing through walls
 
 #### Weapons
 
