@@ -9,6 +9,8 @@ See also [[Libs Changelog]].
 ### Engine
 #### General 
 
+* Changed `in_mouse` cvar to be latched
+
 #### Android
 
 #### MacOS
@@ -21,7 +23,8 @@ See also [[Libs Changelog]].
 #### General
 * Restored vanilla `activatelean` behavior for consistency with 2.60b client with mods which do not implement a toggle.
 
-#### SDL2 Audio backend
+#### Audio backend
+* Replaced `s_mixPreStep` by `s_mixOffset` cvar and set value to 0 for improved audio latency
 
 ### Server
 
