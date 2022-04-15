@@ -25,6 +25,7 @@ See also [[Libs Changelog]].
 
 #### Audio backend
 * Replaced `s_mixPreStep` by `s_mixOffset` cvar and set value to 0 for improved audio latency
+* Added `s_sdlLevelSamps` cvar to improved audio latency depending of hardware capability
 
 ### Server
 
