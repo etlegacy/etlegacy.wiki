@@ -34,14 +34,26 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 
+* Adjusted `cg_debugPlayerHitboxes` to reflect what server actually does too
+* Added `cg_debugBullets` which draws trail of the shot
+
 #### Stability & Performance
+* Fixed `pause` at certain `sv_fps` causing visual bug with time
+* Changed `CMD_BACKUP` by increasing value from 64 to 128 to support 250fps on high pings
 
 #### Audio
 
 #### Graphics
-
+* Fixed zoom in third person
+ 
 #### UI
 * Fixed new voicechat sprites drawing through walls
+* Added compass icon scaling based on distance between players :
+  * `cg_dynamicIcons` dynamic player icon scaling on/off (default off)
+  * `cg_dynamicIconsDistance` distance between players when scaling down starts
+  * `cg_dynamicIconsSize` player icon size. command map defaults: compass 5, minimap/sc 20
+  * `cg_dynamicIconsMaxScale` max scale
+  * `cg_dynamicIconsMinScale` min scale
 
 #### Weapons
 
