@@ -132,7 +132,7 @@ See also [[Libs Changelog]].
 * Removed hardcoded sensitivity on mounted mg's and use common sensitivity
 * Added `cg_scopedSensitivityScaler` to scale sensitivity when scoped
 
-## 2.79.0 (realeased 23/12/2021)
+## 2.79.0 (released 23/12/2021)
 
 ### Android
 
