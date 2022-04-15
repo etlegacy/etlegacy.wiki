@@ -45,7 +45,7 @@ See also [[Libs Changelog]].
 
 #### Weapons
 
-## 2.80.0 (realeased 09/04/2022)
+## 2.80.0 (released 09/04/2022)
 
 ### Engine
 * Updated libs to
