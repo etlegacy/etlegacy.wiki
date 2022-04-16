@@ -8,8 +8,8 @@ See also [[Libs Changelog]].
 
 ### Engine
 #### General 
-
 * Changed `in_mouse` cvar to be latched
+* Added `CVAR_NODEFAULT` and `CVAR_ARCHIVE_ND` flag. Cvar will not be written to config files when they match the default value and are marked for archive
 
 #### Android
 
