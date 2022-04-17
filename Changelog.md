@@ -52,6 +52,7 @@ See also [[Libs Changelog]].
 * Fixed new voicechat sprites drawing through walls
 * Added sprint/breath/weapon charge HUD text components (available in custom HUD)
 * Fixed multilines tooltip height
+* Fixed tooltip parser `ui_` prefix logic to display them correctly
 * Added compass icon scaling based on distance between players :
   * `cg_dynamicIcons` dynamic player icon scaling on/off (default off)
   * `cg_dynamicIconsDistance` distance between players when scaling down starts
