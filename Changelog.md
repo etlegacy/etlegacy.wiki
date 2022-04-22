@@ -53,7 +53,7 @@ See also [[Libs Changelog]].
 * Added sprint/breath/weapon charge HUD text components (available in custom HUD)
 * Fixed multilines tooltip height
 * Fixed tooltip parser `ui_` prefix logic to display them correctly
-* Added `cg_healthDynamicColor` dynamic health text coloring depending of health point left
+* Added `cg_healthDynamicColor` cvar for dynamic health text coloring
 * Added compass icon scaling based on distance between players :
   * `cg_dynamicIcons` dynamic player icon scaling on/off (default off)
   * `cg_dynamicIconsDistance` distance between players when scaling down starts
