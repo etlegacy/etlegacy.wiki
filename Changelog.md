@@ -61,6 +61,7 @@ See also [[Libs Changelog]].
   * `cg_dynamicIconsMinScale` min scale
 
 #### Weapons
+* Fixed airstrike first impact was delayed by 750ms (comparing to vanilla)
 
 ## 2.80.0 (released 09/04/2022)
 
