@@ -39,7 +39,6 @@ See also [[Libs Changelog]].
 
 #### Stability & Performance
 * Fixed `pause` at certain `sv_fps` causing visual bug with time
-* Changed `CMD_BACKUP` by increasing value from 64 to 128 to support 250fps on high pings
 * Fixed screen shake framerate dependency. The higher fps, the bigger screen shake - forcing screen shake to old 125fps like behaviour
 * Fixed forced prediction error that possibly causes unnecessary commands re-runs which can be CPU intensive
 
