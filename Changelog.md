@@ -4,6 +4,41 @@ See also [[Libs Changelog]].
 
 ***
 
+## 2.81.0
+
+### Engine
+#### General 
+
+#### Android
+
+#### MacOS
+
+#### Unix
+
+#### Windows
+
+### Client
+#### General
+
+#### Audio backend
+
+### Server
+
+### Renderer
+
+### Mod
+#### General
+
+#### Stability & Performance
+
+#### Audio
+
+#### Graphics
+ 
+#### UI
+
+#### Weapons
+
 ## 2.80.1
 
 ### Engine
