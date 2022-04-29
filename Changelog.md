@@ -4,7 +4,7 @@ See also [[Libs Changelog]].
 
 ***
 
-## Next release
+## 2.8X.X (Next release)
 
 ### Engine
 * Improved VM_Create errors so average user might have some idea on what's actually wrong
@@ -49,7 +49,7 @@ See also [[Libs Changelog]].
 
 #### Weapons
 
-## 2.80.1
+## 2.80.1 (released 23/04/2022)
 
 ### Engine
 #### General 
