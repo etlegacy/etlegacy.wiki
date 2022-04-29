@@ -19,23 +19,29 @@ See also [[Libs Changelog]].
 
 ### Client
 #### General
+* Increased `r_displayRefresh` cvar range from `240` to `480` for 360Hz and 480Hz monitors
+* Added `con_defaultHeight` cvar for default console height by normalized percentage of the screen (0 to 1)
 
 #### Audio backend
 
 ### Server
 
 ### Renderer
+* Fixed renderer loading on Wayland (due to a bug in upstream of GLEW)
 
 ### Mod
 #### General
+* Disallowed shoving by holding down `+activate` key
 
 #### Stability & Performance
+* Changed handling of player events in client game to ensure predicted events aren't played twice
 
 #### Audio
 
 #### Graphics
  
 #### UI
+* Changed from white to yellow the bots ping column in scoreboard
 
 #### Weapons
 
