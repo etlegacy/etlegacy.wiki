@@ -35,6 +35,7 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Disallowed shoving by holding down `+activate` key
+* Added `toggleRecord` command for in-game demo recording toggle binding
 
 #### Stability & Performance
 * Changed handling of player events in client game to ensure predicted events aren't played twice
