@@ -7,6 +7,8 @@ See also [[Libs Changelog]].
 ## Next release
 
 ### Engine
+* Improved VM_Create errors so average user might have some idea on what's actually wrong
+
 #### General 
 
 #### Android
@@ -21,6 +23,7 @@ See also [[Libs Changelog]].
 #### General
 * Increased `r_displayRefresh` cvar range from `240` to `480` for 360Hz and 480Hz monitors
 * Added `con_defaultHeight` cvar for default console height by normalized percentage of the screen (0 to 1)
+* Added seeking in console word by word by holding down CTRL and using arrow keys
 
 #### Audio backend
 
