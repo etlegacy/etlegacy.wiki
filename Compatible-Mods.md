@@ -9,12 +9,13 @@ This page describes the compatibility of third party mods with ET: Legacy client
 | ETRun | ✔️ | ✔️ | ❓ | ✔️10.9-10.14<br/>❌10.15 | ❌ | ❌ |
 | ETJump | ✔️ | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | N!tmod | ✔️ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ❌ | ❌ |
+| silEnT | ✔️ | ❓ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ |
 | Others | ✔️ | ✔️ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ |
 | TC: Elite | ✔️client<br/>❌server | ✔️client<br/>❌server | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ |
 | TC: CQB | ✔️client<br/>❌server | ✔️client<br/>❌server | ❌ | ❌ | ❌ | ❌ |
 
 * **Legacy** is the default mod shipped with ET: Legacy.
-* **Others** include ETPub, Jaymod, NoQuarter, Silent, TJMod, ETNam.
+* **Others** include ETPub, Jaymod, NoQuarter, TJMod, ETNam.
 
 ## Notes
 
@@ -28,6 +29,7 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 * The Linux 64-bit version of ET: Legacy clients can only connect to servers running mods providing a 64-bit version.
 * ETRun provides 64-bit Linux binaries, but uses incompatible arch string with ETL. To play with 64-bit client, you must change the arch string [here](https://github.com/etlegacy/etlegacy/blob/master/src/qcommon/q_platform.h#L204) to `x64` and compile the client yourself.
+* Running silEnT mod on Arch-based distributions with Nvidia proprietary drivers requires `lib32-libxext` package, as well as preloading `libXext.so.6` by running `LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl`
 
 
 ### macOS
