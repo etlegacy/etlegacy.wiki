@@ -88,6 +88,8 @@ Note the Legacy mod provided with ET: Legacy aims to be a viable and up-to-date 
 
 * Omni-bot is not compatible with macOS and you will therefore not be able to spawn bots on a local server.
 
+* M1 Mac isn't natively supported. You must run ET: Legacy with the [Rosetta compatibility layer](https://support.apple.com/en-us/HT211861).
+
 See [[Compatible Mods]].
 
 #### Linux 64 bit
