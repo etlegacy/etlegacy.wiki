@@ -27,57 +27,130 @@ Defaults on:
 
 ### fs_basepath content
 
-Windows and Linux:
+**Windows:**
 
 ```
-* etmain/
-  * campaigncycle.cfg
-  * etl_server.cfg (server/engine cfg file)
-  * legacy.cfg (mod config file)
-  * lmscycle.cfg
-  * mapvotecycle.cfg
-  * objectivecycle.cfg
-  * etkey (file containing your unique GUID)
-  * pak0.pk3 (vanilla ET assets)
-  * pak1.pk3 (vanilla ET assets)
-  * pak2.pk3 (vanilla ET assets)
-* legacy/
-  * etl_bin\<version>.pk3 (Legacy mod binary pack)
-  * pak3\<version>.pk3 (Legacy mod asset pack)
-  * qagame.mp.i386.so/dll (Legacy game binary)
-  * omni-bot/ (optional)
-    * omnibot-et.so/dll (Omni-bot lib)
-    * et/ 
-      * global_scripts/
-* <INSTALLED_MODS>/
-  * <INSTALLED_MODS_FILES>
-* COPYING.txt
-* etl.exe/etl
-* etl_bot.sh
-* etlded.exe/etlded
-* etlded_bot.sh
-* etlegacy-x86_64.sh
-* INSTALL.txt
-* librenderer_opengl1_x86_64
-* librenderer_opengl2_x86_64
+etmain/
+├── campaigncycle.cfg
+├── etl_server.cfg (server/engine cfg file)
+├── etl_server_comp.cfg (competitive server/engine cfg file)
+├── legacy.cfg (mod config file)
+├── lmscycle.cfg
+├── mapvotecycle.cfg
+├── mapvoteplayerscount.cfg
+├── objectivecycle.cfg
+├── pak0.pk3 (vanilla ET assets)
+├── pak1.pk3 (vanilla ET assets)
+└── pak2.pk3 (vanilla ET assets)
+legacy/
+├── lualibs/ (optional - WolfAdmin)
+│   ├── legacydb.lua
+│   └── toml.lua
+├── luascripts/ (optional - WolfAdmin)
+│   └── wolfadmin/
+├── omni-bot/ (optional - Omni-bot)
+│   ├── et/ 
+│   ├── global_scripts/
+│   └── omnibot_et.dll/.so/.x86_64.so (Omni-bot lib)
+├── banners.toml (optional - WolfAdmin)
+├── description.txt
+├── GeoIP.dat (optional - GeoIP)
+├── greetings.toml (optional - WolfAdmin)
+├── legacy_<version>.pk3 (Legacy mod pack)
+├── qagame_mp_i386.dll (Legacy game binary)
+├── rules.tml (optional - WolfAdmin)
+└── wolfadmin.toml (optional - WolfAdmin)
+<INSTALLED_MODS>/
+└── <INSTALLED_MODS_FILES>
+COPYING.txt
+etl.exe
+etlded.exe
+INSTALL.txt
+uninstall.exe
 ```
 
-macOS:
+**Linux:**
 
 ```
-* ETL.app (client)
-* etlded (dedicated server)
-* etmain/
-  * pak0.pk3 (vanilla ET assets)
-  * pak1.pk3 (vanilla ET assets)
-  * pak2.pk3 (vanilla ET assets)
-  * video/etintro.roq (optional)
-* legacy/
-  * qagame_mac
-  * etl_bin_\<version>.pk3
-  * pak3_\<version>.pk3
-* <INSTALLED_MODS>
-  * <INSTALLED_MODS_FILES>
+applications/
+└── com.etlegacy.ETLegacy.desktop
+doc/
+└── etlegacy/
+    └── INSTALL.txt
+etmain/
+├── video/
+│   └── etintro.roq
+├── campaigncycle.cfg
+├── etl_server.cfg (server/engine cfg file)
+├── etl_server_comp.cfg (competitive server/engine cfg file)
+├── legacy.cfg (mod config file)
+├── lmscycle.cfg
+├── mapvotecycle.cfg
+├── mapvoteplayerscount.cfg
+├── objectivecycle.cfg
+├── pak0.pk3 (vanilla ET assets)
+├── pak1.pk3 (vanilla ET assets)
+└── pak2.pk3 (vanilla ET assets)
+icons/
+└── hicolor/
+    └── scalable/
+        └── apps/
+            └── etl.svg
+legacy/
+├── lualibs/
+│   ├── legacydb.lua
+│   └── toml.lua
+├── luascripts/
+│   └── wolfadmin/
+├── omni-bot/
+│   ├── et/ 
+│   ├── global_scripts/
+│   └── omnibot_et.dll/.so/.x86_64.so (Omni-bot lib)
+├── banners.toml
+├── description.txt
+├── GeoIP.dat
+├── greetings.toml
+├── legacy_<version>.pk3 (Legacy mod pack)
+├── qagame.mp.i386/x86_64.so (Legacy game binary)
+├── rules.toml
+└── wolfadmin.toml
+licenses/
+└── etlegacy/
+    └── COPYING.txt
+man/
+└── man6/
+    ├── etl.6
+    └── etlded.6
+metainfo/
+└── com.etlegacy.ETLegacy.metainfo.xml
+mime/
+└── packages/
+    └── etlegacy.xml
+<INSTALLED_MODS>/
+└── <INSTALLED_MODS_FILES>
+etl
+etlded
+etl_bot.sh
+etlded_bot.sh
+librenderer_opengl1_i386/x86_64.so
+```
+
+**macOS:**
+
+```
+etmain/
+├── video/
+│   └── etintro.roq (optional)
+├── pak0.pk3 (vanilla ET assets)
+├── pak1.pk3 (vanilla ET assets)
+└── pak2.pk3 (vanilla ET assets)
+legacy/
+├── legacy_<version>.pk3
+└── qagame_mac
+<INSTALLED_MODS>
+└── <INSTALLED_MODS_FILES>
+ETL.app (client)
+etlded (dedicated server)
 ```
 
 ## Homepath - fs_homepath
@@ -92,24 +165,27 @@ Defaults on:
 ### fs_homepath content
 
 ```
-* <omnibot_MAP.log>
-* etmain
-  * profile/ (profile path used for etmain)
-  * etkey (file containing your unique GUID)
-  * <DOWNLOADED_MAPS> (new since 2.77: maps recognized by whitelist)
-** *<SERVER_CONTAINER_IP>/<DOWNLOADED_PK3s>* (new since 2.77: custom pk3s not recognized by whitelist)
-* legacy
-  * cgame.mp.i386.so/dll (ET Legacy cgame binary, also content of `etl_bin\<version>.pk3` extracted after mod start)
-  * ui.mp.i386.so/dll (ET Legacy ui binary - also content of `etl_bin\<version>.pk3` extracted after game start)
-  * profile/ (profile path used for legacy mod)
-  * demos/
-  * screenshots/
-  * <SERVER_CONTAINER_IP>/<DOWNLOADED_MOD_PK3S> (new since 2.77: mod pk3s not recognized by whitelist)
-  * crashlog.txt
-  * etlconfig.cfg
-  * <DOWNLOADED_MOD_PK3S> (new since 2.77: mod pk3s recognized by whitelist)
-...
-* *<DOWNLOADED_MOD_PATHES>* (other mods)
+etmain/
+├── dlcache/
+│   └── <maps/other assets downloaded from servers>
+├── profiles/ (profile path used for etmain)
+└── etkey (file containing your unique GUID)
+legacy/
+├── demos/
+├── dlcache/
+│   └── <legacy mod packs/other assets downloaded from servers>
+├── profiles/ (profile path used for legacy mod)
+├── screenshots/
+├── stats/
+├── cgame<platform extension> (Legacy client game module, automatically extracted from pk3)
+├── crashlog.txt
+├── <config>.log
+└── ui<platform extension> (Legacy ui module, automatically extracted from pk3)
+<DOWNLOADED_MOD_PATHS>
+└── <DOWNLOADED_MOD_FILES>
+cacert.perm
+etl.db
+omnibot_<map>.log (Omni-bot map specific log)
 ```
 
 ## Custom maps and pk3s on servers
