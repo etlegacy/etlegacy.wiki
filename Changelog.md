@@ -36,6 +36,7 @@ See also [[Libs Changelog]].
 #### General
 * Disallowed shoving by holding down `+activate` key
 * Added `toggleRecord` command for in-game demo recording toggle binding
+* Removed `shoutcastmenu` console command (no longer needed). Pressing only F1-F12 keys will be enough to issue a follow command during shoutcast.
 
 #### Stability & Performance
 * Changed handling of player events in client game to ensure predicted events aren't played twice
@@ -43,9 +44,11 @@ See also [[Libs Changelog]].
 #### Audio
 
 #### Graphics
+* Added `cg_drawBreathPuffs` cvar for toggling breath puffs effect
  
 #### UI
 * Changed from white to yellow the bots ping column in scoreboard
+* Fixed long names overlapping in Roll of Honor and stats from debriefing screen
 
 #### Weapons
 
