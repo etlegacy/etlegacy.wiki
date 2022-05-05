@@ -4,7 +4,7 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.8X.X (Next release)
+## 2.80.2 (Next release)
 
 ### Engine
 * Improved VM_Create errors so average user might have some idea on what's actually wrong
