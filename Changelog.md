@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 
 ### Renderer
 * Fixed renderer loading on Wayland (due to a bug in upstream of GLEW)
+* Changed `r_swapInterval` cvar to be latched as it requires `vid_restart`
 
 ### Mod
 #### General
