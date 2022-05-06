@@ -40,6 +40,7 @@ See also [[Libs Changelog]].
 * Disallowed shoving by holding down `+activate` key
 * Added `toggleRecord` command for in-game demo recording toggle binding
 * Removed `shoutcastmenu` console command (no longer needed). Pressing only F1-F12 keys will be enough to issue a follow command during shoutcast.
+* Fix `vsays` not working on Steam client
 
 #### Stability & Performance
 * Changed handling of player events in client game to ensure predicted events aren't played twice
