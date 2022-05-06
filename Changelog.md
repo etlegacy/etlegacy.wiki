@@ -9,6 +9,7 @@ See also [[Libs Changelog]].
 ### Engine
 * Improved VM_Create errors so average user might have some idea on what's actually wrong
 * Fixed certificate download issued upon game start was crashing the game
+* Fixed etconfig from overwriting init cvars
 
 #### General 
 
