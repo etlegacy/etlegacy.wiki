@@ -22,7 +22,6 @@ See also [[Libs Changelog]].
 
 ### Client
 #### General
-* Increased `r_displayRefresh` cvar range from `240` to `480` for 360Hz and 480Hz monitors
 * Added `con_defaultHeight` cvar for default console height by normalized percentage of the screen (0 to 1)
 * Added seeking in console word by word by holding down CTRL and using arrow keys
 
@@ -32,6 +31,7 @@ See also [[Libs Changelog]].
 
 ### Renderer
 * Fixed renderer loading on Wayland (due to a bug in upstream of GLEW)
+* Increased `r_displayRefresh` cvar range from `240` to `480` for 360Hz and 480Hz monitors
 * Changed `r_swapInterval` cvar to be latched as it requires `vid_restart`
 
 ### Mod
@@ -49,6 +49,7 @@ See also [[Libs Changelog]].
 * Added `cg_drawBreathPuffs` cvar for toggling breath puffs effect
  
 #### UI
+* Enhanced profile creation menus (various bug fixes and performance improvements)
 * Changed from white to yellow the bots ping column in scoreboard
 * Fixed long names overlapping in Roll of Honor and stats from debriefing screen
 
