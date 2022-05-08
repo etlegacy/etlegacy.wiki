@@ -54,6 +54,7 @@ See also [[Libs Changelog]].
 * Enhanced profile creation menus (various bug fixes and performance improvements)
 * Changed from white to yellow the bots ping column in scoreboard
 * Fixed long names overlapping in Roll of Honor and stats from debriefing screen
+* Fixed incorrect warning when starting a dedicated server via Host Game menu
 
 #### Weapons
 
