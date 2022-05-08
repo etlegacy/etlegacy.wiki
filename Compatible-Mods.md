@@ -29,7 +29,20 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 * The Linux 64-bit version of ET: Legacy clients can only connect to servers running mods providing a 64-bit version.
 * ETRun provides 64-bit Linux binaries, but uses incompatible arch string with ETL. To play with 64-bit client, you must change the arch string [here](https://github.com/etlegacy/etlegacy/blob/master/src/qcommon/q_platform.h#L204) to `x64` and compile the client yourself.
-* Running silEnT mod on Arch-based distributions with Nvidia proprietary drivers requires `lib32-libxext` package, as well as preloading `libXext.so.6` by running `LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl`
+* Running silEnT mod on Linux with Nvidia proprietary drivers requires preloading `libXext.so.6` i386 library.
+  * Debian-based distros:
+```sh
+$ sudo dpkg --add-architecture i386
+$ sudo apt update
+$ sudo apt install libxext6:i386
+$ LD_PRELOAD=/usr/lib/i386-linux-gnu/libXext.so.6 ./etl
+```
+  * Arch-based distros:
+    * [Enable multilib repository](https://wiki.archlinux.org/title/official_repositories#Enabling_multilib).
+```sh
+$ sudo pacman -S lib32-libxext
+$ LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl
+```
 
 
 ### macOS
