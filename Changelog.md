@@ -11,6 +11,7 @@ See also [[Libs Changelog]].
 #### General 
 
 #### Android
+* `armeabi-v7a` is now depracated
 
 #### MacOS
 
