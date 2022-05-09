@@ -38,8 +38,10 @@ See also [[Libs Changelog]].
 #### Graphics
  
 #### UI
+* Changed minimap icons draw position to follow same logic as vanilla compass
 
 #### Weapons
+* Fixed incorrect zoom when trying to zoom out with FG42
 
 ## 2.80.2 (released 08/05/2022)
 
