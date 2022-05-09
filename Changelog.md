@@ -4,7 +4,43 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.80.2 (Next release)
+## 2.8X.X (Next release)
+
+### Engine
+
+#### General 
+
+#### Android
+
+#### MacOS
+
+#### Unix
+
+#### Windows
+
+### Client
+#### General
+
+#### Audio backend
+
+### Server
+
+### Renderer
+
+### Mod
+#### General
+
+#### Stability & Performance
+
+#### Audio
+
+#### Graphics
+ 
+#### UI
+
+#### Weapons
+
+## 2.80.2 (released 08/05/2022)
 
 ### Engine
 * Improved VM_Create errors so average user might have some idea on what's actually wrong
