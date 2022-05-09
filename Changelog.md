@@ -11,7 +11,7 @@ See also [[Libs Changelog]].
 #### General 
 
 #### Android
-* `armeabi-v7a` is now depracated
+* Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
 
 #### MacOS
 
