@@ -35,6 +35,7 @@ See also [[Libs Changelog]].
 * Added `g_pronedelay 2` with prone delay after jump. 
 
 #### Stability & Performance
+* Fixed a case where players were warping when stop moving
 
 #### Audio
 
