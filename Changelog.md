@@ -48,7 +48,7 @@ See also [[Libs Changelog]].
 
 #### Weapons
 * Fixed incorrect zoom when trying to zoom out with FG42
-* Increased sniper max zoomout value and cap it
+* Increased sniper max zoomout value from 20 to 32 and cap it
 
 ## 2.80.2 (released 08/05/2022)
 
