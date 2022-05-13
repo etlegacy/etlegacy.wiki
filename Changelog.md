@@ -30,6 +30,8 @@ See also [[Libs Changelog]].
 
 ### Mod
 #### General
+* Fixed execing high preset when entering system menu
+* Fixed prone collision (stuck in walls/going through walls)
 
 #### Stability & Performance
 
@@ -39,6 +41,7 @@ See also [[Libs Changelog]].
  
 #### UI
 * Changed minimap icons draw position to follow same logic as vanilla compass
+* Fixed incorrect levelshot in mapvote menu for missing maps
 
 #### Weapons
 * Fixed incorrect zoom when trying to zoom out with FG42
