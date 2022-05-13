@@ -8,7 +8,7 @@ See also [[Libs Changelog]].
 
 ### Engine
 
-#### General 
+#### General
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
@@ -25,6 +25,7 @@ See also [[Libs Changelog]].
 #### Audio backend
 
 ### Server
+* Fixed `sv_ipmaxclients` cvar acting like `sv_maxclients` cvar
 
 ### Renderer
 
