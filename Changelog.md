@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 #### General
 * Fixed execing high preset when entering system menu
 * Fixed prone collision (stuck in walls/going through walls)
+* Added `g_pronedelay 2` with prone delay after jump. 
 
 #### Stability & Performance
 
