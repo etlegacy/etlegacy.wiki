@@ -25,30 +25,33 @@ See also [[Libs Changelog]].
 #### Audio backend
 
 ### Server
-* Fixed `sv_ipmaxclients` cvar acting like `sv_maxclients` cvar
+* Fixed `sv_ipMaxClients` cvar incorrectly limiting the total amount of clients allowed on server instead of max clients per IP
 
 ### Renderer
 
 ### Mod
 #### General
-* Fixed execing high preset when entering system menu
-* Fixed prone collision (stuck in walls/going through walls)
-* Added `g_pronedelay 2` with prone delay after jump. 
+* Fixed collision issues with prone causing players to get stuck on walls and being able to go through certain thin walls
+* Extended `g_pronedelay` cvar with value `2` - clients can't prone for `850ms` after jumping
+  * The cvar now acts as a bitmask value, so you can combine values `1` and `2`
 
 #### Stability & Performance
-* Fixed a case where players were warping when stop moving
+* Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
+* Bots are no longer antiwarped
 
 #### Audio
 
 #### Graphics
  
 #### UI
-* Changed minimap icons draw position to follow same logic as vanilla compass
-* Fixed incorrect levelshot in mapvote menu for missing maps
+* Minimap icons in `cg_drawCompass 2` are now positioned along the edges of the map following the same viewangle-based logic as regular compass
+* Fixed incorrect levelshot in mapvote menu displaying for maps which client hadn't downloaded
+* Fixed `preset_high_ui.cfg` automatically executing when entering system settings menu
 
 #### Weapons
-* Fixed incorrect zoom when trying to zoom out with FG42
-* Increased sniper max zoomout value from 20 to 32 and cap it
+* Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
+* Increased maximum zoom out level for scoped K43/Garand and binoculars from `20` to `32`
+  * `cg_zoomDefaultSniper` cvar is now capped within this range (`32-4`)
 
 ## 2.80.2 (released 08/05/2022)
 
