@@ -26,6 +26,7 @@ See also [[Libs Changelog]].
 
 ### Server
 * Fixed `sv_ipMaxClients` cvar incorrectly limiting the total amount of clients allowed on server instead of max clients per IP
+* Added `sv_serverTimeReset` cvar for resetting `servertime` on map change and avoiding various unwanted game behaviours
 
 ### Renderer
 
@@ -34,6 +35,7 @@ See also [[Libs Changelog]].
 * Fixed collision issues with prone causing players to get stuck on walls and being able to go through certain thin walls
 * Extended `g_pronedelay` cvar with value `2` - clients can't prone for `850ms` after jumping
   * The cvar now acts as a bitmask value, so you can combine values `1` and `2`
+* Fixed graphic and camera bugs on demo rewind 
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -42,6 +44,7 @@ See also [[Libs Changelog]].
 #### Audio
 
 #### Graphics
+* Fixed incorrect timings for voice chat sprites staying twice as long as expected.
  
 #### UI
 * Minimap icons in `cg_drawCompass 2` are now positioned along the edges of the map following the same viewangle-based logic as regular compass
@@ -52,6 +55,7 @@ See also [[Libs Changelog]].
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
 * Increased maximum zoom out level for scoped K43/Garand and binoculars from `20` to `32`
   * `cg_zoomDefaultSniper` cvar is now capped within this range (`32-4`)
+* Fixed backstab check by ignoring players pitch causing attacker not gibbed target.
 
 ## 2.80.2 (released 08/05/2022)
 
