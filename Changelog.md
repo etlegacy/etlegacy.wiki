@@ -4,7 +4,7 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.8X.X (Next release)
+## 2.81.0 (Next release)
 
 ### Engine
 
@@ -26,7 +26,8 @@ See also [[Libs Changelog]].
 
 ### Server
 * Fixed `sv_ipMaxClients` cvar incorrectly limiting the total amount of clients allowed on server instead of max clients per IP
-* Added `sv_serverTimeReset` cvar for resetting `servertime` on map change and avoiding various unwanted game behaviours
+* Added `sv_serverTimeReset` cvar for resetting `svs.time` on map change to avoid various issues related to high server uptime
+* Fixed a typo in an error message printed when client fails a www download
 
 ### Renderer
 
@@ -35,33 +36,36 @@ See also [[Libs Changelog]].
 * Fixed collision issues with prone causing players to get stuck on walls and being able to go through certain thin walls
 * Extended `g_pronedelay` cvar with value `2` - clients can't prone for `850ms` after jumping
   * The cvar now acts as a bitmask value, so you can combine values `1` and `2`
-* Fixed graphic and camera bugs on demo rewind
-* Increased (double) memory pool size for `x64` architecture, preventing out of memory run
+* Fixed various graphical and camera bugs when rewinding demos
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
 * Bots are no longer antiwarped
+* Fixed incorrect shader count for `blacksmokeanimb` causing error upon shader registering
 
 #### Audio
 
 #### Graphics
 * Fixed incorrect timings for voice chat sprites staying twice as long as expected
-* Changed `cg_shadow` cvar default value from `1` to `0`, providing better performance for all players with low hardware configuration
+* Medic and ammo request voice chat sprites are now cleared when client spawns/is revived (medic sprite only)
+* Changed `cg_shadows` cvar default value from `1` to `0` and changed `Normal` graphics preset to have shadows disabled, due to unreasonable performance penalty they cause compared to the visual improvement
  
 #### UI
 * Minimap icons in `cg_drawCompass 2` are now positioned along the edges of the map following the same viewangle-based logic as regular compass
 * Fixed incorrect levelshot in mapvote menu displaying for maps which client hadn't downloaded
 * Fixed `preset_high_ui.cfg` automatically executing when entering system settings menu
-* Allowed adjustment per pixel crosshair position with `cg_crosshairX` and `cg_crosshairY` cvars
-* Allowed showing stats after 2nd round of `StopWatch`
-* Fixed drawing of several cursorhints by eliminating unwanted lines from certain cursorhints due to the texture not being aligned properly
+* Fixed `cg_crosshairX/Y` cvars not being correctly adjusted to clients actual resolution, making fine adjustments on higher resolutions impossible
+  * Both cvars now also accept floating point values as opposed to just integers
+* `+stats` display in Stopwatch mode after 2nd round now shows stats from the match all they way up until a new game is started
+* Fixed drawing of several cursorhints, eliminating unwanted lines due to the texture not being aligned properly
+* Increased (doubled) UI memory pool size for `x64` architecture, fixing cases where UI would run out of memory on x64 but run fine on x86 due to different pointer sizes.
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
 * Increased maximum zoom out level for scoped K43/Garand and binoculars from `20` to `32`
   * `cg_zoomDefaultSniper` cvar is now capped within this range (`32-4`)
-* Fixed backstab check by ignoring players pitch causing attacker not gibbed target
-* Fixed flamethrower invisible flame animation when start point of flame was in solid, the flame animation would not be shown
+* Knife backstabs now ignore targets view pitch, which previously caused backstabs to fail if the target was looking up/down too much
+* Fixed flamethrower flame animation not showing if the animation started in solid
 
 ## 2.80.2 (released 08/05/2022)
 
