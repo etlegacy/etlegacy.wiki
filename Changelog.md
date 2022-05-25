@@ -35,7 +35,8 @@ See also [[Libs Changelog]].
 * Fixed collision issues with prone causing players to get stuck on walls and being able to go through certain thin walls
 * Extended `g_pronedelay` cvar with value `2` - clients can't prone for `850ms` after jumping
   * The cvar now acts as a bitmask value, so you can combine values `1` and `2`
-* Fixed graphic and camera bugs on demo rewind 
+* Fixed graphic and camera bugs on demo rewind
+* Increased (double) memory pool size for `x64` architecture, preventing out of memory run
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -44,18 +45,23 @@ See also [[Libs Changelog]].
 #### Audio
 
 #### Graphics
-* Fixed incorrect timings for voice chat sprites staying twice as long as expected.
+* Fixed incorrect timings for voice chat sprites staying twice as long as expected
+* Changed `cg_shadow` cvar default value from `1` to `0`, providing better performance for all players with low hardware configuration
  
 #### UI
 * Minimap icons in `cg_drawCompass 2` are now positioned along the edges of the map following the same viewangle-based logic as regular compass
 * Fixed incorrect levelshot in mapvote menu displaying for maps which client hadn't downloaded
 * Fixed `preset_high_ui.cfg` automatically executing when entering system settings menu
+* Allowed adjustment per pixel crosshair position with `cg_crosshairX` and `cg_crosshairY` cvars
+* Allowed showing stats after 2nd round of `StopWatch`
+* Fixed drawing of several cursorhints by eliminating unwanted lines from certain cursorhints due to the texture not being aligned properly
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
 * Increased maximum zoom out level for scoped K43/Garand and binoculars from `20` to `32`
   * `cg_zoomDefaultSniper` cvar is now capped within this range (`32-4`)
-* Fixed backstab check by ignoring players pitch causing attacker not gibbed target.
+* Fixed backstab check by ignoring players pitch causing attacker not gibbed target
+* Fixed flamethrower invisible flame animation when start point of flame was in solid, the flame animation would not be shown
 
 ## 2.80.2 (released 08/05/2022)
 
