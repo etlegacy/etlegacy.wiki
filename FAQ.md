@@ -323,6 +323,10 @@ Replace `<MODE_NUMBER>` with the right resolution integer from `r_mode` but don'
 
 You are probably missing `libstdc 5`.
 
+#### I'm getting a segmentation fault on startup with 32-bit client
+
+Ensure you have 32-bit SDL2 package installed for your specific distribution.
+
 ### macOS issues
 
 #### Compatibility
