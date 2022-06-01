@@ -66,6 +66,7 @@ See also [[Libs Changelog]].
   * `cg_zoomDefaultSniper` cvar is now capped within this range (`32-4`)
 * Knife backstabs now ignore targets view pitch, which previously caused backstabs to fail if the target was looking up/down too much
 * Fixed flamethrower flame animation not showing if the animation started in solid
+* Increased FG42 scoped recoil pitch
 
 ## 2.80.2 (released 08/05/2022)
 
