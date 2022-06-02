@@ -39,6 +39,7 @@ See also [[Libs Changelog]].
 * Extended `g_pronedelay` cvar with value `2` - clients can't prone for `850ms` after jumping
   * The cvar now acts as a bitmask value, so you can combine values `1` and `2`
 * Fixed various graphical and camera bugs when rewinding demos
+* Fixed head bbox having no collision when lean key was released, allowing it to clip through solids and use `+activate` in some scenarios
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
