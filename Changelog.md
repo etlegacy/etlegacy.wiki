@@ -34,6 +34,8 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed collision issues with prone causing players to get stuck on walls and being able to go through certain thin walls
+* Adjusted prone head collision box size to match body size to smooth out crawling on uneven surfaces
+* Fixed prone rotation being severly limited while proning on non-axial surfaces
 * Extended `g_pronedelay` cvar with value `2` - clients can't prone for `850ms` after jumping
   * The cvar now acts as a bitmask value, so you can combine values `1` and `2`
 * Fixed various graphical and camera bugs when rewinding demos
