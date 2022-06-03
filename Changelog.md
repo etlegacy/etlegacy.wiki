@@ -7,6 +7,7 @@ See also [[Libs Changelog]].
 ## 2.81.0 (Next release)
 
 ### Engine
+* Allow loading loose ttf/otf fonts in pure mode
 
 #### General
 
@@ -28,6 +29,7 @@ See also [[Libs Changelog]].
 * Fixed `sv_ipMaxClients` cvar incorrectly limiting the total amount of clients allowed on server instead of max clients per IP
 * Added `sv_serverTimeReset` cvar for resetting `svs.time` on map change to avoid various issues related to high server uptime
 * Fixed a typo in an error message printed when client fails a www download
+* Added `sv_userInfoFloodProtect` cvar to protect against userinfo flooding, so `sv_floodProtect` can be off and server can still be protected against user info flooding.
 
 ### Renderer
 
@@ -40,6 +42,7 @@ See also [[Libs Changelog]].
   * The cvar now acts as a bitmask value, so you can combine values `1` and `2`
 * Fixed various graphical and camera bugs when rewinding demos
 * Fixed head bbox having no collision when lean key was released, allowing it to clip through solids and use `+activate` in some scenarios
+* Separated handling for `class` command on server side so we can have `team` command flood protected, but allow `class` commands to bypass flood protection.
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -62,6 +65,8 @@ See also [[Libs Changelog]].
 * `+stats` display in Stopwatch mode after 2nd round now shows stats from the match all they way up until a new game is started
 * Fixed drawing of several cursorhints, eliminating unwanted lines due to the texture not being aligned properly
 * Increased (doubled) UI memory pool size for `x64` architecture, fixing cases where UI would run out of memory on x64 but run fine on x86 due to different pointer sizes.
+* Added `cg_customFont1/2` cvars to change fonts
+* Added `listfonts` command to list available fonts, which includes "documentation" on usage
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
