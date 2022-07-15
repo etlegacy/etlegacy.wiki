@@ -22,6 +22,8 @@ See also [[Libs Changelog]].
 
 ### Client
 #### General
+* Added `cl_extrapolationMargin` with a default value of `1` and allowed range `0` to `10` to reduce the client latency due to incorrect `serverTime` values caused by automatic adjustments to `serverTimeDelta` on the client.
+* Fixed `escape` key not sending a char event which avoid closing UI menu properly
 
 #### Audio backend
 
@@ -43,13 +45,17 @@ See also [[Libs Changelog]].
 * Fixed various graphical and camera bugs when rewinding demos
 * Fixed head bbox having no collision when lean key was released, allowing it to clip through solids and use `+activate` in some scenarios
 * Separated handling for `class` command on server side so we can have `team` command flood protected, but allow `class` commands to bypass flood protection.
+* Fixed dead players capturing flag
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
 * Bots are no longer antiwarped
 * Fixed incorrect shader count for `blacksmokeanimb` causing error upon shader registering
+* Fixed crash due to two memory free on same address in fonts registration
+* Fixed game pause behaviour wasn't consistent on various game elements
 
 #### Audio
+* Fixed missing hitsound when players reach lower health than `FORCE_LIMBO_HEALTH` without getting gibbed, causing the next hit that will gib them to not play the hitsound
 
 #### Graphics
 * Fixed incorrect timings for voice chat sprites staying twice as long as expected
@@ -67,6 +73,7 @@ See also [[Libs Changelog]].
 * Increased (doubled) UI memory pool size for `x64` architecture, fixing cases where UI would run out of memory on x64 but run fine on x86 due to different pointer sizes.
 * Added `cg_customFont1/2` cvars to change fonts
 * Added `listfonts` command to list available fonts, which includes "documentation" on usage
+* Allowed executing regular binds from UI by holding down left/right shift
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
@@ -75,6 +82,10 @@ See also [[Libs Changelog]].
 * Knife backstabs now ignore targets view pitch, which previously caused backstabs to fail if the target was looking up/down too much
 * Fixed flamethrower flame animation not showing if the animation started in solid
 * Increased FG42 scoped recoil pitch
+* Fixed alt weapon switch bug/exploit by not allowing switch till we have switched to selected weapon
+* Fixed selected weapon at spawn/respawn
+* Fixed explosion hit registration being inconsistent by sorting players depending of distance from the explosion origin in ascending order
+* Fixed corpses blocking flamethrower hit registration
 
 ## 2.80.2 (released 08/05/2022)
 
