@@ -74,6 +74,13 @@ See also [[Libs Changelog]].
 * Added `cg_customFont1/2` cvars to change fonts
 * Added `listfonts` command to list available fonts, which includes "documentation" on usage
 * Allowed executing regular binds from UI by holding down left/right shift
+* Fixed env awareness and compass showing enemy item objective
+* Changed bitmask values for `cg_drawCompassIcons` and `cg_drawEnvAwareness` cvars:
+  * 0 disabled
+  * 1 item flags objectives
+  * 2 Secondary objectives
+  * 4 Primary objectives
+* Fixed crosshairnames showing at the place where respawning teammate died
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
