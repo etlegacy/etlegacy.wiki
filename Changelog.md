@@ -53,6 +53,7 @@ See also [[Libs Changelog]].
 * Fixed incorrect shader count for `blacksmokeanimb` causing error upon shader registering
 * Fixed crash due to two memory free on same address in fonts registration
 * Fixed game pause behaviour wasn't consistent on various game elements
+* Reduced `LAG_MAX_DELTA` from `75` to `25` to smooth out lagging players
 
 #### Audio
 * Fixed missing hitsound when players reach lower health than `FORCE_LIMBO_HEALTH` without getting gibbed, causing the next hit that will gib them to not play the hitsound
@@ -93,6 +94,7 @@ See also [[Libs Changelog]].
 * Fixed selected weapon at spawn/respawn
 * Fixed explosion hit registration being inconsistent by sorting players depending of distance from the explosion origin in ascending order
 * Fixed corpses blocking flamethrower hit registration
+* Fixed allies riflenade impact sound volume (from `64` to `127`) & radius (from `1.5` to `64`)
 
 ## 2.80.2 (released 08/05/2022)
 
