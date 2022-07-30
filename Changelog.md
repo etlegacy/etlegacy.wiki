@@ -46,6 +46,7 @@ See also [[Libs Changelog]].
 * Fixed head bbox having no collision when lean key was released, allowing it to clip through solids and use `+activate` in some scenarios
 * Separated handling for `class` command on server side so we can have `team` command flood protected, but allow `class` commands to bypass flood protection.
 * Fixed dead players capturing flag
+* Fixed `ref` command not working on dedicated server
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
