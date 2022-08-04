@@ -7,9 +7,10 @@ See also [[Libs Changelog]].
 ## 2.81.0 (Next release)
 
 ### Engine
-* Allow loading loose ttf/otf fonts in pure mode
 
 #### General
+* Allow loading loose ttf/otf fonts in pure mode
+* Fixed unfinished unicode encoding crashing clients
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
