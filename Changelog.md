@@ -38,6 +38,7 @@ See also [[Libs Changelog]].
 
 ### Mod
 #### General
+* Added HUD editor
 * Fixed collision issues with prone causing players to get stuck on walls and being able to go through certain thin walls
 * Adjusted prone head collision box size to match body size to smooth out crawling on uneven surfaces
 * Fixed prone rotation being severly limited while proning on non-axial surfaces
@@ -48,6 +49,9 @@ See also [[Libs Changelog]].
 * Separated handling for `class` command on server side so we can have `team` command flood protected, but allow `class` commands to bypass flood protection.
 * Fixed dead players capturing flag
 * Fixed `ref` command not working on dedicated server
+* Changed map vote to 1 points for each vote in game type `6 GT_WOLF_MAPVOTE`
+* Fixed weapon charge getting reduced when underwater where weapon doesn't fire
+* Fixed stamina bar value for spectators
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -88,6 +92,7 @@ See also [[Libs Changelog]].
   * 4 Primary objectives
 * Fixed crosshairnames showing at the place where respawning teammate died
 * Fixed limbopanel roll animation
+* Changed map vote selection in debriefing with game type `6 GT_WOLF_MAPVOTE` by double clicking map name instead of selecting map and pushing vote button.
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
