@@ -93,7 +93,8 @@ See also [[Libs Changelog]].
   * 4 Primary objectives
 * Fixed crosshairnames showing at the place where respawning teammate died
 * Fixed limbopanel roll animation
-* Changed map vote selection in debriefing with game type `6 GT_WOLF_MAPVOTE` by double clicking map name instead of selecting map and pushing vote button.
+* Changed map vote selection in debriefing with game type `6 GT_WOLF_MAPVOTE` by double clicking map name instead of selecting map and pushing vote button
+* Changed voice chat icon for `Fire In The Hole` tfrom blue color to orange
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
