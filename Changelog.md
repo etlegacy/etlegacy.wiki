@@ -52,6 +52,7 @@ See also [[Libs Changelog]].
 * Changed map vote to 1 points for each vote in game type `6 GT_WOLF_MAPVOTE`
 * Fixed weapon charge getting reduced when underwater where weapon doesn't fire
 * Fixed stamina bar value for spectators
+* Fixed tank model and `mountedMG42Player` origin when rewinding demo 
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
