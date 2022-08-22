@@ -7,6 +7,8 @@ See also [[Libs Changelog]].
 ## 2.81.0 (Next release)
 
 ### Engine
+* Added entry point for additional system calls without breaking compatbility with other engines (thx ETe !)
+* Added extension system to flash window
 
 #### General
 * Allow loading loose ttf/otf fonts in pure mode
@@ -53,6 +55,7 @@ See also [[Libs Changelog]].
 * Fixed weapon charge getting reduced when underwater where weapon doesn't fire
 * Fixed stamina bar value for spectators
 * Fixed tank model and `mountedMG42Player` origin when rewinding demo 
+* Added window flashing on game init and match starting
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
