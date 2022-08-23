@@ -75,6 +75,7 @@ See also [[Libs Changelog]].
 * Fixed incorrect timings for voice chat sprites staying twice as long as expected
 * Medic and ammo request voice chat sprites are now cleared when client spawns/is revived (medic sprite only)
 * Changed `cg_shadows` cvar default value from `1` to `0` and changed `Normal` graphics preset to have shadows disabled, due to unreasonable performance penalty they cause compared to the visual improvement
+* Fixed voice chat icons were not drawn if a player had `cg_voiceChats 0`
  
 #### UI
 * Minimap icons in `cg_drawCompass 2` are now positioned along the edges of the map following the same viewangle-based logic as regular compass
