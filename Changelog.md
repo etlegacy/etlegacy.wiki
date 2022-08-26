@@ -65,8 +65,10 @@ See also [[Libs Changelog]].
 * Fixed game pause behaviour wasn't consistent on various game elements
 * Reduced `LAG_MAX_DELTA` from `75` to `25` to smooth out lagging players
 * Fixed stamina prediction which in turn fixes
-* Fixed `STAT_ANTIWARP_DELAY`, `STAT_AIRLEFT` and `grenadeTimeLeft` causing full predictions to run when it's just display information.
+* Fixed `STAT_ANTIWARP_DELAY`, `STAT_AIRLEFT` and `grenadeTimeLeft` firing causing full predictions to run when it's just display information.
 * Fixed bobcycle not being in sync between client/server in some cases which causes client to miss predict footsteps.
+* Fixed crashland prediction (event EV_FALL*)
+* Fixed artillery prediction (weaponTime and event)
 
 #### Audio
 * Fixed missing hitsound when players reach lower health than `FORCE_LIMBO_HEALTH` without getting gibbed, causing the next hit that will gib them to not play the hitsound
@@ -112,6 +114,7 @@ See also [[Libs Changelog]].
 * Fixed explosion hit registration being inconsistent by sorting players depending of distance from the explosion origin in ascending order
 * Fixed corpses blocking flamethrower hit registration
 * Fixed allies riflenade impact sound volume (from `64` to `127`) & radius (from `1.5` to `64`)
+* Fixed calling artillery was playing gun shot sound in some cases
 
 ## 2.80.2 (released 08/05/2022)
 
