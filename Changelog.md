@@ -7,12 +7,13 @@ See also [[Libs Changelog]].
 ## 2.81.0 (Next release)
 
 ### Engine
-* Added entry point for additional system calls without breaking compatbility with other engines (thx ETe !)
-* Added extension system to flash window
 
 #### General
 * Allow loading loose ttf/otf fonts in pure mode
 * Fixed unfinished unicode encoding crashing clients
+* Added entry point for additional system calls without breaking compatbility with other engines (from ETe)
+* Added extension system to flash window
+* Fixed precision in patch collide generation to avoid `"MAX_PATCH_PLANES"` errors (from q3e/ETe)
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
@@ -56,7 +57,7 @@ See also [[Libs Changelog]].
 * Fixed weapon charge getting reduced when underwater where weapon doesn't fire
 * Fixed stamina bar value for spectators
 * Fixed tank model and `mountedMG42Player` origin when rewinding demo 
-* Added window flashing on game init and match starting
+* Added window flashing on game init and match starting 
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -102,6 +103,7 @@ See also [[Libs Changelog]].
 * Fixed limbopanel roll animation
 * Changed map vote selection in debriefing with game type `6 GT_WOLF_MAPVOTE` by double clicking map name instead of selecting map and pushing vote button
 * Changed voice chat icon for `Fire In The Hole` tfrom blue color to orange
+* Fixed team chat flag wasn't drawing correct team
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
