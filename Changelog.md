@@ -14,7 +14,7 @@ See also [[Libs Changelog]].
 * Added entry point for additional system calls without breaking compatbility with other engines (from ETe)
 * Added extension system to flash window
 * Fixed precision in patch collide generation to avoid `"MAX_PATCH_PLANES"` errors (from q3e/ETe)
-* Fixed `net_port`range by restricting it to RFC 793 specification
+* Fixed `net_port` range by restricting it to RFC 793 specification
 * Fixed Splash Screen as work around for `SDL_GetWindowSurface` not working properly
 
 #### Android
@@ -41,7 +41,7 @@ See also [[Libs Changelog]].
 * Fixed a typo in an error message printed when client fails a www download
 * Added `sv_userInfoFloodProtect` cvar to protect against userinfo flooding, so `sv_floodProtect` can be off and server can still be protected against user info flooding.
 * Blocked connection from IP with engine temp bans (exclude ports to fix issue with clients changing net_port and reconnecting after a kick, circumventing temp ban)
-* Added 2 digits for attacklog timestamps instead of 1
+* Added `2` digits for attacklog timestamps instead of `1`
 
 ### Renderer
 * Fixed wrong decal projectors being culled
