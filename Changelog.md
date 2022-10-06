@@ -42,6 +42,7 @@ See also [[Libs Changelog]].
 * Added `sv_userInfoFloodProtect` cvar to protect against userinfo flooding, so `sv_floodProtect` can be off and server can still be protected against user info flooding.
 * Blocked connection from IP with engine temp bans (exclude ports to fix issue with clients changing net_port and reconnecting after a kick, circumventing temp ban)
 * Added `2` digits for attacklog timestamps instead of `1`
+* Added `sv_protectLogInterval` to control time in milliseconds between attack log entires (default 1000). Helps at keeping attack logs at reasonable sizes so they don't get spammed 100+ lines per second when someone runs server scanning.
 
 ### Renderer
 * Fixed wrong decal projectors being culled
