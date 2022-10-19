@@ -22,6 +22,7 @@ See also [[Libs Changelog]].
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
 
 #### MacOS
+* Fixes VM entry point for M1 processors by changing entry point from variadic to fixed parameters due to architecture differences
 
 #### Unix
 
