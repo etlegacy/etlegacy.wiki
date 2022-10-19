@@ -16,6 +16,7 @@ See also [[Libs Changelog]].
 * Fixed precision in patch collide generation to avoid `"MAX_PATCH_PLANES"` errors (from q3e/ETe)
 * Fixed `net_port` range by restricting it to RFC 793 specification
 * Fixed Splash Screen as work around for `SDL_GetWindowSurface` not working properly
+* Don't allow `writeconfig` to write configs called `default.cfg`, `default_left.cfg` or `default_android.cfg`.
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
