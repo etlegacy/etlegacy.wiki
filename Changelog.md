@@ -66,7 +66,8 @@ See also [[Libs Changelog]].
 * Fixed weapon charge getting reduced when underwater where weapon doesn't fire
 * Fixed stamina bar value for spectators
 * Fixed tank model and `mountedMG42Player` origin when rewinding demo 
-* Added window flashing on game init and match starting 
+* Added window flashing on game init and match starting
+* Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value.
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -89,6 +90,8 @@ See also [[Libs Changelog]].
 * Medic and ammo request voice chat sprites are now cleared when client spawns/is revived (medic sprite only)
 * Changed `cg_shadows` cvar default value from `1` to `0` and changed `Normal` graphics preset to have shadows disabled, due to unreasonable performance penalty they cause compared to the visual improvement
 * Fixed voice chat icons were not drawn if a player had `cg_voiceChats 0`
+* Added back granular bobbing control
+* Changed `cg_bobbing` cvar from `1` to `0`
  
 #### UI
 * Minimap icons in `cg_drawCompass 2` are now positioned along the edges of the map following the same viewangle-based logic as regular compass
