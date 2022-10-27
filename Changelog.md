@@ -116,7 +116,8 @@ See also [[Libs Changelog]].
 * Changed map vote selection in debriefing with game type `6 GT_WOLF_MAPVOTE` by double clicking map name instead of selecting map and pushing vote button
 * Changed voice chat icon for `Fire In The Hole` from blue color to orange
 * Fixed team chat flag wasn't drawing correct team
-* Added fall down icon for `MOD_FALLING` obituary 
+* Added fall down icon for `MOD_FALLING` obituary
+* Improved text readability by scaling text shadow/outline based off text size
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
