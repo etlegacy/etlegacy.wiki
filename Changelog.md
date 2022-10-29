@@ -20,7 +20,7 @@ See also [[Libs Changelog]].
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
-* Fixed issue with cutoff camera, app not being be abble to fill entire screen.
+* Fixed issue with cutoff camera, app not being able to fill entire screen.
 
 #### MacOS
 * Fixes VM entry point for M1 processors by changing entry point from variadic to fixed parameters due to architecture differences
