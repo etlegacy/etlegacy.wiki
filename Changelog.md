@@ -35,6 +35,7 @@ See also [[Libs Changelog]].
 * Added `cl_extrapolationMargin` with a default value of `1` and allowed range `0` to `10` to reduce the client latency due to incorrect `serverTime` values caused by automatic adjustments to `serverTimeDelta` on the client.
 * Fixed `escape` key not sending a char event which avoid closing UI menu properly
 * Fixed console char set scaling when `r_scale` is used. (Only for vanilla renderer since it's the only one with `r_scale` anyway).
+* Added `cgame_restart` commands for development purpose
 
 #### Audio backend
 
