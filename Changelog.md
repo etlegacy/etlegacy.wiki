@@ -120,6 +120,7 @@ See also [[Libs Changelog]].
 * Fixed team chat flag wasn't drawing correct team
 * Added fall down icon for `MOD_FALLING` obituary
 * Improved text readability by scaling text shadow/outline based off text size
+* Added shadowed text for demo list
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
