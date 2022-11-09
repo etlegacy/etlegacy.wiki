@@ -143,6 +143,8 @@ See also [[Libs Changelog]].
 * Fixed allies riflenade impact sound volume (from `64` to `127`) & radius (from `1.5` to `64`)
 * Fixed calling artillery was playing gun shot sound in some cases
 * Fixed pliers hint and usage priority near TOI
+* Fixed arty/airstrike bombs potentially spawning indoors
+* Fixed missile collision issues with skyboxes
 
 ## 2.80.2 (released 08/05/2022)
 
