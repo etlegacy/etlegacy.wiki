@@ -2,17 +2,17 @@ This page describes the compatibility of third party mods with ET: Legacy client
 
 ## Overview
 
-| Mod | Windows 32-bit | Windows 64-bit | Linux 32-bit | Linux 64-bit | macOS (Intel) | Raspberry Pi | Android |
-|---|---|---|---|---|---|---|---|
-| Legacy | ✔️ | ✔️ | ✔️ | ✔️ | ✔️10.9-10.15 | ✔️ | ✔️ |
-| ETPro  | ❌client<br/>✔️server | ❌ | ❌client<br/>✔️server | ❌ | ❌ | ❌ | ❌ |
-| ETRun | ✔️ | ✔️ | ✔️ | ❓ | ✔️10.9-10.14<br/>❌10.15 | ❌ | ❌ |
-| ETJump | ✔️ | ✔️ | ✔️ | ✔️ | ✔️10.10+ | ❌ | ❌ |
-| N!tmod | ✔️ | ❌ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ❌ | ❌ |
-| silEnT | ✔️ | ❌ | ❓ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ |
-| Others | ✔️ | ❌ | ✔️ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ |
-| TC: Elite | ✔️client<br/>❌server | ❌ |  ✔️client<br/>❌server | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ |
-| TC: CQB | ✔️client<br/>❌server | ❌ | ✔️client<br/>❌server | ❌ | ❌ | ❌ | ❌ |
+| Mod | Windows 32-bit | Windows 64-bit | Linux 32-bit | Linux 64-bit | macOS (Intel) | macOS (M1) | Raspberry Pi | Android |
+|---|---|---|---|---|---|---|---|---|
+| Legacy | ✔️ | ✔️ | ✔️ | ✔️ | ✔️10.9-10.15 | ✔️12.0+ | ✔️ | ✔️ |
+| ETPro  | ❌client<br/>✔️server | ❌ | ❌client<br/>✔️server | ❌ | ❌ | ❌ | ❌ | ❌ |
+| ETRun | ✔️ | ✔️ | ✔️ | ❓ | ✔️10.9-10.14<br/>❌10.15 | ✔️12.0+ | ❌ | ❌ |
+| ETJump | ✔️ | ✔️ | ✔️ | ✔️ | ✔️10.10+ | ❌ | ❌ | ❌ |
+| N!tmod | ✔️ | ❌ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ❌ | ❌ | ❌ |
+| silEnT | ✔️ | ❌ | ❓ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ | ❌ |
+| Others | ✔️ | ❌ | ✔️ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ | ❌ |
+| TC: Elite | ✔️client<br/>❌server | ❌ |  ✔️client<br/>❌server | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ | ❌ |
+| TC: CQB | ✔️client<br/>❌server | ❌ | ✔️client<br/>❌server | ❌ | ❌ | ❌ | ❌ | ❌ |
 
 * **Legacy** is the default mod shipped with ET: Legacy.
 * **Others** include ETPub, Jaymod, NoQuarter, TJMod, ETNam.
