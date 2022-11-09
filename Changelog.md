@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 #### Unix
 
 #### Windows
+* Added x64 support
 * Added message about how fix issue with game not being abble to create directories at freshly installed game (etc ...) due to Windows Security has Controlled folder access enabled
 
 ### Client
@@ -74,6 +75,7 @@ See also [[Libs Changelog]].
 * Fixed tank model and `mountedMG42Player` origin when rewinding demo 
 * Added window flashing on game init and match starting
 * Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value.
+* Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn.
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
