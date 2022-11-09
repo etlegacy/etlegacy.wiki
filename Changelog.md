@@ -9,6 +9,8 @@ See also [[Libs Changelog]].
 ### Engine
 
 #### General
+* Updated libs to:
+  * Added cJSON 1.7.15 
 * Allow loading loose ttf/otf fonts in pure mode
 * Fixed unfinished unicode encoding crashing clients
 * Added entry point for additional system calls without breaking compatbility with other engines (from ETe)
