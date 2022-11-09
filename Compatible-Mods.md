@@ -50,7 +50,7 @@ $ LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl.x86
   * 10.8 and older: not compatible.
   * 10.9 to 10.14: only Legacy mod is fully compatible. Other mods might or might not work.
   * 10.15 and newer: only 64-bit mods are compatible.
-* Apple M1 SoC machines are not natively compatible.
+* Apple M1 SoC machines are natively supported.
 * There is no Omni-bot available for macOS. You will not be able to spawn bots.
 
 ### Raspberry Pi
