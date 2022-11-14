@@ -7,7 +7,6 @@ See also [[Libs Changelog]].
 ## 2.81.0 (Next release)
 
 ### Engine
-
 #### General
 * Added cJSON 1.7.15
 * Updated libs to:
