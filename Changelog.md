@@ -23,6 +23,7 @@ See also [[Libs Changelog]].
 * Fixed `net_port` range by restricting it to RFC 793 specification
 * Fixed Splash Screen as work around for `SDL_GetWindowSurface` not working properly
 * Don't allow `writeconfig` to write configs called `default.cfg`, `default_left.cfg` or `default_android.cfg`.
+* Added platforms manifest to the generated mod pk3 
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
@@ -83,6 +84,7 @@ See also [[Libs Changelog]].
 * Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value.
 * Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn.
 * Added `func_fakebrush` drawing with railbox when debugging by setting `g_debugHitboxes func_fakebrush`
+* Moved weapon stats parsing to Json format
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -135,6 +137,10 @@ See also [[Libs Changelog]].
 * Added fall down icon for `MOD_FALLING` obituary
 * Improved text readability by scaling text shadow/outline based off text size
 * Added shadowed text for demo list
+* Prevent unwanted script execution binding by pressing shift key alone (`K_LSHIFT` and `K_RSHIFT`) from UI menu
+* Limit the bindings that are allowed to be executed from UI menu and do not allow +/- actions or vstr that can contain those
+* Removed `ui_browserOssFilter` cvar
+* Added `ui_disableOssFilter` cvar for filtering server list depending of supported mod by OS
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
