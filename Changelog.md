@@ -78,6 +78,7 @@ See also [[Libs Changelog]].
 * Added window flashing on game init and match starting
 * Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value.
 * Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn.
+* Added `func_fakebrush` drawing with railbox when debugging by setting `g_debugHitboxes func_fakebrush`
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
