@@ -9,8 +9,13 @@ See also [[Libs Changelog]].
 ### Engine
 
 #### General
+* Added cJSON 1.7.15
 * Updated libs to:
-  * Added cJSON 1.7.15 
+  * curl 7.68.0
+  * libpng 1.6.38
+  * SDL 2.24.1
+  * WolfSSL 5.5.3
+  * zlib 1.2.13
 * Allow loading loose ttf/otf fonts in pure mode
 * Fixed unfinished unicode encoding crashing clients
 * Added entry point for additional system calls without breaking compatbility with other engines (from ETe)
