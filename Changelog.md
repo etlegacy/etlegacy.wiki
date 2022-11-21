@@ -90,6 +90,7 @@ See also [[Libs Changelog]].
 * Moved to JSON format following files :
  * weapon stats
  * huds
+ * mapvoteinfo
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
