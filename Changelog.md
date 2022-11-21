@@ -24,6 +24,7 @@ See also [[Libs Changelog]].
 * Fixed Splash Screen as work around for `SDL_GetWindowSurface` not working properly
 * Don't allow `writeconfig` to write configs called `default.cfg`, `default_left.cfg` or `default_android.cfg`.
 * Added platforms manifest to the generated mod pk3 
+* Added support for Json file parsing / writing
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
@@ -48,6 +49,8 @@ See also [[Libs Changelog]].
 * Fixed `escape` key not sending a char event which avoid closing UI menu properly
 * Fixed console char set scaling when `r_scale` is used. (Only for vanilla renderer since it's the only one with `r_scale` anyway).
 * Added `cgame_restart` commands for development purpose
+* Added command completion support for `cgame` command
+* Added the ISO keyboards `nonUSBackslash` key to the default console keys (for mac user)
 
 #### Audio backend
 
@@ -84,7 +87,9 @@ See also [[Libs Changelog]].
 * Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value.
 * Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn.
 * Added `func_fakebrush` drawing with railbox when debugging by setting `g_debugHitboxes func_fakebrush`
-* Moved weapon stats parsing to Json format
+* Moved to Json format following files :
+ * weapon stats
+ * huds
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -131,7 +136,9 @@ See also [[Libs Changelog]].
   * 4 Primary objectives
 * Fixed crosshairnames showing at the place where respawning teammate died
 * Fixed limbopanel roll animation
-* Changed map vote selection in debriefing with game type `6 GT_WOLF_MAPVOTE` by double clicking map name instead of selecting map and pushing vote button
+* Changed map vote selection in debriefing with game type `6 GT_WOLF_MAPVOTE` by using
+  * Checbox side by side with map name
+  * Selecting map and click one more time to toogle the map vote
 * Changed voice chat icon for `Fire In The Hole` from blue color to orange
 * Fixed team chat flag wasn't drawing correct team
 * Added fall down icon for `MOD_FALLING` obituary
