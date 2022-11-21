@@ -24,7 +24,7 @@ See also [[Libs Changelog]].
 * Fixed Splash Screen as work around for `SDL_GetWindowSurface` not working properly
 * Don't allow `writeconfig` to write configs called `default.cfg`, `default_left.cfg` or `default_android.cfg`.
 * Added platforms manifest to the generated mod pk3 
-* Added support for Json file parsing / writing
+* Added support for JSON file parsing / writing
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
@@ -87,7 +87,7 @@ See also [[Libs Changelog]].
 * Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value.
 * Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn.
 * Added `func_fakebrush` drawing with railbox when debugging by setting `g_debugHitboxes func_fakebrush`
-* Moved to Json format following files :
+* Moved to JSON format following files :
  * weapon stats
  * huds
 
