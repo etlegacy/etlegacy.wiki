@@ -22,17 +22,18 @@ See also [[Libs Changelog]].
 * Fixed precision in patch collide generation to avoid `"MAX_PATCH_PLANES"` errors (from q3e/ETe)
 * Fixed `net_port` range by restricting it to RFC 793 specification
 * Fixed Splash Screen as work around for `SDL_GetWindowSurface` not working properly
-* Don't allow `writeconfig` to write configs called `default.cfg`, `default_left.cfg` or `default_android.cfg`.
+* Don't allow `writeconfig` to write configs called `default.cfg`, `default_left.cfg` or `default_android.cfg`
 * Added platforms manifest to the generated mod pk3 
 * Added support for JSON file parsing / writing
 * Added `fs_printOpen` command to dump a list of all open files
+* Allowed omitting default values from being written with writeconfig by specifying `-nd` or `-no-defaults option`
 
 #### Android
-* Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
-* Fixed issue with cutoff camera, app not being able to fill entire screen.
+* Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on
+* Fixed issue with cutoff camera, app not being able to fill entire screen
 
 #### Raspberry PI
-* Change architecture from `armv7` to `aarch64` and as from now we only support only this one.
+* Change architecture from `armv7` to `aarch64` and as from now we only support only this one
 * Added building of the packgages/installers into our GitHub pipeline
 
 #### MacOS
@@ -46,7 +47,7 @@ See also [[Libs Changelog]].
 
 ### Client
 #### General
-* Added `cl_extrapolationMargin` with a default value of `1` and allowed range `0` to `10` to reduce the client latency due to incorrect `serverTime` values caused by automatic adjustments to `serverTimeDelta` on the client.
+* Added `cl_extrapolationMargin` with a default value of `1` and allowed range `0` to `10` to reduce the client latency due to incorrect `serverTime` values caused by automatic adjustments to `serverTimeDelta` on the client
 * Fixed `escape` key not sending a char event which avoid closing UI menu properly
 * Fixed console char set scaling when `r_scale` is used. (Only for vanilla renderer since it's the only one with `r_scale` anyway).
 * Added `cgame_restart` commands for development purpose
@@ -62,7 +63,7 @@ See also [[Libs Changelog]].
 * Added `sv_userInfoFloodProtect` cvar to protect against userinfo flooding, so `sv_floodProtect` can be off and server can still be protected against user info flooding.
 * Blocked connection from IP with engine temp bans (exclude ports to fix issue with clients changing net_port and reconnecting after a kick, circumventing temp ban)
 * Added `2` digits for attacklog timestamps instead of `1`
-* Added `sv_protectLogInterval` to control time in milliseconds between attack log entires (default 1000). Helps at keeping attack logs at reasonable sizes so they don't get spammed 100+ lines per second when someone runs server scanning.
+* Added `sv_protectLogInterval` to control time in milliseconds between attack log entires (default 1000). Helps at keeping attack logs at reasonable sizes so they don't get spammed 100+ lines per second when someone runs server scanning
 
 ### Renderer
 * Fixed wrong decal projectors being culled
@@ -106,7 +107,7 @@ See also [[Libs Changelog]].
 * Fixed bobcycle not being in sync between client/server in some cases which causes client to miss predict footsteps.
 * Fixed crashland prediction (event EV_FALL*)
 * Fixed artillery prediction (weaponTime and event)
-* Fixed viewheight calculation for other leaning players, which caused leaning to be invisible to others depending on your location in the map.
+* Fixed viewheight calculation for other leaning players, which caused leaning to be invisible to others depending on your location in the map
 
 #### Audio
 * Fixed missing hitsound when players reach lower health than `FORCE_LIMBO_HEALTH` without getting gibbed, causing the next hit that will gib them to not play the hitsound
@@ -127,7 +128,7 @@ See also [[Libs Changelog]].
   * Both cvars now also accept floating point values as opposed to just integers
 * `+stats` display in Stopwatch mode after 2nd round now shows stats from the match all they way up until a new game is started
 * Fixed drawing of several cursorhints, eliminating unwanted lines due to the texture not being aligned properly
-* Increased (doubled) UI memory pool size for `x64` architecture, fixing cases where UI would run out of memory on x64 but run fine on x86 due to different pointer sizes.
+* Increased (doubled) UI memory pool size for `x64` architecture, fixing cases where UI would run out of memory on x64 but run fine on x86 due to different pointer sizes
 * Added `cg_customFont1/2` cvars to change fonts
 * Added `listfonts` command to list available fonts, which includes "documentation" on usage
 * Allowed executing regular binds from UI by holding down left/right shift
