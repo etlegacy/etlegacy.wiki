@@ -90,9 +90,9 @@ See also [[Libs Changelog]].
 * Added `func_fakebrush` drawing with railbox when debugging by setting `g_debugHitboxes func_fakebrush`
 * Swapped the check for `PW_INVULNERABLE` to be on the victim (the client getting shoved) rather than on the player doing the shove
 * Moved to JSON format following files :
- * weapon stats
- * huds
- * mapvoteinfo
+  * weapon stats
+  * huds
+  * mapvoteinfo
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
