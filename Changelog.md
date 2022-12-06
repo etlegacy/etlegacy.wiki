@@ -25,6 +25,7 @@ See also [[Libs Changelog]].
 * Don't allow `writeconfig` to write configs called `default.cfg`, `default_left.cfg` or `default_android.cfg`.
 * Added platforms manifest to the generated mod pk3 
 * Added support for JSON file parsing / writing
+* Added `fs_printOpen` command to dump a list of all open files
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on.
@@ -51,8 +52,8 @@ See also [[Libs Changelog]].
 * Added `cgame_restart` commands for development purpose
 * Added command completion support for `cgame` command
 * Added the ISO keyboards `nonUSBackslash` key to the default console keys (for mac user)
-
-#### Audio backend
+* Made sure we only copy over the vanilla data from the glconfig struct 
+* Scaled ui mouse movement to match the window manager mouse movement
 
 ### Server
 * Fixed `sv_ipMaxClients` cvar incorrectly limiting the total amount of clients allowed on server instead of max clients per IP
@@ -68,7 +69,7 @@ See also [[Libs Changelog]].
 
 ### Mod
 #### General
-* Added HUD editor
+* Added HUD editor, added `editcomponent` command
 * Fixed collision issues with prone causing players to get stuck on walls and being able to go through certain thin walls
 * Adjusted prone head collision box size to match body size to smooth out crawling on uneven surfaces
 * Fixed prone rotation being severly limited while proning on non-axial surfaces
@@ -76,7 +77,7 @@ See also [[Libs Changelog]].
   * The cvar now acts as a bitmask value, so you can combine values `1` and `2`
 * Fixed various graphical and camera bugs when rewinding demos
 * Fixed head bbox having no collision when lean key was released, allowing it to clip through solids and use `+activate` in some scenarios
-* Separated handling for `class` command on server side so we can have `team` command flood protected, but allow `class` commands to bypass flood protection.
+* Separated handling for `class` command on server side so we can have `team` command flood protected, but allow `class` commands to bypass flood protection
 * Fixed dead players capturing flag
 * Fixed `ref` command not working on dedicated server
 * Changed map vote to 1 points for each vote in game type `6 GT_WOLF_MAPVOTE`
@@ -84,9 +85,10 @@ See also [[Libs Changelog]].
 * Fixed stamina bar value for spectators
 * Fixed tank model and `mountedMG42Player` origin when rewinding demo 
 * Added window flashing on game init and match starting
-* Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value.
-* Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn.
+* Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value
+* Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn
 * Added `func_fakebrush` drawing with railbox when debugging by setting `g_debugHitboxes func_fakebrush`
+* Swapped the check for `PW_INVULNERABLE` to be on the victim (the client getting shoved) rather than on the player doing the shove
 * Moved to JSON format following files :
  * weapon stats
  * huds
