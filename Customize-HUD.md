@@ -2,11 +2,11 @@
 
 Since the 2.81.0, ET:Legacy introduced a new way to fully customize all HUD components by using the in-game editor and using the extended json hud file.
 
-50 components are currently customizable
+50 components are currently customizable,
 
 # In-game editor 
 ## Overview
-The in-game editor is reachable by using the menu UI `Menu` -> `Option` -> `View` -> `HUD Editor` or by typing in console the `edithud` command.
+The in-game editor is reachable by using the menu UI `Menu` -> `Options` -> `View` -> `HUD Editor` or by typing in console the `edithud` command.
 
 **Note**: The HUD editor is not available from main menu.
 
@@ -76,6 +76,32 @@ banner
 crosshairtext
 crosshairbar
 stats
+```
+
+## Parameters list
+| Parameters | Description |
+| ---------- | ----------- | 
+|     X      |             |
+|     X      |             |
+|     X      |             |
+|     X      |             |
+|     X      |             |
+|     X      |             |
+|     X      |             |
+```
+	rectDef_t location;
+	int visible;
+	int style;
+	float scale;
+	vec4_t colorMain;
+	vec4_t colorSecondary;
+	int showBackGround;
+	vec4_t colorBackground;
+	int showBorder;
+	vec4_t colorBorder;
+	int styleText;
+	int alignText;
+	int autoAdjust;
 ```
 
 
