@@ -86,6 +86,7 @@ stats
 |		W			|	Component Width			|		|
 |		H			|	Component Heigh			|		|
 |	visible			|							|		|
+|	style|							|	See Style Section	|
 |	scale			|							|		|
 |	ColorMain		|							|		|
 |	colorSecondary	|							|		|
@@ -97,4 +98,5 @@ stats
 |	alignText		|							|		|
 |	autoAdjust		|							|		|
 
+## Component Style
 
