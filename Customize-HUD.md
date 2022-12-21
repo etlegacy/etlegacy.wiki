@@ -79,29 +79,22 @@ stats
 ```
 
 ## Parameters list
-| Parameters | Description |
-| ---------- | ----------- | 
-|     X      |             |
-|     X      |             |
-|     X      |             |
-|     X      |             |
-|     X      |             |
-|     X      |             |
-|     X      |             |
-```
-	rectDef_t location;
-	int visible;
-	int style;
-	float scale;
-	vec4_t colorMain;
-	vec4_t colorSecondary;
-	int showBackGround;
-	vec4_t colorBackground;
-	int showBorder;
-	vec4_t colorBorder;
-	int styleText;
-	int alignText;
-	int autoAdjust;
-```
+|	Parameters		| Description   			| Range |
+|	----------		| ------------------------- | ----- |
+|		X			|	X coordinate 			|		|
+|		Y			|	Y coordinate			|		|
+|		W			|	Component Width			|		|
+|		H			|	Component Heigh			|		|
+|	visible			|							|		|
+|	scale			|							|		|
+|	ColorMain		|							|		|
+|	colorSecondary	|							|		|
+|	showBackGround	|							|		|
+|	colorBackground	|							|		|
+|	showBorder		|							|		|
+|	colorBorder		|							|		|
+|	styleText		|							|		|
+|	alignText		|							|		|
+|	autoAdjust		|							|		|
 
 
