@@ -56,6 +56,11 @@ See also [[Libs Changelog]].
 * Made sure we only copy over the vanilla data from the glconfig struct 
 * Scaled ui mouse movement to match the window manager mouse movement
 
+#### Audio backend
+* Fixed SDL2 sounds were played at incorrect range distance, which lead to heard sound closer or farther than expected.
+* Fixed OpenAl incorrect ambient and entity sounds volume
+* Fixed `s_volume` and `s_alGain` were not affecting volume on OpenAl
+
 ### Server
 * Fixed `sv_ipMaxClients` cvar incorrectly limiting the total amount of clients allowed on server instead of max clients per IP
 * Added `sv_serverTimeReset` cvar for resetting `svs.time` on map change to avoid various issues related to high server uptime
