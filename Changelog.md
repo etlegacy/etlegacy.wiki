@@ -55,6 +55,7 @@ See also [[Libs Changelog]].
 * Added the ISO keyboards `nonUSBackslash` key to the default console keys (for mac user)
 * Made sure we only copy over the vanilla data from the glconfig struct 
 * Scaled ui mouse movement to match the window manager mouse movement
+* Fixed `[skipnotify]` text on console print
 
 #### Audio backend
 * Fixed SDL2 sounds were played at incorrect range distance, which lead to heard sound closer or farther than expected.
