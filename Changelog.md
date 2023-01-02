@@ -27,6 +27,7 @@ See also [[Libs Changelog]].
 * Added support for JSON file parsing / writing
 * Added `fs_printOpen` command to dump a list of all open files
 * Allowed omitting default values from being written with writeconfig by specifying `-nd` or `-no-defaults option`
+* Fixed IPV6
 
 #### Android
 * Architecture `armeabi-v7a` is now completly removed thus old devices with this architecture will not be supported from now on
