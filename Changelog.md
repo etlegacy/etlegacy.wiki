@@ -162,6 +162,7 @@ See also [[Libs Changelog]].
 * Limit the bindings that are allowed to be executed from UI menu and do not allow +/- actions or vstr that can contain those
 * Removed `ui_browserOssFilter` cvar
 * Added `ui_disableOssFilter` cvar for filtering server list depending of supported mod by OS
+* Added center print text for letting know medic who they just revived
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
