@@ -57,6 +57,8 @@ See also [[Libs Changelog]].
 * Made sure we only copy over the vanilla data from the glconfig struct 
 * Scaled ui mouse movement to match the window manager mouse movement
 * Fixed `[skipnotify]` text on console print
+* Added support for ttf ingame console fonts
+* Added a new default console font `(JetBrainsMono-SemiBold)` and an icon font for the custom ET font icons
 
 #### Audio backend
 * Fixed SDL2 sounds were played at incorrect range distance, which lead to heard sound closer or farther than expected.
