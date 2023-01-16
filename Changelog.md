@@ -104,6 +104,7 @@ See also [[Libs Changelog]].
   * mapvoteinfo
 * Removed cvar list after HUD rework : `cg_althudflags`, `cg_chatalpha`, `cg_chatBackgroundAlpha`, `cg_chatflags`, `cg_chatLineWidth`, `cg_chatScale`, `cg_chatShadow`, `cg_chatY`, `cg_chatX`, `cg_complaintPopUp `, `cg_crosshairAlphaAlt`, `cg_crosshairColorAlt `, `cg_crosshairAlpha`, `cg_crosshairColor`, `cg_crosshairHealth`, `cg_crosshairPulse`, `cg_crosshairSize`, `cg_crosshairX`, `cg_crosshairY`, `cg_cursorHints`, `cg_descriptiveText`, `cg_drawBuddies`, `cg_drawCompass`, `cg_drawCompassIcons`, `cg_drawCrosshairInfo`, `cg_drawCrosshairNames`, `cg_drawFireteamOverlay`, `cg_drawFPS`, `cg_drawPing`, `cg_drawReinforcementTime`, `cg_drawRoundTimer`, `cg_drawSnapshot`, `cg_drawSmallPopupIcons`, `cg_drawSpreadScale`, `cg_drawspeed`, `cg_drawTime`, `cg_drawWeaponIconFlash `, `cg_fireteamAlpha`, `cg_fireteamBgAlpha`, `cg_fireteamlatchedclass`, `cg_fireteamLocationAlign`, `cg_fontScaleCN`, `cg_fontScaleCP`, `cg_fontScaleTP`, `cg_graphicObituaries`, `cg_healthDynamicColor`, `cg_lagometer`, `cg_popupBigFilter`, `cg_popupFilter`, `cg_popupShadow`, `cg_shoutcastDrawMinimap`
 * Fixed free fireteams initalization producing runtime errors
+* Fixed players incorrect character models on demo rewind
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
@@ -117,10 +118,12 @@ See also [[Libs Changelog]].
 * Fixed bobcycle not being in sync between client/server in some cases which causes client to miss predict footsteps.
 * Fixed crashland prediction (event EV_FALL*)
 * Fixed artillery prediction (weaponTime and event)
+* Fixed `nofatigue` prediction
 * Fixed viewheight calculation for other leaning players, which caused leaning to be invisible to others depending on your location in the map
 * Fixed time played being counted during pause
 * Fixed rotation of smoke particles framerate dependency
 * Fixed potential crash in `trigger_multiple` activation
+* Fixed `pmove_fixed 1` with `g_antiwarp 1` and `cg_optimizePrediction 1`
 
 #### Audio
 * Fixed missing hitsound when players reach lower health than `FORCE_LIMBO_HEALTH` without getting gibbed, causing the next hit that will gib them to not play the hitsound
@@ -166,6 +169,8 @@ See also [[Libs Changelog]].
 * Removed `ui_browserOssFilter` cvar
 * Added `ui_disableOssFilter` cvar for filtering server list depending of supported mod by OS
 * Added center print text for letting know medic who they just revived
+* Enhanced map vote windows on `map vote` game type by adding map popularity and history of last `333` played maps
+* Added semitransparent color for fireteam weapon that is not updated
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
@@ -183,6 +188,7 @@ See also [[Libs Changelog]].
 * Fixed pliers hint and usage priority near TOI
 * Fixed arty/airstrike bombs potentially spawning indoors
 * Fixed missile collision issues with skyboxes
+* Fixed (reduced) charge time when dropping grenades on death
 
 ## 2.80.2 (released 08/05/2022)
 
