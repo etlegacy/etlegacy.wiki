@@ -119,6 +119,8 @@ See also [[Libs Changelog]].
 * Fixed artillery prediction (weaponTime and event)
 * Fixed viewheight calculation for other leaning players, which caused leaning to be invisible to others depending on your location in the map
 * Fixed time played being counted during pause
+* Fixed rotation of smoke particles framerate dependency
+* Fixed potential crash in `trigger_multiple` activation
 
 #### Audio
 * Fixed missing hitsound when players reach lower health than `FORCE_LIMBO_HEALTH` without getting gibbed, causing the next hit that will gib them to not play the hitsound
