@@ -189,6 +189,8 @@ See also [[Libs Changelog]].
 * Fixed arty/airstrike bombs potentially spawning indoors
 * Fixed missile collision issues with skyboxes
 * Fixed (reduced) charge time when dropping grenades on death
+* Reduced speed from `127` to `80` (crouch speed) while player use scoped weapon and standing
+* Added back unscoping weapon while in air more than `250` ms, allowing player to walk on slope and stair without getting unscoped
 
 ## 2.80.2 (released 08/05/2022)
 
