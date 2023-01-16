@@ -104,6 +104,7 @@ See also [[Libs Changelog]].
   * mapvoteinfo
 * Removed cvar list after HUD rework : `cg_althudflags`, `cg_chatalpha`, `cg_chatBackgroundAlpha`, `cg_chatflags`, `cg_chatLineWidth`, `cg_chatScale`, `cg_chatShadow`, `cg_chatY`, `cg_chatX`, `cg_complaintPopUp `, `cg_crosshairAlphaAlt`, `cg_crosshairColorAlt `, `cg_crosshairAlpha`, `cg_crosshairColor`, `cg_crosshairHealth`, `cg_crosshairPulse`, `cg_crosshairSize`, `cg_crosshairX`, `cg_crosshairY`, `cg_cursorHints`, `cg_descriptiveText`, `cg_drawBuddies`, `cg_drawCompass`, `cg_drawCompassIcons`, `cg_drawCrosshairInfo`, `cg_drawCrosshairNames`, `cg_drawFireteamOverlay`, `cg_drawFPS`, `cg_drawPing`, `cg_drawReinforcementTime`, `cg_drawRoundTimer`, `cg_drawSnapshot`, `cg_drawSmallPopupIcons`, `cg_drawSpreadScale`, `cg_drawspeed`, `cg_drawTime`, `cg_drawWeaponIconFlash `, `cg_fireteamAlpha`, `cg_fireteamBgAlpha`, `cg_fireteamlatchedclass`, `cg_fireteamLocationAlign`, `cg_fontScaleCN`, `cg_fontScaleCP`, `cg_fontScaleTP`, `cg_graphicObituaries`, `cg_healthDynamicColor`, `cg_lagometer`, `cg_popupBigFilter`, `cg_popupFilter`, `cg_popupShadow`, `cg_shoutcastDrawMinimap`
 * Fixed players incorrect character models on demo rewind
+* Fixed `scores` command showing followed players xp counts in `stopwatch` game mode
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
