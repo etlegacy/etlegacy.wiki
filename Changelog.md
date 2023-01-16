@@ -139,6 +139,7 @@ See also [[Libs Changelog]].
 * Fixed voice chat icons were not drawn if a player had `cg_voiceChats 0`
 * Added back granular bobbing control
 * Changed `cg_bobbing` cvar from `1` to `0`
+* Allowed changing `cg_swingSpeed` when cheats are disabled from range `0.1` to `0.3`
  
 #### UI
 * Minimap icons in `cg_drawCompass 2` are now positioned along the edges of the map following the same viewangle-based logic as regular compass
