@@ -108,6 +108,7 @@ See also [[Libs Changelog]].
 * Fixed players incorrect character models on demo rewind
 * Fixed `scores` command showing followed players xp counts in `stopwatch` game mode
 * Added missing commands to gamecommand list
+* Added player shove events in server log `Shove: <attacker> <victim>`
 
 #### Stability & Performance
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
