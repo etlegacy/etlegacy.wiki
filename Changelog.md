@@ -175,6 +175,7 @@ See also [[Libs Changelog]].
 * Added center print text for letting know medic who they just revived
 * Enhanced map vote windows on `map vote` game type by adding map popularity and history of last `333` played maps
 * Added semitransparent color for fireteam weapon that is not updated
+* Added `red` font to teamkill cp message to easily identify it and avoid abusing it by changing player color
 
 #### Weapons
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
