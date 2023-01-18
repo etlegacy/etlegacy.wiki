@@ -118,7 +118,9 @@ See also [[Libs Changelog]].
 * Fixed game pause behaviour wasn't consistent on various game elements
 * Reduced `LAG_MAX_DELTA` from `75` to `25` to smooth out lagging players
 * Fixed stamina prediction which in turn fixes
-* Fixed `STAT_ANTIWARP_DELAY`, `STAT_AIRLEFT` and `grenadeTimeLeft` firing causing full predictions to run when it's just display information.
+* Fixed `STAT_ANTIWARP_DELAY` causing full predictions to run when it's just display information.
+* Fixed `STAT_AIRLEFT` prediction
+* Fixed `grenadeTimeLeft` firing prediction
 * Fixed bobcycle not being in sync between client/server in some cases which causes client to miss predict footsteps.
 * Fixed crashland prediction (event EV_FALL*)
 * Fixed artillery prediction (weaponTime and event)
