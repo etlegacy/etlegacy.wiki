@@ -114,7 +114,6 @@ See also [[Libs Changelog]].
 * Fixed a bug in antiwarp code that caused players to warp when they had no user input but still had velocity
 * Bots are no longer antiwarped
 * Fixed incorrect shader count for `blacksmokeanimb` causing error upon shader registering
-* Fixed crash due to two memory free on same address in fonts registration
 * Fixed game pause behaviour wasn't consistent on various game elements
 * Reduced `LAG_MAX_DELTA` from `75` to `25` to smooth out lagging players
 * Fixed stamina prediction
