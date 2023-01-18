@@ -96,7 +96,6 @@ See also [[Libs Changelog]].
 * Changed map vote to 1 points for each vote in game type `6 GT_WOLF_MAPVOTE`
 * Fixed weapon charge getting reduced when underwater where weapon doesn't fire
 * Fixed stamina bar value for spectators
-* Fixed tank model and `mountedMG42Player` origin when rewinding demo 
 * Added window flashing on game init and match starting
 * Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value
 * Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn
