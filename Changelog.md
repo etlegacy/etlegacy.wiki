@@ -176,6 +176,7 @@ See also [[Libs Changelog]].
 * Added `ui_disableOssFilter` cvar for filtering server list depending of supported mod by OS
 * Added center print text for letting know medic who they just revived
 * Enhanced map vote windows on `map vote` game type by adding map popularity and history of last `333` played maps
+* Changed vote points from map vote game type from `1, 2, 3` points to a unique `1` point per vote.
 * Added semitransparent color for fireteam weapon that is not updated
 * Added `red` font to teamkill cp message to easily identify it and avoid abusing it by changing player color
 
