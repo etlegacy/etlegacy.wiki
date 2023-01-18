@@ -6,6 +6,8 @@ See also [[Libs Changelog]].
 
 ## 2.81.0 (Next release)
 
+> **Notes:** Unix binaries are now using different name such as `etl/etlded.x86` and `etl/etlded.x86_64`
+
 ### Engine
 #### General
 * Added cJSON 1.7.15
