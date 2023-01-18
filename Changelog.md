@@ -95,7 +95,6 @@ See also [[Libs Changelog]].
 * Fixed `ref` command not working on dedicated server
 * Changed map vote to 1 points for each vote in game type `6 GT_WOLF_MAPVOTE`
 * Fixed weapon charge getting reduced when underwater where weapon doesn't fire
-* Fixed stamina bar value for spectators
 * Added window flashing on game init and match starting
 * Fixed `g_corpses` value to act as a boolean as it was initializing the body queue but not put any corpses to it by setting it to negative value
 * Added option to visualize spawnpoints in the map with `cg_drawSpawnpoints`. Displays major spawnpoint name & number, and individual spawnpoints where players spawn
@@ -183,7 +182,7 @@ See also [[Libs Changelog]].
 * Fixed zoom level for FG42 changing to incorrect value when trying to zoom in/out
 * Increased maximum zoom out level for scoped K43/Garand and binoculars from `20` to `32`
   * `cg_zoomDefaultSniper` cvar is now capped within this range (`32-4`)
-* Knife backstabs now ignore targets view pitch, which previously caused backstabs to fail if the target was looking up/down too much
+* Knife backstabs now ignore both target and attacker view pitch, which previously caused backstabs to fail if the target was looking up/down too much
 * Fixed flamethrower flame animation not showing if the animation started in solid
 * Increased FG42 scoped recoil pitch
 * Fixed alt weapon switch bug/exploit by not allowing switch till we have switched to selected weapon
