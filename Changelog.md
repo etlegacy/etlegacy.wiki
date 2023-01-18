@@ -117,7 +117,7 @@ See also [[Libs Changelog]].
 * Fixed crash due to two memory free on same address in fonts registration
 * Fixed game pause behaviour wasn't consistent on various game elements
 * Reduced `LAG_MAX_DELTA` from `75` to `25` to smooth out lagging players
-* Fixed stamina prediction which in turn fixes
+* Fixed stamina prediction
 * Fixed `STAT_ANTIWARP_DELAY` causing full predictions to run when it's just display information.
 * Fixed `STAT_AIRLEFT` prediction
 * Fixed `grenadeTimeLeft` firing prediction
@@ -148,8 +148,6 @@ See also [[Libs Changelog]].
 * Minimap icons in `cg_drawCompass 2` are now positioned along the edges of the map following the same viewangle-based logic as regular compass
 * Fixed incorrect levelshot in mapvote menu displaying for maps which client hadn't downloaded
 * Fixed `preset_high_ui.cfg` automatically executing when entering system settings menu
-* Fixed `cg_crosshairX/Y` cvars not being correctly adjusted to clients actual resolution, making fine adjustments on higher resolutions impossible
-  * Both cvars now also accept floating point values as opposed to just integers
 * `+stats` display in Stopwatch mode after 2nd round now shows stats from the match all they way up until a new game is started
 * Fixed drawing of several cursorhints, eliminating unwanted lines due to the texture not being aligned properly
 * Increased (doubled) UI memory pool size for `x64` architecture, fixing cases where UI would run out of memory on x64 but run fine on x86 due to different pointer sizes
