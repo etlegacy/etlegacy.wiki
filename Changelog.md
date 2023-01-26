@@ -4,7 +4,7 @@ See also [[Libs Changelog]].
 
 ***
 
-## 2.81.0 (Next release)
+## 2.81.0 - Incoming! (released 27/01/2023)
 
 > **Notes:** Unix binaries are now using different name such as `etl/etlded.x86` and `etl/etlded.x86_64`
 
@@ -198,7 +198,7 @@ See also [[Libs Changelog]].
 * Reduced speed from `127` to `80` (crouch speed) while player use scoped weapon and standing
 * Added back unscoping weapon while in air more than `250` ms, allowing player to walk on slope and stair without getting unscoped
 
-## 2.80.2 (released 08/05/2022)
+## 2.80.2 - Path Cleared! But like, for real this time! (released 08/05/2022)
 
 ### Engine
 * Improved VM_Create errors so average user might have some idea on what's actually wrong
@@ -252,7 +252,7 @@ See also [[Libs Changelog]].
 
 #### Weapons
 
-## 2.80.1 (released 23/04/2022)
+## 2.80.1 - Path Cleared! (released 23/04/2022)
 
 ### Engine
 #### General 
@@ -311,7 +311,7 @@ See also [[Libs Changelog]].
 #### Weapons
 * Fixed airstrike first impact was delayed by 750ms (comparing to vanilla)
 
-## 2.80.0 (released 09/04/2022)
+## 2.80.0 - Clear the Path! (released 09/04/2022)
 
 ### Engine
 * Updated libs to
@@ -398,7 +398,7 @@ See also [[Libs Changelog]].
 * Removed hardcoded sensitivity on mounted mg's and use common sensitivity
 * Added `cg_scopedSensitivityScaler` to scale sensitivity when scoped
 
-## 2.79.0 (released 23/12/2021)
+## 2.79.0 - Yule log (released 23/12/2021)
 
 ### Android
 
@@ -472,7 +472,7 @@ See also [[Libs Changelog]].
 * Disabled activatelean by default, and add a switch to the menu
 * Adjusted engineers to pickup up to 8 grenades even without any level upgrades
 
-## 2.78.1 (released 01/11/2021)
+## 2.78.1 - Re-explore the area! (released 01/11/2021)
 
 ### Android
 
@@ -512,7 +512,7 @@ See also [[Libs Changelog]].
 * Fixed activate when trace starts inside BBox
 * Changed BBox height to prevent player from getting stuck into the world
 
-## 2.78 (released 01/10/2021)
+## 2.78 - Explore the area! (released 01/10/2021)
 
 ### Android
 
@@ -638,7 +638,7 @@ See also [[Libs Changelog]].
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
 
-## 2.77.1 (released 17/03/2021)
+## 2.77.1 - Recapture the City! (released 17/03/2021)
 
 ### Engine
 
@@ -681,7 +681,7 @@ See also [[Libs Changelog]].
   * Hided followed player overlay when topshots window is on
 
 
-## 2.77 (released 01/03/2021)
+## 2.77 - Capture the City! (released 01/03/2021)
 
 > **Notes:** This release is also shipping OmniBot v0.87 and WolfAdmin v1.2.1
 
@@ -1078,7 +1078,7 @@ See also [[Libs Changelog]].
   * Added G_LuaHook_FixedMGFire,  G_LuaHook_MountedMGFire, G_LuaHook_AAGunFire callbacks
   * Renamed et_LuaSpawnEntitiesFromString callback to et_SpawnEntitiesFromString for consistency
 
-## 2.76 (released 13/01/2019)
+## 2.76 - The enemy is weakened! (released 13/01/2019)
 
 > **Note:** This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.0
 
@@ -1394,7 +1394,7 @@ For the logbook:
 - At start of October 2018 SGT Pepper managed RPI/ARM to fly with ET: L
 - At the end of December 2018 some very old major bugs have been fixed - this is the best ET:  LEGACY release ever!
 
-## 2.75 (released on 11/09/16)
+## 2.75 - Learning to fly (released on 11/09/16)
 
 ### Engine
 
@@ -1550,7 +1550,7 @@ For the logbook:
 
 For the logbook: In November 2015  coverity scan defect density < 0.25 has been reached (was 0.9 at the beginning of 2014). More than 300 issues are history.
 
-## 2.74 (released on Aug 20, 2015)
+## 2.74 - There and back again. (released on Aug 20, 2015)
 
 > ET: L 2.73 wasn't published - see also 2.73
 
@@ -1585,7 +1585,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * Fixed vote progression not displayed to spectators
 * Fixed missing browining icon shader
 
-## 2.73 (unreleased)
+## 2.73 - Lost in time 2. (unreleased)
 
 ### Engine
 
@@ -1662,7 +1662,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and various (tons of!) smaller adjustments and optimizations. Since the last release we have fixed about 150 issues reported by [coverity](http://www.coverity.com)
 
-## 2.72 (released on Jan 7, 2015)
+## 2.72 - Lost in time. (released on Jan 7, 2015)
 
 ### Engine
 
