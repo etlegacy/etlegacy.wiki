@@ -4,6 +4,8 @@ See also [[Libs Changelog]].
 
 ***
 
+## 2.8X.X - (next realease)
+
 ## 2.81.0 - Incoming! (released 27/01/2023)
 
 > **Notes:** Unix binaries are now using different name such as `etl/etlded.x86` and `etl/etlded.x86_64`
