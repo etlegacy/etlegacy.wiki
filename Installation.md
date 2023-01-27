@@ -1,4 +1,4 @@
 * [[Windows]]
 * [[macOS]]
 * [[Linux]]
-* [[Raspberry Pi / Aarch64]]
+* [[Raspberry Pi]]
