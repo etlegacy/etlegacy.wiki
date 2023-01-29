@@ -19,7 +19,7 @@ See also [[Libs Changelog]].
 #### Unix
 
 #### Windows
-* NSIS Installer overwrittes `.exe's` 
+* NSIS Installer overwrittes `.exe's` by default 
 
 ### Client
 #### General
