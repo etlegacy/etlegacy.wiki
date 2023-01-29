@@ -19,6 +19,7 @@ See also [[Libs Changelog]].
 #### Unix
 
 #### Windows
+* NSIS Installer overwrittes `.exe's` 
 
 ### Client
 #### General
@@ -32,6 +33,8 @@ See also [[Libs Changelog]].
 
 ### Mod
 #### General
+* Fixed issue when crosshairinfo name affected `to follow previous player` being set to non default color
+* Fixed enemy spawn timer not being displayed
 
 #### Stability & Performance
 
