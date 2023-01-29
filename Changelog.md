@@ -6,6 +6,44 @@ See also [[Libs Changelog]].
 
 ## 2.8X.X - (next realease)
 
+### Engine
+#### General
+* Fixed issue with `g_oss` not being set correctly, making 64bit mods not being listed when using 64bit clients
+
+#### Android
+
+#### Raspberry PI
+
+#### MacOS
+
+#### Unix
+
+#### Windows
+
+### Client
+#### General
+* Use json model data for fav servers
+
+#### Audio backend
+
+### Server
+
+### Renderer
+
+### Mod
+#### General
+
+#### Stability & Performance
+
+#### Audio
+
+#### Graphics
+ 
+#### UI
+
+#### Weapons
+
+
 ## 2.81.0 - Incoming! (released 27/01/2023)
 
 > **Notes:** Unix binaries are now using different name such as `etl/etlded.x86` and `etl/etlded.x86_64`
