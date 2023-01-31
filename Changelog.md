@@ -13,6 +13,7 @@ See also [[Libs Changelog]].
 #### Android
 
 #### Raspberry PI
+* Fixed issue with wrong architecture naming
 
 #### MacOS
 
