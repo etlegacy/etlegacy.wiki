@@ -34,16 +34,19 @@ See also [[Libs Changelog]].
 
 ### Mod
 #### General
-* Fixed issue when crosshairinfo name affected `to follow previous player` being set to non default color
-* Fixed enemy spawn timer not being displayed
+* Added `position` and `size` argument to `editcomponent` command
+* Extended auto completion for `editcomponent` command
 
 #### Stability & Performance
+* Fixed missing NULL terminated in `gameConsoleCommand` list causing memory corruption
 
 #### Audio
 
 #### Graphics
  
 #### UI
+* Fixed issue when crosshairinfo name affected `to follow previous player` being set to non default color
+* Fixed enemy spawn timer not being displayed
 
 #### Weapons
 
