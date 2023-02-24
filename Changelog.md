@@ -56,6 +56,7 @@ See also [[Libs Changelog]].
 * Added `No Text` style option to disable the `Connection interrupted` text from `Disconnect` component
 * Added `No Header` style option to hide fireteam header
 * Added `Force Colors` style option to force player colors on the kill feed
+* Added extended system option menu for console `con_*` cvars
 
 #### Weapons
 
