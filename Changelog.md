@@ -9,6 +9,7 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 * Fixed issue with `g_oss` not being set correctly, making 64bit mods not being listed when using 64bit clients
+* Added web style `#` prefixed color strings support
 
 #### Android
 
@@ -35,6 +36,7 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Added `position` and `size` argument to `editcomponent` command
+* Added `editcomponent` command with `parentAnchorPoint` and `parentAnchorComponent` option
 * Extended auto completion for `editcomponent` command
 
 #### Stability & Performance
@@ -47,6 +49,12 @@ See also [[Libs Changelog]].
 #### UI
 * Fixed issue when crosshairinfo name affected `to follow previous player` being set to non default color
 * Fixed enemy spawn timer not being displayed
+* Added anchors support to HUD 
+* Added HUD name support, usable with `cg_althud` cvar
+* Fixed multi line string buffer HUD components centering
+* Added `No Text` style option to disable the `Connection interrupted` text from `Disconnect` component
+* Added `No Header` style option to hide fireteam header
+* Added `Force Colors` style option to force player colors on the kill feed
 
 #### Weapons
 
