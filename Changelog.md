@@ -15,6 +15,7 @@ See also [[Libs Changelog]].
 
 #### Raspberry PI
 * Fixed issue with wrong architecture naming
+* Fixed issue wih VM_DllSyscall stack calls
 
 #### MacOS
 
