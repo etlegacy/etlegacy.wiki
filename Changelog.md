@@ -52,10 +52,15 @@ See also [[Libs Changelog]].
 
 #### Stability & Performance
 * Fixed missing NULL terminated in `gameConsoleCommand` list causing memory corruption
+* Removed `WBUTTON_ATTACK2` (+attack2) causing exploit issue
+* Fixed kick angles framerate dependency by matching 333 FPS kick angles behaviour
+* Remove unnecessary trace for water hitmark detection, causing unnecessary recomputation of head BBox and extra trace
 
 #### Audio
 
 #### Graphics
+* Fixed atmospheric effects during match pause
+* Fixed missile incorrect visual explosion origin
  
 #### UI
 * Fixed issue when crosshairinfo name affected `to follow previous player` being set to non default color
@@ -71,7 +76,7 @@ See also [[Libs Changelog]].
 * Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway.
 
 #### Weapons
-
+* Remove adding velocity of ground entity for missiles causing execive velocity add while throwing
 
 ## 2.81.0 - Incoming! (released 27/01/2023)
 
