@@ -43,6 +43,7 @@ See also [[Libs Changelog]].
 * Fixed localization of server commands were gets truncated
 * Added `cg_useCvarCrosshair` cvar allowing forcing crosshair HUD comp at init, `1` by default
 * Added back `cg_useCvarCrosshair`, `cg_crosshairSize`, `cg_crosshairAlpha`, `cg_crosshairColor`, `cg_crosshairAlphaAlt`, `cg_crosshairColorAlt`, `cg_crosshairPulse`, `cg_crosshairHealth` cvars
+* Added `cg_crosshairSize_f`, `cg_crosshairAlpha_f`, `cg_crosshairColor_f`, `cg_crosshairAlphaAlt_f`, `cg_crosshairColorAlt_f`, `cg_crosshairPulse_f`, `cg_crosshairHealth_f` commands
 * Fixed `editcomponent` command with coloration arguments
 * Fixed `editcomponent` style help was printing an error
 
