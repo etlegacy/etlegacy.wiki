@@ -27,6 +27,7 @@ See also [[Libs Changelog]].
 ### Client
 #### General
 * Use json model data for fav servers
+* Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway.
 
 #### Audio backend
 
@@ -39,6 +40,7 @@ See also [[Libs Changelog]].
 * Added `position` and `size` argument to `editcomponent` command
 * Added `editcomponent` command with `parentAnchorPoint` and `parentAnchorComponent` option
 * Extended auto completion for `editcomponent` command
+* Fixed localization of server commands were gets truncated
 
 #### Stability & Performance
 * Fixed missing NULL terminated in `gameConsoleCommand` list causing memory corruption
@@ -57,6 +59,8 @@ See also [[Libs Changelog]].
 * Added `No Header` style option to hide fireteam header
 * Added `Force Colors` style option to force player colors on the kill feed
 * Added extended system option menu for console `con_*` cvars
+* Fixed chargebar icon coloring for field ops
+* Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway.
 
 #### Weapons
 
