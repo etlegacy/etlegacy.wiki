@@ -41,6 +41,10 @@ See also [[Libs Changelog]].
 * Added `editcomponent` command with `parentAnchorPoint` and `parentAnchorComponent` option
 * Extended auto completion for `editcomponent` command
 * Fixed localization of server commands were gets truncated
+* Added `cg_useCvarCrosshair` cvar allowing forcing crosshair HUD comp at init, `1` by default
+* Added back `cg_useCvarCrosshair`, `cg_crosshairSize`, `cg_crosshairAlpha`, `cg_crosshairColor`, `cg_crosshairAlphaAlt`, `cg_crosshairColorAlt`, `cg_crosshairPulse`, `cg_crosshairHealth` cvars
+* Fixed `editcomponent` command with coloration arguments
+* Fixed `editcomponent` style help was printing an error
 
 #### Stability & Performance
 * Fixed missing NULL terminated in `gameConsoleCommand` list causing memory corruption
