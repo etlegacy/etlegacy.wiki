@@ -27,9 +27,11 @@ See also [[Libs Changelog]].
 ### Client
 #### General
 * Use json model data for fav servers
-* Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway.
+* Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway
+* Fixed sound bug (long stuttering sound) and cleared queued sounds (such as announcers fe. FIGHT! sound) when rewinding/fastforwarding
 
 #### Audio backend
+* Fixed sound volume integer overflow
 
 ### Server
 
