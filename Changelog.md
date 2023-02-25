@@ -36,6 +36,7 @@ See also [[Libs Changelog]].
 ### Server
 
 ### Renderer
+* Fixed decals vertex modulation going out of range
 
 ### Mod
 #### General
