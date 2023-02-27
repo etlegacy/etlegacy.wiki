@@ -29,7 +29,7 @@ See also [[Libs Changelog]].
 * Use json model data for fav servers
 * Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway
 * Fixed sound bug (long stuttering sound) and cleared queued sounds (such as announcers fe. FIGHT! sound) when rewinding/fastforwarding
-* Added support for server blocking by using sent list of servers blocked from Legacy master
+* Added support for server blocking by using sent list of servers blocked from Legacy master and hiding malicious server in server browser
 
 #### Audio backend
 * Fixed sound volume integer overflow
