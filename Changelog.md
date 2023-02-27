@@ -77,6 +77,7 @@ See also [[Libs Changelog]].
 * Added extended system option menu for console `con_*` cvars
 * Fixed chargebar icon coloring for field ops
 * Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway.
+* Fixed `timerSet` breaking `resetTimer` display
 
 #### Weapons
 * Remove adding velocity of ground entity for missiles causing execive velocity add while throwing
