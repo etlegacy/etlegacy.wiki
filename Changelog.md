@@ -56,6 +56,7 @@ See also [[Libs Changelog]].
 * Removed `WBUTTON_ATTACK2` (+attack2) causing exploit issue
 * Fixed kick angles framerate dependency by matching 333 FPS kick angles behaviour
 * Remove unnecessary trace for water hitmark detection, causing unnecessary recomputation of head BBox and extra trace
+* Fixed `func_fakebrush` prediction
 
 #### Audio
 
