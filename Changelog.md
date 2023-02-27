@@ -63,6 +63,7 @@ See also [[Libs Changelog]].
 #### Graphics
 * Fixed atmospheric effects during match pause
 * Fixed missile incorrect visual explosion origin
+* Fixed flamethrower being invisible if player shoots it outside of PVS
  
 #### UI
 * Fixed issue when crosshairinfo name affected `to follow previous player` being set to non default color
