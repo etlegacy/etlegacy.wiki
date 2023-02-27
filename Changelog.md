@@ -50,6 +50,7 @@ See also [[Libs Changelog]].
 * Added `cg_crosshairSize_f`, `cg_crosshairAlpha_f`, `cg_crosshairColor_f`, `cg_crosshairAlphaAlt_f`, `cg_crosshairColorAlt_f`, `cg_crosshairPulse_f`, `cg_crosshairHealth_f` commands
 * Fixed `editcomponent` command with coloration arguments
 * Fixed `editcomponent` style help was printing an error
+* Ignored bots count when using map vote pool depending of players count
 
 #### Stability & Performance
 * Fixed missing NULL terminated in `gameConsoleCommand` list causing memory corruption
