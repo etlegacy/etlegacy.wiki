@@ -51,6 +51,7 @@ See also [[Libs Changelog]].
 * Fixed `editcomponent` command with coloration arguments
 * Fixed `editcomponent` style help was printing an error
 * Ignored bots count when using map vote pool depending of players count
+* Allowed referee command to use slot number for identify player
 
 #### Stability & Performance
 * Fixed missing NULL terminated in `gameConsoleCommand` list causing memory corruption
