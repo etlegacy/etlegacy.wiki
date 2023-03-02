@@ -59,6 +59,7 @@ See also [[Libs Changelog]].
 * Fixed kick angles framerate dependency by matching 333 FPS kick angles behaviour
 * Remove unnecessary trace for water hitmark detection, causing unnecessary recomputation of head BBox and extra trace
 * Fixed `func_fakebrush` prediction
+* Fixed `PMF_TIME_KNOCKBACK never being set unless head was hit.
 
 #### Audio
 
