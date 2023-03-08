@@ -81,6 +81,7 @@ See also [[Libs Changelog]].
 * Fixed chargebar icon coloring for field ops
 * Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway.
 * Fixed `timerSet` breaking `resetTimer` display
+* Added style custimization for compass, such as decor, cardinal point and direction visibility toogle
 
 #### Weapons
 * Remove adding velocity of ground entity for missiles causing execive velocity add while throwing
