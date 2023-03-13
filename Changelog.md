@@ -57,6 +57,7 @@ See also [[Libs Changelog]].
 #### MacOS
 
 #### Unix
+* Fixed included SDL2 not having Wayland support
 
 #### Windows
 * NSIS Installer will always overwrite `.exe's` by default 
