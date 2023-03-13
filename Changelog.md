@@ -3,11 +3,48 @@
 See also [[Libs Changelog]].
 
 ***
-
-## 2.81.1 - (next realease)
+## 2.8X.X - next release
 
 ### Engine
 #### General
+
+#### Android
+
+#### Raspberry PI
+
+#### MacOS
+
+#### Unix
+
+#### Windows
+
+### Client
+#### General
+
+### Server
+
+### Renderer
+
+### Mod
+#### General
+
+#### Stability & Performance
+
+#### Audio
+
+#### Graphics
+ 
+#### UI
+
+#### Weapons
+
+## 2.81.1 - Incoming ... Again! (released 13/03/2023)
+
+### Engine
+#### General
+* Updated libs to:
+  * curl 7.87.0
+  * SDL 2.26.4
 * Fixed issue with `g_oss` not being set correctly, making 64bit mods not being listed when using 64bit clients
 * Added web style `#` prefixed color strings support
 
@@ -30,6 +67,8 @@ See also [[Libs Changelog]].
 * Moved `listfonts` command from legacy UI to client engine, since `con_fontName` can now be used on any mod, and the legacy-specific `cg_customFont1/2` require ETL client anyway
 * Fixed sound bug (long stuttering sound) and cleared queued sounds (such as announcers fe. FIGHT! sound) when rewinding/fastforwarding
 * Added support for server blocking by using sent list of servers blocked from Legacy master and hiding malicious server in server browser
+* Removed `NONUSBACKSLASH` from the default console keys
+* Fixed zone memory leak on `/bind` command
 
 #### Audio backend
 * Fixed sound volume integer overflow
@@ -59,7 +98,7 @@ See also [[Libs Changelog]].
 * Fixed kick angles framerate dependency by matching 333 FPS kick angles behaviour
 * Remove unnecessary trace for water hitmark detection, causing unnecessary recomputation of head BBox and extra trace
 * Fixed `func_fakebrush` prediction
-* Fixed `PMF_TIME_KNOCKBACK never being set unless head was hit.
+* Fixed `PMF_TIME_KNOCKBACK` never being set unless head was hit.
 
 #### Audio
 
@@ -85,6 +124,9 @@ See also [[Libs Changelog]].
 
 #### Weapons
 * Remove adding velocity of ground entity for missiles causing execive velocity add while throwing
+* Added back default scoped movement to vanilla behaviour (full speed, unscope at 127 ups)
+* Moved alternate sniper speed to walk movement
+* Changed unscoping weapon while in air from `250` to `500` ms
 
 ## 2.81.0 - Incoming! (released 27/01/2023)
 
