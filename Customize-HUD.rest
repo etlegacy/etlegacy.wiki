@@ -35,6 +35,10 @@ The HUD editor is divided in 3 differents frames :
 
 Components can be toogle visible / invisble, which allow their usage or not. An invisible component is not rendered at all and the related functionnality aren't called.
 
+HUD 0 (aka ``ETmain``) is the default HUD and can't be modified or deleted.
+
+To start creating / setting a custom HUD, it is required to ``clone`` (copy) an existing HUD or using an existing one but HUD 0.
+
 HUD view window
 """"""""""""""""""""""
 The rescaled HUD view allow reposionning visible elements by selecting them with left mouse buton then doing a drag & drop movement.
