@@ -39,6 +39,7 @@ See also [[Libs Changelog]].
  
 #### UI
 * Fixed crosshair name revealing disguised enemy covert ops
+* Fixed crosshair name in 3rd person
 * Added missing shader for `Fire in the hole` icon
 * Fixed Popup Messages alpha and fade effect
 * Fixed objectives HUD icon scaling
