@@ -49,6 +49,8 @@ See also [[Libs Changelog]].
 * Fixed no clip weapon dynamic color ammo count
 * Adjusted icons and spacing on fireteam overlay
 * Fixed unscaled spacing on fireteam overlay
+* Added `cg_drawCrosshairFade` cvar to control delay before fading crosshair information
+* Fixed crosshair name fade effect for dynamite and mines
 
 #### Weapons
 
