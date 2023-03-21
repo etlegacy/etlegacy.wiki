@@ -51,6 +51,8 @@ See also [[Libs Changelog]].
 * Fixed unscaled spacing on fireteam overlay
 * Added `cg_drawCrosshairFade` cvar to control delay before fading crosshair information
 * Fixed crosshair name fade effect for dynamite and mines
+* Removed temporisation on save button from HUD Editor
+* Added warning message about HUD 0 can't be modify from HUD Editor
 
 #### Weapons
 
