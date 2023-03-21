@@ -53,6 +53,7 @@ See also [[Libs Changelog]].
 * Fixed crosshair name fade effect for dynamite and mines
 * Removed temporisation on save button from HUD Editor
 * Added warning message about HUD 0 can't be modify from HUD Editor
+* Adjusted icons size on follow text
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
