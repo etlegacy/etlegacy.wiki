@@ -44,6 +44,11 @@ See also [[Libs Changelog]].
 * Fixed Popup Messages alpha and fade effect
 * Fixed objectives HUD icon scaling
 * Added `Always draw` style option for compass to keep compass draw while map extend is displayed
+* Added a toggle for `noise generator` in HUD Editor (`n`key)
+* Changed default component visibility to `0` for fps/ping/speed/lagometer/localtime on default HUD 0 (ETmain)
+* Fixed no clip weapon dynamic color ammo count
+* Adjusted icons and spacing on fireteam overlay
+* Fixed unscaled spacing on fireteam overlay
 
 #### Weapons
 
