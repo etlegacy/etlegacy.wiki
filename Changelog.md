@@ -55,6 +55,7 @@ See also [[Libs Changelog]].
 * Added warning message about HUD 0 can't be modify from HUD Editor
 
 #### Weapons
+* Fixed binocular switching multiple time while moving
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
