@@ -55,6 +55,7 @@ See also [[Libs Changelog]].
 * Removed temporisation on save button from HUD Editor
 * Added warning message about HUD 0 can't be modify from HUD Editor
 * Adjusted icons size on follow text
+* Fixed `LAST` played map indicator index
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
