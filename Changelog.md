@@ -7,6 +7,7 @@ See also [[Libs Changelog]].
 
 ### Engine
 #### General
+* Allowed sending some extra chars in messages, such as `%, `;` or `"` 
 
 #### Android
 
