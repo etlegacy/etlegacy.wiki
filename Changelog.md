@@ -59,6 +59,7 @@ See also [[Libs Changelog]].
 * Fixed "Participation" percent on map vote debriefing
 * Enhanced map vote debriefing popularity score
 * Fixed scope mask draw over scoreboard
+* Added thin white border to the simple compass and smaller letters and lines
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
