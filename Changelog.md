@@ -56,6 +56,8 @@ See also [[Libs Changelog]].
 * Added warning message about HUD 0 can't be modify from HUD Editor
 * Adjusted icons size on follow text
 * Fixed `LAST` played map indicator index
+* Fixed "Participation" percent on map vote debriefing
+* Enhanced map vote debriefing popularity score
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
