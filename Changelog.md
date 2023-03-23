@@ -58,6 +58,7 @@ See also [[Libs Changelog]].
 * Fixed `LAST` played map indicator index
 * Fixed "Participation" percent on map vote debriefing
 * Enhanced map vote debriefing popularity score
+* Fixed scope mask draw over scoreboard
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
