@@ -60,6 +60,10 @@ See also [[Libs Changelog]].
 * Enhanced map vote debriefing popularity score
 * Fixed scope mask draw over scoreboard
 * Added thin white border to the simple compass and smaller letters and lines
+* Fixed wrong computation of x coordinate for env awareness when icons was behind the player
+* Added `cg_drawEnvAwarenessScale` cvar for moving icons position relative to screen center
+* Added `cg_drawEnvAwarenessIconSize` cvar to resize icons
+
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
