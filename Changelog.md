@@ -31,6 +31,7 @@ See also [[Libs Changelog]].
 
 ### Mod
 #### General
+* Fixed ref commands list not set on ref promote
 
 #### Stability & Performance
 
@@ -63,7 +64,7 @@ See also [[Libs Changelog]].
 * Fixed wrong computation of x coordinate for env awareness when icons was behind the player
 * Added `cg_drawEnvAwarenessScale` cvar for moving icons position relative to screen center
 * Added `cg_drawEnvAwarenessIconSize` cvar to resize icons
-
+* Added back crosshair cvar in option menu
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
