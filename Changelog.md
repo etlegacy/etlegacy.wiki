@@ -40,38 +40,42 @@ See also [[Libs Changelog]].
 #### Graphics
  
 #### UI
-* Fixed crosshair name revealing disguised enemy covert ops
-* Fixed crosshair name in 3rd person
 * Added missing shader for `Fire in the hole` icon
-* Fixed Popup Messages alpha and fade effect
-* Fixed objectives HUD icon scaling
-* Added `Always draw` style option for compass to keep compass draw while map extend is displayed
-* Added a toggle for `noise generator` in HUD Editor (`n` key)
-* Changed default component visibility to `0` for fps/ping/speed/lagometer/localtime on default HUD 0 (ETmain)
-* Fixed no clip weapon dynamic color ammo count
-* Adjusted icons and spacing on fireteam overlay
-* Fixed unscaled spacing on fireteam overlay
-* Added `cg_drawCrosshairFade` cvar to control delay before fading crosshair information
-* Fixed crosshair name fade effect for dynamite and mines
-* Removed temporisation on save button from HUD Editor
-* Added warning message about HUD 0 can't be modify from HUD Editor
-* Adjusted icons size on follow text
-* Fixed `LAST` played map indicator index
-* Fixed "Participation" percent on map vote debriefing
-* Enhanced map vote debriefing popularity score
-* Fixed scope mask draw over scoreboard
-* Added thin white border to the simple compass and smaller letters and lines
-* Fixed wrong computation of x coordinate for env awareness when icons was behind the player
+* Fixed wrong computation of x coordinate for environment awareness when icons was behind the player
 * Added `cg_drawEnvAwarenessScale` cvar for moving icons position relative to screen center
 * Added `cg_drawEnvAwarenessIconSize` cvar to resize icons
-* Added back crosshair cvar in option menu
-* Fixed proposition/invitation vote text was not displayed
-* Fixed vote text color
-* Fixed warmup text color
-* Added a toogle for fullscreen display in HUD editor (`f` key)
-* Fixed map bias on map vote debriefing
-* Fixed weapon icon alignment and alpha color
-* Added `cg_dynamicIcons*` cvars on Option View menu
+* Fixed scope mask draw over scoreboard
+* HUD changes :
+  * Fixed crosshair name revealing disguised enemy covert ops
+  * Fixed crosshair name in 3rd person
+  * Fixed Popup Messages alpha and fade effect
+  * Fixed objectives HUD icon scaling
+  * Added `Always draw` style option for compass to keep compass draw while map extend is displayed
+  * Changed default component visibility to `0` for fps/ping/speed/lagometer/localtime on default HUD 0 (ETmain)
+  * Fixed no clip weapon dynamic color ammo count
+  * Adjusted icons and spacing on fireteam overlay
+  * Fixed unscaled spacing on fireteam overlay
+  * Added `cg_drawCrosshairFade` cvar to control delay before fading crosshair information
+  * Fixed crosshair name fade effect for dynamite and mines
+  * Adjusted icons size on follow text
+  * Added thin white border to the simple compass and smaller letters and lines
+  * Fixed weapon icon alignment and alpha color
+  * Fixed proposition/invitation vote text was not displayed
+  * Fixed vote text color
+  * Fixed warmup text color
+* HUD Editor
+  * Added a toggle for `noise generator` in HUD Editor (`n` key)
+  * Removed temporisation on save button from HUD Editor
+  * Added warning message about HUD 0 can't be modify from HUD Editor
+  * Added a toogle for fullscreen display in HUD editor (`f` key)
+* Map vote debriefing
+  * Fixed `LAST` played map indicator index
+  * Fixed "Participation" percent on map vote debriefing
+  * Enhanced map vote debriefing popularity score
+  * Fixed map bias on map vote debriefing
+* UI Menu
+  * Added back crosshair cvar in option menu
+  * Added `cg_dynamicIcons*` cvars on Option View menu
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
