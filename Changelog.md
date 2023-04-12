@@ -69,6 +69,9 @@ See also [[Libs Changelog]].
 * Fixed vote text color
 * Fixed warmup text color
 * Added a toogle for fullscreen display in HUD editor (`f` key)
+* Fixed map bias on map vote debriefing
+* Fixed weapon icon alignment and alpha color
+* Added `cg_dynamicIcons*` cvars on Option View menu
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
