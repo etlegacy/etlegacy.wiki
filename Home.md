@@ -16,7 +16,7 @@ Welcome to the ET:Legacy wiki!
 
 *Instructions for players who want to learn more about ET: Legacy*
 
-[[Installation]] • [[Set up Features|Set up Features#client]] • [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) • [List of Commands](https://etlegacy.readthedocs.io/en/latest/commands.html) • [List of Vsays](https://etlegacy.readthedocs.io/en/latest/vsays.html) • [[Customize HUD]]
+[[Installation]] • [[Set up Features|Set up Features#client]] • [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) • [List of Commands](https://etlegacy.readthedocs.io/en/latest/commands.html) • [List of Vsays](https://etlegacy.readthedocs.io/en/latest/vsays.html) • [Customize HUD](https://etlegacy.readthedocs.io/en/latest/hudeditor.html) 
 
 ## Server
 
