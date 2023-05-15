@@ -63,6 +63,11 @@ See also [[Libs Changelog]].
   * Fixed proposition/invitation vote text was not displayed
   * Fixed vote text color
   * Fixed warmup text color
+  * Added background and border for bar comp
+  * Changed `Color Main` and `Color Secondary` to modify bar color instead of background and border color
+  * Changed `Background Color` and `Color Border` to modify both background/border of comp and bar
+  * Enable `Lerp Color` for bar comp
+  * Added `Dynamic Color` style for `healthbar and `crosshairbar` comp
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
   * Removed temporisation on save button from HUD Editor
