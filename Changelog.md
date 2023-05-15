@@ -67,7 +67,7 @@ See also [[Libs Changelog]].
   * Changed `Color Main` and `Color Secondary` to modify bar color instead of background and border color
   * Changed `Background Color` and `Color Border` to modify both background/border of comp and bar
   * Enable `Lerp Color` for bar comp
-  * Added `Dynamic Color` style for `healthbar and `crosshairbar` comp
+  * Added `Dynamic Color` style for `healthbar` and `crosshairbar` comp
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
   * Removed temporisation on save button from HUD Editor
