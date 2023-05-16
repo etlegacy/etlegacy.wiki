@@ -84,6 +84,8 @@ See also [[Libs Changelog]].
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
+* Added fall off damage to deployed MG weapon
+* Added fall off damage to nested / mounted tank MG
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
