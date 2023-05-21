@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed ref commands list not set on ref promote
+* Improved vote by requiring more than threshold vote ammount
 
 #### Stability & Performance
 
@@ -45,6 +46,7 @@ See also [[Libs Changelog]].
 * Added `cg_drawEnvAwarenessScale` cvar for moving icons position relative to screen center
 * Added `cg_drawEnvAwarenessIconSize` cvar to resize icons
 * Fixed scope mask draw over scoreboard
+* Added larges score abbreviation by thousands
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
   * Fixed crosshair name in 3rd person
