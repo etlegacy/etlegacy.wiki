@@ -33,6 +33,7 @@ See also [[Libs Changelog]].
 #### General
 * Fixed ref commands list not set on ref promote
 * Improved vote by requiring more than threshold vote ammount
+* Prevented pushing lagged out players
 
 #### Stability & Performance
 
