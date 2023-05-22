@@ -34,6 +34,7 @@ See also [[Libs Changelog]].
 * Fixed ref commands list not set on ref promote
 * Improved vote by requiring more than threshold vote ammount
 * Prevented pushing lagged out players
+* Cleared `viewDamage` buffer on demo rewind
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
