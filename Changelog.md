@@ -36,6 +36,7 @@ See also [[Libs Changelog]].
 * Prevented pushing lagged out players
 
 #### Stability & Performance
+* Removed send `EV_SHAKE` event if out of range of the shake wave
 
 #### Audio
 
@@ -49,6 +50,7 @@ See also [[Libs Changelog]].
 * Fixed scope mask draw over scoreboard
 * Added larges score abbreviation by thousands
 * Enhanced server browser selection by retaining last selected server during server list load
+* Added focus on connect to IP textBox when opened
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
   * Fixed crosshair name in 3rd person
