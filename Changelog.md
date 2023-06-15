@@ -75,6 +75,7 @@ See also [[Libs Changelog]].
   * Changed `Background Color` and `Color Border` to modify both background/border of comp and bar
   * Enable `Lerp Color` for bar comp
   * Added `Dynamic Color` style for `healthbar` and `crosshairbar` comp
+  * Added multiline support to `popupmessage` comp
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
   * Removed temporisation on save button from HUD Editor
