@@ -52,6 +52,7 @@ See also [[Libs Changelog]].
 * Added larges score abbreviation by thousands
 * Enhanced server browser selection by retaining last selected server during server list load
 * Added focus on connect to IP textBox when opened
+* Removed `cg_numPopups` cvar
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
   * Fixed crosshair name in 3rd person
