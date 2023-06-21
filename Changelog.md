@@ -75,7 +75,10 @@ See also [[Libs Changelog]].
   * Changed `Background Color` and `Color Border` to modify both background/border of comp and bar
   * Enable `Lerp Color` for bar comp
   * Added `Dynamic Color` style for `healthbar` and `crosshairbar` comp
-  * Added multiline support to `popupmessage` comp
+  * Changed maximum popup message to be displayed in `popupmessage` from `7` to `32`, depending of componement free space. 
+  * Added multiline support to `popupmessage` component
+  * Added `Scroll Down` style option to `popupmessage` component, starting popup to draw from top instead of bottom
+
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
   * Removed temporisation on save button from HUD Editor
