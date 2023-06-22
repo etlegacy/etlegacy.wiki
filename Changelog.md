@@ -93,6 +93,7 @@ See also [[Libs Changelog]].
   * Fixed "Participation" percent on map vote debriefing
   * Enhanced map vote debriefing popularity score
   * Fixed map bias on map vote debriefing
+  * Enhanced map bias by showing computed map bias for the team advantaged for the selected map
 * UI Menu
   * Added back crosshair cvar in option menu
   * Added `cg_dynamicIcons*` cvars on Option View menu
