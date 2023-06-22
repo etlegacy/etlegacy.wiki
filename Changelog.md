@@ -37,6 +37,7 @@ See also [[Libs Changelog]].
 * Cleared `viewDamage` buffer on demo rewind
 * Fixed negative total map vote on client disconnection
 * Fixed `Last Played` count for not eligible map in map vote draw
+* Changed the next map loaded to random instead of `nextmap` in `MAP VOTE` game type when no vote has been casted by players
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
