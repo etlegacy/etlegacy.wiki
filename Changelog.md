@@ -36,6 +36,7 @@ See also [[Libs Changelog]].
 * Prevented pushing lagged out players
 * Cleared `viewDamage` buffer on demo rewind
 * Fixed negative total map vote on client disconnection
+* Fixed `Last Played` count for not eligible map in map vote draw
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
