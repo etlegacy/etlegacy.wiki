@@ -10,7 +10,7 @@ See also [[Libs Changelog]].
 * Allowed sending some extra chars in messages, such as `%`, `;` or `"` 
 
 #### Android
-
+* Fix position of the Shoot Button dependant on the screen dimensions/dpi
 #### Raspberry PI
 
 #### MacOS
