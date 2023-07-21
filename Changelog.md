@@ -46,6 +46,7 @@ See also [[Libs Changelog]].
 #### Audio
 
 #### Graphics
+* Added `cg_impactEffects` to customize weapon impact effects depending of 3 surfaces : common (dirt, gravel, metal, ...) , water and/or flesh.
  
 #### UI
 * Added missing shader for `Fire in the hole` icon
