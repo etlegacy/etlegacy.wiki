@@ -40,6 +40,7 @@ See also [[Libs Changelog]].
 * Fixed `Last Played` count for not eligible map in map vote draw
 * Changed the next map loaded to random instead of `nextmap` in `MAP VOTE` game type when no vote has been casted by players
 * Prevented dynamite to be trigger on sudden death for defenders
+* Added `passvote` and `cancelvote` commands
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
