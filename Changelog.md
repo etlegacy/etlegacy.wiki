@@ -39,6 +39,7 @@ See also [[Libs Changelog]].
 * Fixed negative total map vote on client disconnection
 * Fixed `Last Played` count for not eligible map in map vote draw
 * Changed the next map loaded to random instead of `nextmap` in `MAP VOTE` game type when no vote has been casted by players
+* Prevented dynamite to be trigger on sudden death for defenders
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
@@ -58,6 +59,7 @@ See also [[Libs Changelog]].
 * Enhanced server browser selection by retaining last selected server during server list load
 * Added focus on connect to IP textBox when opened
 * Removed `cg_numPopups` cvar
+* Improved bot flag readability
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
   * Fixed crosshair name in 3rd person
@@ -106,6 +108,7 @@ See also [[Libs Changelog]].
 * Added jiggle effect on mobile MG and tank MG
 * Added spread similar to mobile MG to nested / mounted tank MG
 * Increased mines spotting update frequency from `1000` to `500` ms, back to default vanilla value
+* Fixed an issue where current weapon gets changed even if the removed weapon is not the one currently being held
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
