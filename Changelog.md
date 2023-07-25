@@ -41,6 +41,13 @@ See also [[Libs Changelog]].
 * Changed the next map loaded to random instead of `nextmap` in `MAP VOTE` game type when no vote has been casted by players
 * Prevented dynamite to be trigger on sudden death for defenders
 * Added `passvote` and `cancelvote` commands
+* Added XP Battle Sense reward on differents objectives condition : 
+  * 3pts Taking objective item
+  * 5pts Returning objective item
+  * 8pts Capturing objective item
+  * 2pts Capturing spawn flag (flag pole / checkpoint)
+  * 3pts Killing objective carrier
+  * 2pts Killing player on TOI (objective area)
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
