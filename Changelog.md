@@ -117,6 +117,7 @@ See also [[Libs Changelog]].
 * Added spread similar to mobile MG to nested / mounted tank MG
 * Increased mines spotting update frequency from `1000` to `500` ms, back to default vanilla value
 * Fixed an issue where current weapon gets changed even if the removed weapon is not the one currently being held
+* Fixed exploit by ensuring `weapalt` will not be executed if binoc are used
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
