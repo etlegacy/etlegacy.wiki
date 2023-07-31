@@ -25,6 +25,7 @@ See also [[Libs Changelog]].
 * Added console history. The entries are saved in `etl-history` file and can stored up to `2048` characters
 * Fixed issues where the keycather changes to console, ui or cgame and some keys or +/- actions bleed thrue
 * Allowed console resizing while open. No need to close and open with a new size with key shortcut.
+* Reworked/Better Support for Gamepads
 
 ### Server
 
