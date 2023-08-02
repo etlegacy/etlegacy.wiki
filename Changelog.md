@@ -56,7 +56,7 @@ See also [[Libs Changelog]].
 #### Audio
 
 #### Graphics
-* Added `cg_impactEffects` to customize weapon impact effects depending of 3 surfaces : common (dirt, gravel, metal, ...) , water and/or flesh.
+* Added `cg_bloodPuff` to toggle showing blood puff effect when players are shot
  
 #### UI
 * Added missing shader for `Fire in the hole` icon
