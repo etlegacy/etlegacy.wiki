@@ -11,6 +11,7 @@ See also [[Libs Changelog]].
 
 #### Android
 * Fix position of the Shoot Button dependant on the screen dimensions/dpi
+* Updated SDL to `2.26.4`
 
 #### Raspberry PI
 
