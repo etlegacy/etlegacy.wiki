@@ -13,7 +13,7 @@ See also [[Libs Changelog]].
 * Fix position of the Shoot Button dependant on the screen dimensions/dpi
 * Updated SDL to `2.26.4`
 * Updated Java to `11`
-* When minimzed/unforcused App now is storing its state resulting in no more relauching.
+* When minimized/unforcused App is now storing its state resulting in no more relauching.
 
 #### Raspberry PI
 
