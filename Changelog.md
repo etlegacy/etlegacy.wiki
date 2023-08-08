@@ -15,6 +15,7 @@ See also [[Libs Changelog]].
 * Updated Java to `11`
 * When minimized/unforcused App is now storing its state resulting in no more relauching.
 * Fixed USB Keyboard/Mouse Input not being recognized correctly
+* Resized Shoot Button Layout to increase better accessibility
 
 #### Raspberry PI
 
