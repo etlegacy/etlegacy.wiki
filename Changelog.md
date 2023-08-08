@@ -106,12 +106,14 @@ See also [[Libs Changelog]].
   * Removed temporisation on save button from HUD Editor
   * Added warning message about HUD 0 can't be modify from HUD Editor
   * Added a toogle for fullscreen display in HUD editor (`f` key)
-* Map vote debriefing
-  * Fixed `LAST` played map indicator index
-  * Fixed "Participation" percent on map vote debriefing
-  * Enhanced map vote debriefing popularity score
-  * Fixed map bias on map vote debriefing
-  * Enhanced map bias by showing computed map bias for the team advantaged for the selected map
+* Debriefing
+  * Fixed `LAST` played map indicator index on map vote panel
+  * Fixed "Participation" percent on on map vote panel
+  * Enhanced map vote panel popularity score
+  * Fixed map bias on map vote panel
+  * Enhanced map bias by showing computed map bias for the team advantaged for the selected map on map vote panel
+  * Added panels windows with quick access buttons to each panels availables
+  * Added blinking effects for map vote button when the vote isn't casted
 * UI Menu
   * Added back crosshair cvar in option menu
   * Added `cg_dynamicIcons*` cvars on Option View menu
