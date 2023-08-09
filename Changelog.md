@@ -100,6 +100,7 @@ See also [[Libs Changelog]].
   * Changed maximum popup message to be displayed in `popupmessage` from `7` to `32`, depending of componement free space. 
   * Added multiline support to `popupmessage` component
   * Added `Scroll Down` style option to `popupmessage` component, starting popup to draw from top instead of bottom
+  * Added `popupmessage2`and `popupmessage3` comps which behave the same as `popupmessage` comp
 
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
