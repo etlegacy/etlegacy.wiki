@@ -137,6 +137,7 @@ See also [[Libs Changelog]].
 * Fixed an issue where current weapon gets changed even if the removed weapon is not the one currently being held
 * Fixed exploit by ensuring `weapalt` will not be executed if binoc are used
 * Fixed extra ammo gain for soldier SMG due to add secondary weapon again if it's already added as a primary
+* Fixed flamethrower spawns too many flames with `cg_drawGun 0`
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
