@@ -31,6 +31,7 @@ See also [[Libs Changelog]].
 * Fixed issues where the keycather changes to console, ui or cgame and some keys or +/- actions bleed thrue
 * Allowed console resizing while open. No need to close and open with a new size with key shortcut.
 * Reworked/Better Support for Gamepads
+* Prevented paste from clipboard using `AltGr + V`, which on some layouts causes problems when trying to type specifics characters suh as `@`
 
 ### Server
 
@@ -54,6 +55,10 @@ See also [[Libs Changelog]].
   * 2pts Capturing spawn flag (flag pole / checkpoint)
   * 3pts Killing objective carrier
   * 2pts Killing player on TOI (objective area)
+* Added `cg_teamVoiceChatsOnly` cvar for better chat filtering
+* Added `qsay` command to print message without prefix
+* Forced mapnames lowercase for `map` command
+* Fixed objective disappearing when a player carrying it is revived by using `revive` command
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
@@ -74,6 +79,10 @@ See also [[Libs Changelog]].
 * Added focus on connect to IP textBox when opened
 * Removed `cg_numPopups` cvar
 * Improved bot flag readability
+* Fixed chat button usage in shoutcaster mode
+* Added `cg_commandMapTime` to control `+mapexpand` animation speed
+* Fixed animation cut-off when expanding map as a spectator
+* Fixed team map data position for players with `noclip` on 
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
   * Fixed crosshair name in 3rd person
@@ -127,6 +136,7 @@ See also [[Libs Changelog]].
 * Increased mines spotting update frequency from `1000` to `500` ms, back to default vanilla value
 * Fixed an issue where current weapon gets changed even if the removed weapon is not the one currently being held
 * Fixed exploit by ensuring `weapalt` will not be executed if binoc are used
+* Fixed extra ammo gain for soldier SMG due to add secondary weapon again if it's already added as a primary
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
