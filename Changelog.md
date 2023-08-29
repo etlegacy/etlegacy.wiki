@@ -24,6 +24,7 @@ See also [[Libs Changelog]].
 #### Unix
 
 #### Windows
+* Added DPI Awarness to detect System scaling and apply those to the Game Window
 
 ### Client
 #### General
