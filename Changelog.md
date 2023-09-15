@@ -113,6 +113,7 @@ See also [[Libs Changelog]].
   * Added multiline support to `popupmessage` component
   * Added `Scroll Down` style option to `popupmessage` component, starting popup to draw from top instead of bottom
   * Added `popupmessage2`and `popupmessage3` comps which behave the same as `popupmessage` comp
+  * Added "Colorless Name", "Status Color Row" and "Status Color Row" style to fireteam comp to show player status as color in ft and allow forced white names 
 
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
