@@ -7,7 +7,8 @@ See also [[Libs Changelog]].
 
 ### Engine
 #### General
-* Allowed sending some extra chars in messages, such as `%`, `;` or `"` 
+* Allowed sending some extra chars in messages, such as `%`, `;` or `"`
+* Switched splash image to a svg version
 
 #### Android
 * Fix position of the Shoot Button dependant on the screen dimensions/dpi
@@ -37,6 +38,7 @@ See also [[Libs Changelog]].
 ### Server
 
 ### Renderer
+* Added automatic svg scaling
 
 ### Mod
 #### General
