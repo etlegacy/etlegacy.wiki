@@ -7,7 +7,7 @@ Frequently Asked Questions.
     * [PunkBuster](#punkbuster)
     * [ETPro mod](#etpro-mod)
     * [macOS](#macos)
-    * [Linux and Windows 64 bit](#linux_windows-64-bit)
+    * [Linux and Windows 64 bit](#linux-and-windows-64-bit)
   * [What about security?](#what-about-security)
   * [How does Legacy compare to ETPro?](#how-does-legacy-compare-to-etpro)
   * [Why not putting this project on Steam? This would surely revive this game!](#why-not-putting-this-project-on-steam--this-would-surely-revive-this-game)
