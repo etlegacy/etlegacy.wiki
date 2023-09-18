@@ -7,7 +7,7 @@ Frequently Asked Questions.
     * [PunkBuster](#punkbuster)
     * [ETPro mod](#etpro-mod)
     * [macOS](#macos)
-    * [Linux 64 bit](#linux-64-bit)
+    * [Linux and Windows 64 bit](#linux_windows-64-bit)
   * [What about security?](#what-about-security)
   * [How does Legacy compare to ETPro?](#how-does-legacy-compare-to-etpro)
   * [Why not putting this project on Steam? This would surely revive this game!](#why-not-putting-this-project-on-steam--this-would-surely-revive-this-game)
@@ -93,11 +93,11 @@ See [[Compatible Mods]].
 
 #### Linux 64 bit
 
-*Linux 64 bit is only compatible with 64 bit mods.*
+*Linux and Windows 64 bit is only compatible with 64 bit mods.*
 
-Linux 64 bit ET: Legacy clients can only connect to servers running mods providing a 64 bit version, like our default Legacy mod. 
+Linux and Windows 64 bit ET: Legacy clients can only connect to servers running mods providing a 64 bit version, like our default Legacy mod. 
 
-Note that if you want to **be able to play 32 bit only mods**, you should **install the Linux 32 bit version**. Don't forget to install the required 32 bit libraries on your 64 bit machine!
+Note that if you want to **be able to play 32 bit only mods**, you should **install the Linux or Windows 32 bit version**. Don't forget to install the required 32 bit libraries on your 64 bit machine!
 
 See [[Compatible Mods]].
 
