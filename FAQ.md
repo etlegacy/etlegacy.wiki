@@ -91,7 +91,7 @@ Note the Legacy mod provided with ET: Legacy aims to be a viable and up-to-date 
 
 See [[Compatible Mods]].
 
-#### Linux 64 bit
+#### Linux and Windows 64 bit
 
 *Linux and Windows 64 bit is only compatible with 64 bit mods.*
 
