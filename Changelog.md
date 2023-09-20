@@ -62,8 +62,8 @@ See also [[Libs Changelog]].
 * Added `qsay` command to print message without prefix
 * Forced mapnames lowercase for `map` command
 * Fixed objective disappearing when a player carrying it is revived by using `revive` command
-* Fixed `forcetapout` command was possible while game in pause or player freezed
-* Fixed `kill` was possible when player was wounded while game in pause or player freezed
+* Fixed `forcetapout` command was possible while game in pause or player frozen
+* Fixed `kill` was possible when player was wounded while game in pause or player frozen
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
