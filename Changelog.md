@@ -88,6 +88,8 @@ See also [[Libs Changelog]].
 * Added `cg_commandMapTime` to control `+mapexpand` animation speed
 * Fixed animation cut-off when expanding map as a spectator
 * Fixed team map data position for players with `noclip` on 
+* Fixed spectator freecam was not speclocked correctly
+
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
   * Fixed crosshair name in 3rd person
