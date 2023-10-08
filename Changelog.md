@@ -64,6 +64,8 @@ See also [[Libs Changelog]].
 * Fixed objective disappearing when a player carrying it is revived by using `revive` command
 * Fixed `forcetapout` command was possible while game in pause or player frozen
 * Fixed `kill` was possible when player was wounded while game in pause or player frozen
+* Removed `cg_shoutcastDrawPlayers` and `cg_shoutcastDrawTeamNames` shoutcaster cvars
+* Removed `cg_drawReinforcementTime` cvar
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
@@ -89,6 +91,7 @@ See also [[Libs Changelog]].
 * Fixed animation cut-off when expanding map as a spectator
 * Fixed team map data position for players with `noclip` on 
 * Fixed spectator freecam was not speclocked correctly
+* Updated `huds.hud` file to json format
 
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
@@ -117,13 +120,18 @@ See also [[Libs Changelog]].
   * Added multiline support to `popupmessage` component
   * Added `Scroll Down` style option to `popupmessage` component, starting popup to draw from top instead of bottom
   * Added `popupmessage2`and `popupmessage3` comps which behave the same as `popupmessage` comp
-  * Added `Colorless Name`, `Status Color Row` and `Status Color Row` style to fireteam comp to show player status as color in ft and allow forced white names 
+  * Added `Colorless Name`, `Status Color Row` and `Status Color Row` style to fireteam comp to show player status as color in ft and allow forced white names
+  * Added `scPlayerListAxis`, `scPlayerListAllies`, `scTeamNamesAxis`, `scTeamNamesAllies` shoutcaster componement
+  * Added HUD 5 `Shoutcaster HUD`
+  * Replace `status` comp with shoutcaster player status
+  * Enhanced `RoundTimer` comp to work with shoutcaster
 
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
   * Removed temporisation on save button from HUD Editor
   * Added warning message about HUD 0 can't be modify from HUD Editor
   * Added a toogle for fullscreen display in HUD editor (`f` key)
+  * Added option to show visible component layout only
 * Debriefing
   * Fixed `LAST` played map indicator index on map vote panel
   * Fixed "Participation" percent on on map vote panel
