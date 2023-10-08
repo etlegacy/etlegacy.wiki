@@ -36,6 +36,7 @@ See also [[Libs Changelog]].
 * Prevented paste from clipboard using `AltGr + V`, which on some layouts causes problems when trying to type specifics characters suh as `@`
 
 ### Server
+* Reworked server demos
 
 ### Renderer
 * Added automatic svg scaling
