@@ -70,7 +70,7 @@ See also [[Libs Changelog]].
 * Removed `cg_drawReinforcementTime` cvar
 * Fixed shoutcast keycatcher event handling when limbo menu / HUD editor is showed or resolution has been changed
 * Allowed `ref` and `callvote` commands in server console
-* Fixed intermission `impkd` stats showing only zeros for some players
+* Fixed intermission `impkd` stats showing only zeros for some players by splitting stats in two differents commands `impkd0` and `impkd1`
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
