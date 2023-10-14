@@ -69,6 +69,7 @@ See also [[Libs Changelog]].
 * Removed `cg_shoutcastDrawPlayers` and `cg_shoutcastDrawTeamNames` shoutcaster cvars
 * Removed `cg_drawReinforcementTime` cvar
 * Fixed shoutcast keycatcher event handling when limbo menu / HUD editor is showed or resolution has been changed
+* Allowed `ref` and `callvote` commands in server console
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
