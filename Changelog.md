@@ -68,6 +68,7 @@ See also [[Libs Changelog]].
 * Fixed `kill` was possible when player was wounded while game in pause or player frozen
 * Removed `cg_shoutcastDrawPlayers` and `cg_shoutcastDrawTeamNames` shoutcaster cvars
 * Removed `cg_drawReinforcementTime` cvar
+* Fixed shoutcast keycatcher event handling when limbo menu / HUD editor is showed or resolution has been changed
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
