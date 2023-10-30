@@ -159,6 +159,12 @@ See also [[Libs Changelog]].
 * Fixed exploit by ensuring `weapalt` will not be executed if binoc are used
 * Fixed extra ammo gain for soldier SMG due to add secondary weapon again if it's already added as a primary
 * Fixed flamethrower spawns too many flames with `cg_drawGun` `0` and `2`
+* Fixed riflegrenade being equipped again if player shoots and dies right after
+* Fixed altweapon state not being properly restored when revived
+* Fixed riflegrenade grenade model disappearing if player dies and gets revived
+* Improved flying nade effect fix when getting revived
+* Improved weapon selection when player dies and upon revive has invalid weapon equipped
+* Improved altweapon initialization on respawn (silenced pistols)
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
