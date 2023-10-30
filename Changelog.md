@@ -41,6 +41,7 @@ See also [[Libs Changelog]].
 
 ### Renderer
 * Added automatic svg scaling
+* Fixed garbage font where cached image were sharing the same hash values on registration
 
 ### Mod
 #### General
