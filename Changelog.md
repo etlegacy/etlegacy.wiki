@@ -80,6 +80,7 @@ See also [[Libs Changelog]].
 
 #### Graphics
 * Added `cg_bloodPuff` to toggle showing blood puff effect when players are shot
+* Fixed FT icon display on enemies when sprites are disabled
  
 #### UI
 * Added missing shader for `Fire in the hole` icon
