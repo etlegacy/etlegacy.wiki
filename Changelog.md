@@ -98,6 +98,7 @@ See also [[Libs Changelog]].
 * Fixed team map data position for players with `noclip` on 
 * Fixed spectator freecam was not speclocked correctly
 * Updated `huds.hud` file to json format
+* Fixed scoreboard tooltip show if alternative features are disabled
 
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
@@ -166,6 +167,7 @@ See also [[Libs Changelog]].
 * Improved flying nade effect fix when getting revived
 * Improved weapon selection when player dies and upon revive has invalid weapon equipped
 * Improved altweapon initialization on respawn (silenced pistols)
+* Fixed pliers not working near TOI on some maps (such as fixed MG on Railgun / Radar or 1st barrier in Bremen)
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
