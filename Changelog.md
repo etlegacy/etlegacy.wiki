@@ -9,6 +9,7 @@ See also [[Libs Changelog]].
 #### General
 * Allowed sending some extra chars in messages, such as `%`, `;` or `"`
 * Switched splash image to a svg version
+* Fixed pointer issues with `Q_TrimStr` causing access overflow
 
 #### Android
 * Fix position of the Shoot Button dependant on the screen dimensions/dpi
