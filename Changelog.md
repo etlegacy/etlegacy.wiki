@@ -142,6 +142,7 @@ See also [[Libs Changelog]].
   * Added warning message about HUD 0 can't be modify from HUD Editor
   * Added a toogle for fullscreen display in HUD editor (`f` key)
   * Added option to show visible component layout only
+
 * Debriefing
   * Fixed `LAST` played map indicator index on map vote panel
   * Fixed "Participation" percent on on map vote panel
@@ -150,6 +151,8 @@ See also [[Libs Changelog]].
   * Enhanced map bias by showing computed map bias for the team advantaged for the selected map on map vote panel
   * Added panels windows with quick access buttons to each panels availables
   * Added blinking effects for map vote button when the vote isn't casted
+  * Fixed campaign map list wasn't draw when at least 1 maps was missing localy 
+
 * UI Menu
   * Added back crosshair cvar in option menu
   * Added `cg_dynamicIcons*` cvars on Option View menu
