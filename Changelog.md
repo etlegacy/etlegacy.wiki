@@ -35,6 +35,8 @@ See also [[Libs Changelog]].
 * Allowed console resizing while open. No need to close and open with a new size with key shortcut.
 * Reworked/Better Support for Gamepads
 * Prevented paste from clipboard using `AltGr + V`, which on some layouts causes problems when trying to type specifics characters suh as `@`
+* Added previously removed `ui_finalURL`
+* Fixed `ui_finalURL` line ending
 
 ### Server
 * Added Trackbase statistic functionality 
