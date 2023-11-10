@@ -45,6 +45,7 @@ See also [[Libs Changelog]].
 ### Renderer
 * Added automatic svg scaling
 * Fixed garbage font where cached image were sharing the same hash values on registration
+* Added back `r_sdlDriver` cvar for setting video driver (mainly useful on Linux OS)
 
 ### Mod
 #### General
