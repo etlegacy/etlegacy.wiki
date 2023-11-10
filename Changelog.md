@@ -104,6 +104,7 @@ See also [[Libs Changelog]].
 * Fixed spectator freecam was not speclocked correctly
 * Updated `huds.hud` file to json format
 * Fixed scoreboard tooltip show if alternative features are disabled
+* Added `.svg` version of crosshairs
 
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
