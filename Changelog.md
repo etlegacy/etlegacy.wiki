@@ -76,6 +76,8 @@ See also [[Libs Changelog]].
 * Fixed shoutcast keycatcher event handling when limbo menu / HUD editor is showed or resolution has been changed
 * Allowed `ref` and `callvote` commands in server console
 * Fixed intermission `impkd` stats showing only zeros for some players by splitting stats in two differents commands `impkd0` and `impkd1`
+* Fixed Lua modules won't load if one has a syntax error during pre-compilation
+* Improved vsay commands, clients can choose which variant of the vsay they want to play. Everyone hears the chosen variant.
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
