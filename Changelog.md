@@ -162,6 +162,7 @@ See also [[Libs Changelog]].
 * UI Menu
   * Added back crosshair cvar in option menu
   * Added `cg_dynamicIcons*` cvars on Option View menu
+  * Improved server browser filter description
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
