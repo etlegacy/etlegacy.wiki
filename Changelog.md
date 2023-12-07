@@ -10,6 +10,7 @@ See also [[Libs Changelog]].
 * Allowed sending some extra chars in messages, such as `%`, `;` or `"`
 * Switched splash image to a svg version
 * Fixed pointer issues with `Q_TrimStr` causing access overflow
+* Added custom entity loading (ETL only)
 
 #### Android
 * Fix position of the Shoot Button dependant on the screen dimensions/dpi
@@ -78,6 +79,8 @@ See also [[Libs Changelog]].
 * Fixed intermission `impkd` stats showing only zeros for some players by splitting stats in two differents commands `impkd0` and `impkd1`
 * Fixed Lua modules won't load if one has a syntax error during pre-compilation
 * Improved vsay commands, clients can choose which variant of the vsay they want to play. Everyone hears the chosen variant.
+* Fixed custom `vsay` was truncated after first word
+* Fixed velocity was reset when landing on `nodamage` surface
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
