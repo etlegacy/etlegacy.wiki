@@ -11,6 +11,7 @@ See also [[Libs Changelog]].
 * Switched splash image to a svg version
 * Fixed pointer issues with `Q_TrimStr` causing access overflow
 * Added custom entity loading (ETL only)
+* Added ettv protocol support to etlded and add custom tvgame for ettv, see [ETLTV](https://etlegacy.readthedocs.io/en/latest/etltv.html)
 
 #### Android
 * Fix position of the Shoot Button dependant on the screen dimensions/dpi
