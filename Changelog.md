@@ -112,6 +112,7 @@ See also [[Libs Changelog]].
 * Updated `huds.hud` file to json format
 * Fixed scoreboard tooltip show if alternative features are disabled
 * Added `.svg` version of crosshairs
+* Added `cg_shoutcasterhud` cvar to toggle hud to selected from it when becoming shoutcaster
 
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
