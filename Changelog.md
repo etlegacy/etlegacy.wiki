@@ -82,6 +82,11 @@ See also [[Libs Changelog]].
 * Improved vsay commands, clients can choose which variant of the vsay they want to play. Everyone hears the chosen variant.
 * Fixed custom `vsay` was truncated after first word
 * Fixed velocity was reset when landing on `nodamage` surface
+* Added `g_logTimestamp` cvar to control and keep add backward compatible log timestamp formats for parsers
+  * 0 - no timestamp
+  * 1 - integer (ms)
+  * 2 - startup relative time (mmm:ss)
+  * 3 - vanilla ("hh:mm.ss")
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
