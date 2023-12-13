@@ -172,7 +172,7 @@ See also [[Libs Changelog]].
 * Fixed binocular switching multiple time while moving
 * Halfed jiggle effect on MGs
 * Added jiggle effect on mobile MG and tank MG
-* Added spread similar to mobile MG to nested / mounted tank MG
+* Added spread visual crosshair to nested MG and tank MG
 * Increased mines spotting update frequency from `1000` to `500` ms, back to default vanilla value
 * Fixed an issue where current weapon gets changed even if the removed weapon is not the one currently being held
 * Fixed exploit by ensuring `weapalt` will not be executed if binoc are used
@@ -185,6 +185,7 @@ See also [[Libs Changelog]].
 * Improved weapon selection when player dies and upon revive has invalid weapon equipped
 * Improved altweapon initialization on respawn (silenced pistols)
 * Fixed pliers not working near TOI on some maps (such as fixed MG on Railgun / Radar or 1st barrier in Bremen)
+* Changed satchel charge fade on player dead instead of wounded
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
