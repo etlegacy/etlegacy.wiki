@@ -22,7 +22,7 @@ Welcome to the ET:Legacy wiki!
 
 *Instructions for server owners who want to run their server with ET: Legacy*
 
-[[Installation]] • [[Set up Features|Set up Features#server]] • [[Updating Servers]] • [Lua Admin Suite](https://dev.timosmit.com/wolfadmin/) • [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) • [List of Commands](https://etlegacy.readthedocs.io/en/latest/commands.html) • [List of Lua Scripts](https://github.com/etlegacy/lua_scripts) • [Dynamic map vote list](https://github.com/etlegacy/etlegacy/wiki/Dynamic-map-vote-list) • [Trackbase Statistics](https://github.com/etlegacy/etlegacy/wiki/trackbase) 
+[[Installation]] • [[Set up Features|Set up Features#server]] • [[Updating Servers]] • [Lua Admin Suite](https://dev.timosmit.com/wolfadmin/) • [List of Cvars](https://etlegacy.readthedocs.io/en/latest/cvars.html) • [List of Commands](https://etlegacy.readthedocs.io/en/latest/commands.html) • [List of Lua Scripts](https://github.com/etlegacy/lua_scripts) • [Dynamic map vote list](https://github.com/etlegacy/etlegacy/wiki/Dynamic-map-vote-list) • [Trackbase Statistics](https://github.com/etlegacy/etlegacy/wiki/trackbase) • [ETLTV](https://etlegacy.readthedocs.io/en/latest/etltv.html) 
 
 ## Resources
 
