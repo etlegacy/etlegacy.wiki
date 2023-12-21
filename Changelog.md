@@ -48,6 +48,7 @@ See also [[Libs Changelog]].
 * Added automatic svg scaling
 * Fixed garbage font where cached image were sharing the same hash values on registration
 * Added back `r_sdlDriver` cvar for setting video driver (mainly useful on Linux OS)
+* Fixed VRAM usage grows after continuous vid_restarts
 
 ### Mod
 #### General
