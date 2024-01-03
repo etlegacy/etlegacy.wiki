@@ -88,6 +88,8 @@ See also [[Libs Changelog]].
   * 1 - integer (ms)
   * 2 - startup relative time (mmm:ss)
   * 3 - vanilla ("hh:mm.ss")
+* Updated HUD file version to v3, using HUD name as indentifier instead of index. Old HUD index are compatible as they are converted
+* Protected Alternative HUD, Comp HUD and Shoutcaster against edition. They must be cloned first before modification
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
@@ -160,6 +162,8 @@ See also [[Libs Changelog]].
   * Added warning message about HUD 0 can't be modify from HUD Editor
   * Added a toogle for fullscreen display in HUD editor (`f` key)
   * Added option to show visible component layout only
+  * Added blinking warning message on default HUDs as they can't be modified until cloned
+  * Changes HUD selection by name instead of index
 
 * Debriefing
   * Fixed `LAST` played map indicator index on map vote panel
