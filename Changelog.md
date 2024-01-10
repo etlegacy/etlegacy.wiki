@@ -90,6 +90,7 @@ See also [[Libs Changelog]].
   * 3 - vanilla ("hh:mm.ss")
 * Updated HUD file version to v3, using HUD name as indentifier instead of index. Old HUD index are compatible as they are converted
 * Protected Alternative HUD, Comp HUD and Shoutcaster against edition. They must be cloned first before modification
+* Fixed landmine limit to prevent overflow when changing `team_maxLandmines` cvar value
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
@@ -122,6 +123,7 @@ See also [[Libs Changelog]].
 * Fixed scoreboard tooltip show if alternative features are disabled
 * Added `.svg` version of crosshairs
 * Added `cg_shoutcasterhud` cvar to toggle hud to selected from it when becoming shoutcaster
+* Suppressed fireteam invites and proposals from ignored clients
 
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
@@ -155,6 +157,7 @@ See also [[Libs Changelog]].
   * Added HUD 5 `Shoutcaster HUD`
   * Replace `status` comp with shoutcaster player status
   * Enhanced `RoundTimer` comp to work with shoutcaster
+  * Enhanced weapon icons in popup messages point towards the victim when `Swap V<->K` is toggle
 
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
