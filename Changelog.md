@@ -94,6 +94,7 @@ See also [[Libs Changelog]].
 * Updated HUD file version to v3, using HUD name as indentifier instead of index. Old HUD index are compatible as they are converted
 * Protected Alternative HUD, Comp HUD and Shoutcaster against edition. They must be cloned first before modification
 * Fixed landmine limit to prevent overflow when changing `team_maxLandmines` cvar value
+* Removed rank text from "You have been revived..." center print text
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
