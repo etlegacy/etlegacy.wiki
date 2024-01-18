@@ -24,6 +24,7 @@ See also [[Libs Changelog]].
 #### Raspberry PI
 
 #### MacOS
+* Added omnibot support
 
 #### Unix
 
@@ -43,6 +44,8 @@ See also [[Libs Changelog]].
 ### Server
 * Added Trackbase statistic functionality 
 * Reworked server demos
+* Enforced temporary ban on both GUID and IP
+* Added `cleartempbans` command to clear temporary ban list
 
 ### Renderer
 * Added automatic svg scaling
