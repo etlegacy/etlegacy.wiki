@@ -171,6 +171,7 @@ See also [[Libs Changelog]].
   * Added option to show visible component layout only
   * Added blinking warning message on default HUDs as they can't be modified until cloned
   * Changes HUD selection by name instead of index
+  * Added grid support for elements alignment (`o`, `c` and `d` keys)
 
 * Debriefing
   * Fixed `LAST` played map indicator index on map vote panel
