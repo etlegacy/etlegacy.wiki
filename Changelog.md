@@ -172,6 +172,7 @@ See also [[Libs Changelog]].
   * Added blinking warning message on default HUDs as they can't be modified until cloned
   * Changes HUD selection by name instead of index
   * Added grid support for elements alignment (`o`, `c` and `d` keys)
+  * Added grid alignment option to force element when moved / rezised to be aligned with the grid depending of the grid scale (`a` key)
 
 * Debriefing
   * Fixed `LAST` played map indicator index on map vote panel
