@@ -12,6 +12,7 @@ See also [[Libs Changelog]].
 * Fixed pointer issues with `Q_TrimStr` causing access overflow
 * Added custom entity loading (ETL only)
 * Added ettv protocol support to etlded and add custom tvgame for ettv, see [ETLTV](https://etlegacy.readthedocs.io/en/latest/etltv.html)
+* Added possibility for etlded to act as a client (ettv)
 
 #### Android
 * Fix position of the Shoot Button dependant on the screen dimensions/dpi
@@ -207,6 +208,7 @@ See also [[Libs Changelog]].
 * Improved altweapon initialization on respawn (silenced pistols)
 * Fixed pliers not working near TOI on some maps (such as fixed MG on Railgun / Radar or 1st barrier in Bremen)
 * Changed satchel charge fade on player dead instead of wounded
+* Changed stationary mgs fire rate from `50`ms to `66`ms to match ETpro
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
