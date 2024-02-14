@@ -163,6 +163,7 @@ See also [[Libs Changelog]].
   * Replace `status` comp with shoutcaster player status
   * Enhanced `RoundTimer` comp to work with shoutcaster
   * Enhanced weapon icons in popup messages point towards the victim when `Swap V<->K` is toggle
+  * Added `draw suffix` style option to `healthtext`, `breathtext`, `sprinttext`, `chargeweapontext` and `xptext`
 
 * HUD Editor
   * Added a toggle for `noise generator` in HUD Editor (`n` key)
