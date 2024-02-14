@@ -129,6 +129,7 @@ See also [[Libs Changelog]].
 * Added `.svg` version of crosshairs
 * Added `cg_shoutcasterhud` cvar to toggle hud to selected from it when becoming shoutcaster
 * Suppressed fireteam invites and proposals from ignored clients
+* Fixed speaker editor handle drag and panels resolution / position on widescreen
 
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
