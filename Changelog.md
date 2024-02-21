@@ -98,6 +98,8 @@ See also [[Libs Changelog]].
 * Protected Alternative HUD, Comp HUD and Shoutcaster against edition. They must be cloned first before modification
 * Fixed landmine limit to prevent overflow when changing `team_maxLandmines` cvar value
 * Removed rank text from "You have been revived..." center print text
+* Changed default secondary weapon selection to the best one
+* Fixed `team` command on swapping team was selecting default weapons in case of command flooding or first team join
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
