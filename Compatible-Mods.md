@@ -56,3 +56,10 @@ $ LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl.x86
 ### Raspberry Pi
 
 * Compatible platforms are RPi 3B+, RPi 4B or any other aarch64 device (64bit only).
+
+### Android
+
+* Minumum Android SDK Version: 26
+* Target Android SDK Version: 33
+* Compiled with Android SDK Version: 33
+* Compatible architectures:  `x86 x86_64 aarch64`
