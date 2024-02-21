@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.8X.X - next release
+## 2.82.0 - March 2024
 
 ### Engine
 #### General
