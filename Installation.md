@@ -2,3 +2,4 @@
 * [[macOS]]
 * [[Linux]]
 * [[Raspberry Pi / Aarch64]]
+* [[Android]]
