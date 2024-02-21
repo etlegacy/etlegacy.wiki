@@ -63,3 +63,4 @@ $ LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl.x86
 * Target Android SDK Version: 33
 * Compiled with Android SDK Version: 33
 * Compatible architectures:  `x86 x86_64 aarch64`
+* Only Client Side is available
