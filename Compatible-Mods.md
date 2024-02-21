@@ -55,4 +55,4 @@ $ LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl.x86
 
 ### Raspberry Pi
 
-* Compatible platforms are RPi 3B+, RPi 4B.
+* Compatible platforms are RPi 3B+, RPi 4B or any other aarch64 device (64bit only).
