@@ -100,6 +100,7 @@ See also [[Libs Changelog]].
 * Removed rank text from "You have been revived..." center print text
 * Changed default secondary weapon selection to the best one
 * Fixed `team` command on swapping team was selecting default weapons in case of command flooding or first team join
+* Fixed log stats when player disconnects from limbo were not written to the log file
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
