@@ -21,8 +21,10 @@ See also [[Libs Changelog]].
 * When minimized/unforcused App is now storing its state resulting in no more relauching.
 * Fixed USB Keyboard/Mouse Input not being recognized correctly
 * Resized Shoot Button Layout to increase better accessibility
+* Added support for x86 x86_64 Android Devices (only Legacy mod can be runned)
 
 #### Raspberry PI
+* Rename naming scheme to match arch64 linux (for more advanced users aarch64 is better term in recognisation that apply for all arch64 distros/cpus)
 
 #### MacOS
 * Added omnibot support
