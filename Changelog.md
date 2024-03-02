@@ -49,6 +49,7 @@ See also [[Libs Changelog]].
 * Reworked server demos
 * Enforced temporary ban on both GUID and IP
 * Added `cleartempbans` command to clear temporary ban list
+* Fixed `Z_malloc` allocation failure on download when netchan is already buffering too much block
 
 ### Renderer
 * Added automatic svg scaling
@@ -101,6 +102,7 @@ See also [[Libs Changelog]].
 * Changed default secondary weapon selection to the best one
 * Fixed `team` command on swapping team was selecting default weapons in case of command flooding or first team join
 * Fixed log stats when player disconnects from limbo were not written to the log file
+* Fixed omni-bot mg42 goal names
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
