@@ -43,6 +43,8 @@ See also [[Libs Changelog]].
 * Prevented paste from clipboard using `AltGr + V`, which on some layouts causes problems when trying to type specifics characters suh as `@`
 * Added previously removed `ui_finalURL`
 * Fixed `ui_finalURL` line ending
+* Increased `CMD_BACKUP` to 128 via extension
+* Changed `com_maxfps` cvar up to 500
 
 ### Server
 * Added Trackbase statistic functionality 
@@ -106,6 +108,7 @@ See also [[Libs Changelog]].
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
+* Added client prediction optimization (instead of iterating over whole CMD_BACKUP array every frame oldest valid cmd will be saved during snapshot transition frame as future starting point)
 
 #### Audio
 
@@ -137,6 +140,7 @@ See also [[Libs Changelog]].
 * Added `cg_shoutcasterhud` cvar to toggle hud to selected from it when becoming shoutcaster
 * Suppressed fireteam invites and proposals from ignored clients
 * Fixed speaker editor handle drag and panels resolution / position on widescreen
+* Fixed antiwarp lagometer
 
 * HUD changes :
   * Fixed crosshair name revealing disguised enemy covert ops
