@@ -201,7 +201,6 @@ See also [[Libs Changelog]].
 
 #### Weapons
 * Fixed binocular switching multiple time while moving
-* Halfed jiggle effect on MGs
 * Added jiggle effect on mobile MG and tank MG
 * Added spread visual crosshair to nested MG and tank MG
 * Increased mines spotting update frequency from `1000` to `500` ms, back to default vanilla value
@@ -217,7 +216,7 @@ See also [[Libs Changelog]].
 * Improved altweapon initialization on respawn (silenced pistols)
 * Fixed pliers not working near TOI on some maps (such as fixed MG on Railgun / Radar or 1st barrier in Bremen)
 * Changed satchel charge fade on player dead instead of wounded
-* Changed stationary mgs fire rate from `50`ms to `66`ms to match ETpro
+* Changed all mgs (mobile/mounted/nested) fire rate from `50`ms to `66`ms to match ETpro
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
