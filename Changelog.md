@@ -216,7 +216,7 @@ See also [[Libs Changelog]].
 * Improved altweapon initialization on respawn (silenced pistols)
 * Fixed pliers not working near TOI on some maps (such as fixed MG on Railgun / Radar or 1st barrier in Bremen)
 * Changed satchel charge fade on player dead instead of wounded
-* Changed all mgs (mobile/mounted/nested) fire rate from `50`ms to `66`ms to match ETpro
+* Changed mgs nested fire rate from `50`ms to `66`ms to match ETpro
 
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
