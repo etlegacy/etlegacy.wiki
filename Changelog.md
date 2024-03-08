@@ -124,6 +124,8 @@ See also [[Libs Changelog]].
 * Fixed `team` command on swapping team was selecting default weapons in case of command flooding or first team join
 * Fixed log stats when player disconnects from limbo were not written to the log file
 * Fixed omni-bot mg42 goal names
+* Enabled spawning when changing entity classname with "set" scriptaction
+* Fixed dlights not updating if spawned after initial map load
 
 #### Stability & Performance
 * Removed send `EV_SHAKE` event if out of range of the shake wave
