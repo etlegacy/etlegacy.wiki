@@ -3,6 +3,25 @@
 See also [[Libs Changelog]].
 
 ***
+## 2.83.0 - June 2024
+
+### Engine
+#### General
+#### Android
+#### Raspberry PI
+#### MacOS
+#### Unix
+#### Windows
+### Client
+### Server
+### Renderer
+#### General
+#### Stability & Performance
+#### Audio
+#### Graphics
+#### UI
+#### Weapons
+
 ## 2.82.0 - March 2024
 
 ### Engine
