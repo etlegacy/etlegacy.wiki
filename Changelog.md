@@ -8,6 +8,7 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 #### Android
+* Touch Events generate Mouse Buttons Events only when released (does not affect Buttons on UI) 
 #### Raspberry PI
 #### MacOS
 #### Unix
