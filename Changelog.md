@@ -8,6 +8,25 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 #### Android
+#### Raspberry PI
+#### MacOS
+#### Unix
+#### Windows
+### Client
+### Server
+### Renderer
+### Mod
+#### General
+#### Stability & Performance
+#### Audio
+#### Graphics
+#### UI
+#### Weapons
+
+## 2.82.1 - March-April
+### Engine
+#### General
+#### Android
 * Touch Events generate Mouse Buttons Events only when released (does not affect Buttons on UI) 
 #### Raspberry PI
 #### MacOS
@@ -16,12 +35,16 @@ See also [[Libs Changelog]].
 ### Client
 ### Server
 ### Renderer
+### Mod
 #### General
+* Fixed `class` command 2nd weapon selection was always selecting best weapon
 #### Stability & Performance
+* Fixed division by 0 in `CG_Cabinet` when entity is setup incorrectly
 #### Audio
 #### Graphics
 #### UI
 #### Weapons
+* Fixed animations of smgs, pistols, rifles, mgs when `fireDelayTime` is 0
 
 ## 2.82.0 - March 2024
 
