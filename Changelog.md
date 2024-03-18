@@ -26,6 +26,8 @@ See also [[Libs Changelog]].
 ## 2.82.1 - March-April
 ### Engine
 #### General
+* Fixed the download cancellation state not being properly checked
+
 #### Android
 * Touch Events generate Mouse Buttons Events only when released (does not affect Buttons on UI) 
 #### Raspberry PI
@@ -33,18 +35,53 @@ See also [[Libs Changelog]].
 #### Unix
 #### Windows
 ### Client
+* Fixed client being stuck on loading screen after `kick` 
+* Fixed dynamic shaders memory leak and crash on some systems
+
 ### Server
 ### Renderer
+* Made sure the render commands are properly aligned in memory
 ### Mod
 #### General
 * Fixed `class` command 2nd weapon selection was always selecting best weapon
+* Fixed HUD conversion from V2 to V3 could failed if V2 HUD is duplicated name or invalid parent
+* Fixed reload getting out of sync between client<->server when client is holding `+reload` before revived
+
 #### Stability & Performance
 * Fixed division by 0 in `CG_Cabinet` when entity is setup incorrectly
+
 #### Audio
+* Fixed artillery bomb falling sound not always playing
+* Removed `EV_GRENADE_BOUNCE` to artillery marker bombs (no sound played on bounce)
+
 #### Graphics
+* Fixed blood flash alpha value overflowing normalized range
+
 #### UI
+* Fixed `numericfield` keyhandler ignoring maxChars data
 #### Weapons
-* Fixed animations of smgs, pistols, rifles, mgs when `fireDelayTime` is 0
+* Changed `fireDelayTime` from `100ms` to `0ms` for following weapons : 
+  * Flamethrower
+  * Scoped Garand
+  * Garand
+  * Scoped K43
+  * K43
+  * Mobile Browning set and unset
+  * Mobile MG42 set and unset
+  * FG42
+  * MP34
+  * Sten
+  * Akimbo Silenced Luger
+  * Akimbo Silenced Colt
+  * Akimbo Luger
+  * Akimbo Colt
+  * Silenced Luger
+  * Silenced Colt
+  * Colt
+  * Luger
+  * Thompson
+  * MP40
+* Fixed animations of `smgs`, `pistols`, `rifles`, `mgs` when `fireDelayTime` is set to `0`
 
 ## 2.82.0 - March 2024
 
