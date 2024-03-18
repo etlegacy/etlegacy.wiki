@@ -83,7 +83,7 @@ See also [[Libs Changelog]].
   * MP40
 * Fixed animations of `smgs`, `pistols`, `rifles`, `mgs` when `fireDelayTime` is set to `0`
 
-## 2.82.0 - March 2024
+## 2.82.0 - Better late than never (released 08/03/2024)
 
 ### Engine
 #### General
