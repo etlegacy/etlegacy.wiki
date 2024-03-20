@@ -47,6 +47,14 @@ See also [[Libs Changelog]].
 * Fixed `class` command 2nd weapon selection was always selecting best weapon
 * Fixed HUD conversion from V2 to V3 could failed if V2 HUD is duplicated name or invalid parent
 * Fixed reload getting out of sync between client<->server when client is holding `+reload` before revived
+* Increased objective XP reward
+ * 3 -> 5 pts Taking objective item
+ * 5 -> 5 pts Returning objective item
+ * 8 -> 10 pts Capturing objective item
+ * 2 -> 5 pts Capturing spawn flag (flag pole / checkpoint)
+ * 3 -> 5 pts Killing objective carrier
+ * 2 -> 3 pts Killing near TOI
+* Prevented gaining XP on self drop objective
 
 #### Stability & Performance
 * Fixed division by 0 in `CG_Cabinet` when entity is setup incorrectly
