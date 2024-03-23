@@ -70,6 +70,7 @@ See also [[Libs Changelog]].
 
 #### UI
 * Fixed `numericfield` keyhandler ignoring maxChars data
+* Fixed scoreboard and mapvote panels were displaying swapped `mapbias` team
 #### Weapons
 * Changed `fireDelayTime` from `100ms` to `0ms` for following weapons : 
   * Flamethrower
