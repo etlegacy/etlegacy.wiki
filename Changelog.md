@@ -7,6 +7,8 @@ See also [[Libs Changelog]].
 
 ### Engine
 #### General
+* Added 64+ players server support to ETLTV
+
 #### Android
 #### Raspberry PI
 #### MacOS
@@ -91,6 +93,8 @@ See also [[Libs Changelog]].
   * Thompson
   * MP40
 * Fixed animations of `smgs`, `pistols`, `rifles`, `mgs` when `fireDelayTime` is set to `0`
+* Reduced mobile MG jiggle effect by half
+* Reduced mortar jiggle effect by quarter + add fade effect
 
 ## 2.82.0 - Better late than never (released 08/03/2024)
 
