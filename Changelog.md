@@ -7,8 +7,6 @@ See also [[Libs Changelog]].
 
 ### Engine
 #### General
-* Added 64+ players server support to ETLTV
-
 #### Android
 #### Raspberry PI
 #### MacOS
@@ -29,6 +27,7 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 * Fixed the download cancellation state not being properly checked
+* Added 64+ players server support to ETLTV
 
 #### Android
 * Touch Events generate Mouse Buttons Events only when released (does not affect Buttons on UI) 
