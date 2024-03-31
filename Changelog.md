@@ -42,7 +42,6 @@ See also [[Libs Changelog]].
 ### Server
 ### Renderer
 * Made sure the render commands are properly aligned in memory
-* Added missing GL_OES_texture_npot for GLES Renderer
 ### Mod
 #### General
 * Fixed `class` command 2nd weapon selection was always selecting best weapon
