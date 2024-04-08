@@ -69,6 +69,10 @@ See also [[Libs Changelog]].
 #### UI
 * Fixed `numericfield` keyhandler ignoring maxChars data
 * Fixed scoreboard and mapvote panels were displaying swapped `mapbias` team
+* Fix Shoutcaster Allies team name was using axis custom name
+* Fixed Shoutcaster Axis and Allies reinforcement time swap
+* Fixed various HUDs components size, position, colors, alignment ...
+
 #### Weapons
 * Changed `fireDelayTime` from `100ms` to `0ms` for following weapons : 
   * Flamethrower
