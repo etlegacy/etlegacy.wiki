@@ -7,7 +7,7 @@ This page describes the compatibility of third party mods with ET: Legacy client
 | Legacy | ✔️ | ✔️ | ✔️ | ✔️ | ✔️10.9-10.15 | ✔️12.0+ | ✔️ | ✔️ |
 | ETPro  | ❌client<br/>✔️server | ❌ | ❌client<br/>✔️server | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ETRun | ✔️ | ✔️ | ✔️ | ❓ | ✔️10.9-10.14<br/>❌10.15 | ❌ | ❌ | ❌ |
-| ETJump | ✔️ | ✔️ | ✔️ | ✔️ | ✔️10.10+ | ❌ | ❌ | ❌ |
+| ETJump | ✔️ | ✔️ | ✔️ | ✔️ | ✔️10.10+ | ✔️11.0+ | ❌ | ❌ |
 | N!tmod | ✔️ | ❌ | ✔️ | ✔️ | ✔️10.9-10.14<br/>❌10.15 | ❌ | ❌ | ❌ |
 | silEnT | ✔️ | ❌ | ❓ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ | ❌ |
 | Others | ✔️ | ❌ | ✔️ | ❌ | ❓10.9-10.14<br/>❌10.15+ | ❌ | ❌ | ❌ |
