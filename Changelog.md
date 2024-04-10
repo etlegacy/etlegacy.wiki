@@ -32,6 +32,8 @@ See also [[Libs Changelog]].
 
 #### Android
 * Touch Events generate Mouse Buttons Events only when released (does not affect Buttons on UI) 
+* Changed `fs_homepath` to ExternalStoragePublicDirectory() inside Documents Dir
+
 #### Raspberry PI
 #### MacOS
 #### Unix
