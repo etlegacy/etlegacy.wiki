@@ -35,13 +35,13 @@ This page describes the compatibility of third party mods with ET: Legacy client
 $ sudo dpkg --add-architecture i386
 $ sudo apt update
 $ sudo apt install libxext6:i386
-$ LD_PRELOAD=/usr/lib/i386-linux-gnu/libXext.so.6 ./etl.x86
+$ LD_PRELOAD=/usr/lib/i386-linux-gnu/libXext.so.6 ./etl.i386
 ```
   * Arch-based distros:
     * Make sure [multilib repositories](https://wiki.archlinux.org/title/official_repositories#Enabling_multilib) are enabled.
 ```sh
 $ sudo pacman -S lib32-libxext
-$ LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl.x86
+$ LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl.i386
 ```
 
 ### macOS
