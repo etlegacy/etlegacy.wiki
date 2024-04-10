@@ -7,6 +7,7 @@ The Android installer installs the whole ET: Legacy universe. It will download t
 
 With current master:
 You will find your etkey, profile folder and all downloaded files (such as custom maps and mods) in the ExternalPublicDirectory `ExternalStorage/Documents/etlegacy` or `/storage/emulated/0/Documents/etlegacy` directory.
+You can upload/delete/create in this directory without any restrictions.
 
 ## Android Archive
 
