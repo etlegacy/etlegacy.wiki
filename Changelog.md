@@ -101,6 +101,7 @@ See also [[Libs Changelog]].
 * Fixed animations of `smgs`, `pistols`, `rifles`, `mgs` when `fireDelayTime` is set to `0`
 * Reduced mobile MG jiggle effect by half
 * Reduced mortar jiggle effect by quarter + add fade effect
+* Fixed FG42 1st person firing animation
 
 ## 2.82.0 - Better late than never (released 08/03/2024)
 
