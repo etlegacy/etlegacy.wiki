@@ -68,6 +68,7 @@ See also [[Libs Changelog]].
 
 #### Graphics
 * Fixed blood flash alpha value overflowing normalized range
+* Fixed issue with wrong calculation of fov for hiding coronas
 
 #### UI
 * Fixed `numericfield` keyhandler ignoring maxChars data
