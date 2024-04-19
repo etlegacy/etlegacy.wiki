@@ -29,6 +29,7 @@ See also [[Libs Changelog]].
 * Fixed the download cancellation state not being properly checked
 * Added 64+ players server support to ETLTV
 * Added chaining support to ETLTV
+* Reverted removal of `CL_GetTag`
 
 #### Android
 * Touch Events generate Mouse Buttons Events only when released (does not affect Buttons on UI) 
