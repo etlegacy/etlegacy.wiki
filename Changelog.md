@@ -59,6 +59,8 @@ See also [[Libs Changelog]].
   * 3 -> 5 pts Killing objective carrier
   * 2 -> 3 pts Killing near TOI
 * Prevented gaining XP on self drop objective
+* Fixed crosshair alligments
+* Fixed crosshair blurrines effect when size was below 24px 
 
 #### Stability & Performance
 * Fixed division by 0 in `CG_Cabinet` when entity is setup incorrectly
