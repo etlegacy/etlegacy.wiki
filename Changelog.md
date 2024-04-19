@@ -33,6 +33,7 @@ See also [[Libs Changelog]].
 #### Android
 * Touch Events generate Mouse Buttons Events only when released (does not affect Buttons on UI) 
 * Changed `fs_homepath` to ExternalStoragePublicDirectory() inside Documents Dir alike Beloko
+* Added Permission Requests for reading/writing into external storgage for Android 12 and lower
 
 #### Raspberry PI
 #### MacOS
