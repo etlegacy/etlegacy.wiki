@@ -23,7 +23,7 @@ See also [[Libs Changelog]].
 #### UI
 #### Weapons
 
-## 2.82.1 - March-April
+## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
 #### General
 * Fixed the download cancellation state not being properly checked
@@ -43,10 +43,13 @@ See also [[Libs Changelog]].
 ### Client
 * Fixed client being stuck on loading screen after `kick` 
 * Fixed dynamic shaders memory leak and crash on some systems
+* Don't clear keystate when toggling console, this breaks any +commands and vstr scripts that use +commands whenever console is toggled
 
 ### Server
 ### Renderer
 * Made sure the render commands are properly aligned in memory
+* Forced `r_depthbits` range to 0-24 
+
 ### Mod
 #### General
 * Fixed `class` command 2nd weapon selection was always selecting best weapon
@@ -60,7 +63,7 @@ See also [[Libs Changelog]].
   * 3 -> 5 pts Killing objective carrier
   * 2 -> 3 pts Killing near TOI
 * Prevented gaining XP on self drop objective
-* Fixed crosshair alligments
+* Fixed crosshair alignment from center screen
 * Fixed crosshair blurrines effect when size was below 24px 
 
 #### Stability & Performance
@@ -73,6 +76,7 @@ See also [[Libs Changelog]].
 #### Graphics
 * Fixed blood flash alpha value overflowing normalized range
 * Fixed issue with wrong calculation of fov for hiding coronas
+* Used correct fov for corona frustum culling, which culled coronas at the sides of the screen too early on > 4:3 aspect ratio
 
 #### UI
 * Fixed `numericfield` keyhandler ignoring maxChars data
