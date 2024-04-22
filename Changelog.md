@@ -21,6 +21,7 @@ See also [[Libs Changelog]].
 #### Audio
 #### Graphics
 #### UI
+* Moved HUD editor tab from `Options/View` to `Options`
 #### Weapons
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
