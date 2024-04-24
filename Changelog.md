@@ -19,6 +19,7 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
+* Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 #### Stability & Performance
 #### Audio
 #### Graphics
