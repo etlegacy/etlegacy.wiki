@@ -19,12 +19,17 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
-* Allowed invisible comp to be selectable when all the layout (including invisible) are draw
+
 #### Stability & Performance
 #### Audio
 #### Graphics
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
+* HUD changes :
+  * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
+  * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
+* HUD Editor changes :
+  * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 #### Weapons
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
