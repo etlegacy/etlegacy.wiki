@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 #### Weapons
+* Reduced mg tank jiggle by half
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
