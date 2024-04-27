@@ -23,6 +23,7 @@ See also [[Libs Changelog]].
 * Added back log health pack pickup
 
 #### Stability & Performance
+* Fixed crash when activating `trigger_multiple` through `alertentity`
 #### Audio
 #### Graphics
 #### UI
