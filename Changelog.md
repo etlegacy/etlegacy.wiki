@@ -18,11 +18,11 @@ See also [[Libs Changelog]].
 * Allowed setting multisample to 16x for supersample antialiasing
 ### Mod
 #### General
-* Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
 * Used equivalent or best weapons on `ref putallies / putaxis` commands
 * Added back log health pack pickup
 
 #### Stability & Performance
+* Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
 * Fixed crash when activating `trigger_multiple` through `alertentity`
 #### Audio
 #### Graphics
