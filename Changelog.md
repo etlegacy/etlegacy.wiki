@@ -20,6 +20,7 @@ See also [[Libs Changelog]].
 #### General
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
 * Used equivalent or best weapons on `ref putallies / putaxis` commands
+* Added back log health pack pickup
 
 #### Stability & Performance
 #### Audio
