@@ -36,7 +36,7 @@ See also [[Libs Changelog]].
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 #### Weapons
 * Reduced mg tank jiggle by half
-* Changeed rifle grenade `fireDelayTime` from `100 to `0` ms
+* Changed rifle grenade `fireDelayTime` from `100 to `0` ms
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
