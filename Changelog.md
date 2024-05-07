@@ -25,7 +25,7 @@ See also [[Libs Changelog]].
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
 * Fixed crash when activating `trigger_multiple` through `alertentity`
 #### Audio
-* Changed landmines and satchel bounce effect (thx to ETPro asset)
+* Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
 #### Graphics
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
