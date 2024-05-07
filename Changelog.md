@@ -25,6 +25,7 @@ See also [[Libs Changelog]].
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
 * Fixed crash when activating `trigger_multiple` through `alertentity`
 #### Audio
+* Changed landmines and satchel bounce effect (thx to ETPro asset)
 #### Graphics
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
@@ -87,7 +88,6 @@ See also [[Libs Changelog]].
 #### Audio
 * Fixed artillery bomb falling sound not always playing
 * Removed `EV_GRENADE_BOUNCE` to artillery marker bombs (no sound played on bounce)
-* Changed landmines and satchel bounce effect (thx to ETPro asset)
 
 #### Graphics
 * Fixed blood flash alpha value overflowing normalized range
