@@ -87,6 +87,7 @@ See also [[Libs Changelog]].
 #### Audio
 * Fixed artillery bomb falling sound not always playing
 * Removed `EV_GRENADE_BOUNCE` to artillery marker bombs (no sound played on bounce)
+* Changed landmines and satchel bounce effect (thx to ETPro asset)
 
 #### Graphics
 * Fixed blood flash alpha value overflowing normalized range
