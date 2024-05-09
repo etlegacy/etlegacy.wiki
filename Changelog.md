@@ -20,15 +20,23 @@ See also [[Libs Changelog]].
 #### General
 * Used equivalent or best weapons on `ref putallies / putaxis` commands
 * Added back log health pack pickup
+* Fixed lean angles were not interpolated while spectating/demo playback.
+* Added `g_luaModuleList` cvar to list Lua modules to be loaded from the given file name
+* Increased the limit of loaded Lua modules from `18` to `64`
+* Fixed viewangles jittering when riding on movers
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
 * Fixed crash when activating `trigger_multiple` through `alertentity`
+* Fixed potential out of bounds read with `uiInfo.map/campaignList`
+
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
 #### Graphics
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
+* Added `timerReset` bind to `Controls/Advanced` menu 
+* Added default bind `N` to `timerReset`
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
