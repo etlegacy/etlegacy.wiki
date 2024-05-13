@@ -14,6 +14,7 @@ See also [[Libs Changelog]].
 #### Windows
 ### Client
 ### Server
+* Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
 ### Renderer
 * Allowed setting multisample to 16x for supersample antialiasing
 ### Mod
