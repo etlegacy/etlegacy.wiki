@@ -25,6 +25,7 @@ See also [[Libs Changelog]].
 * Added `g_luaModuleList` cvar to list Lua modules to be loaded from the given file name
 * Increased the limit of loaded Lua modules from `18` to `64`
 * Fixed viewangles jittering when riding on movers
+* Fixed bot doesn't received regular pistol on spawn
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
