@@ -35,6 +35,7 @@ See also [[Libs Changelog]].
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
 #### Graphics
+* Fixed incorrect impacts bullet for entities other than clients
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
 * Added `timerReset` bind to `Controls/Advanced` menu 
