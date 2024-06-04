@@ -36,10 +36,12 @@ See also [[Libs Changelog]].
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
 #### Graphics
 * Fixed incorrect impacts bullet for entities other than clients
+* Fixed TGA field order for auth & landmine filter icons, as they were drawn upside down on 2.60b clients.
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
 * Added `timerReset` bind to `Controls/Advanced` menu 
 * Added default bind `N` to `timerReset`
+* Fixed clickable rectangle area (butons, combo-box, ...) check being 1px too small 
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
