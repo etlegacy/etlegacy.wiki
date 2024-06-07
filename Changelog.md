@@ -43,6 +43,7 @@ See also [[Libs Changelog]].
 * Added `timerReset` bind to `Controls/Advanced` menu 
 * Added default bind `N` to `timerReset`
 * Fixed clickable rectangle area (butons, combo-box, ...) check being 1px too small 
+* Allowed disconnecting / exiting via 'Enter' key while related pop-up message show up
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
