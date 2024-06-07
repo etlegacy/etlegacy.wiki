@@ -31,6 +31,7 @@ See also [[Libs Changelog]].
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
 * Fixed crash when activating `trigger_multiple` through `alertentity`
 * Fixed potential out of bounds read with `uiInfo.map/campaignList`
+* Fixed `GetCurrentWeapon` lua hook could cause a crash if client is invalid
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
