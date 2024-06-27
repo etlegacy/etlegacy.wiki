@@ -26,6 +26,7 @@ See also [[Libs Changelog]].
 * Increased the limit of loaded Lua modules from `18` to `64`
 * Fixed viewangles jittering when riding on movers
 * Fixed bot doesn't received regular pistol on spawn
+* Fixed teleport bit not working when switching teams
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
