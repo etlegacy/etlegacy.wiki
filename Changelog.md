@@ -50,6 +50,11 @@ See also [[Libs Changelog]].
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
   * Changed default dynamic health color from white to `maincolor` and made it lerp
   * Fixed compass disappears while spectating a player
+  * Added four new crosshairs : 
+    * Vertical line with a dot
+    * X with a dot
+    * Square stroke
+    * Dot cross
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 #### Weapons
