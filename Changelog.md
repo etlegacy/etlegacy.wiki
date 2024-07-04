@@ -28,6 +28,8 @@ See also [[Libs Changelog]].
 * Fixed viewangles jittering when riding on movers
 * Fixed bot doesn't received regular pistol on spawn
 * Fixed teleport bit not working when switching teams
+* Fixed localent indexing to force creating new local entity wih negative value in `CG_RailTrail2`
+* Fixed erroneous invalid client print on give command
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
