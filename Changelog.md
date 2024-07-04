@@ -17,6 +17,7 @@ See also [[Libs Changelog]].
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
 ### Renderer
 * Allowed setting multisample to 16x for supersample antialiasing
+* Fixed potential Out of bound memory access in `RE_UploadCinematic`
 ### Mod
 #### General
 * Used equivalent or best weapons on `ref putallies / putaxis` commands
