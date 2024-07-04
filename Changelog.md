@@ -39,7 +39,9 @@ See also [[Libs Changelog]].
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
 #### Graphics
 * Fixed incorrect impacts bullet for entities other than clients
-* Fixed TGA field order for auth & landmine filter icons, as they were drawn upside down on 2.60b clients.
+* Fixed TGA field order for auth & landmine filter icons, as they were drawn upside down on 2.60b clients
+* Fixed flying rifle grenade on swapping / firing weapon
+* Fixed allied rank icons using wrong shaders
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
 * Added `timerReset` bind to `Controls/Advanced` menu 
