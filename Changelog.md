@@ -39,6 +39,7 @@ See also [[Libs Changelog]].
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
+* Fixed `'FIGHT!'` voice line when following someone
 #### Graphics
 * Fixed incorrect impacts bullet for entities other than clients
 * Fixed TGA field order for auth & landmine filter icons, as they were drawn upside down on 2.60b clients
