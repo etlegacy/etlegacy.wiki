@@ -68,6 +68,7 @@ See also [[Libs Changelog]].
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 * Debriefing HUD:
   * Fixed map description in map vote window going over actual text box
+  * Fixed map bias low precision computation
 #### Weapons
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
