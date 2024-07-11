@@ -45,6 +45,7 @@ See also [[Libs Changelog]].
 * Fixed TGA field order for auth & landmine filter icons, as they were drawn upside down on 2.60b clients
 * Fixed flying rifle grenade on swapping / firing weapon
 * Fixed allied rank icons using wrong shaders
+* Fixed burning wounded players causes permanent smoke with `burn` command
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
 * Added `timerReset` bind to `Controls/Advanced` menu 
