@@ -30,6 +30,7 @@ See also [[Libs Changelog]].
 * Fixed teleport bit not working when switching teams
 * Fixed localent indexing to force creating new local entity wih negative value in `CG_RailTrail2`
 * Fixed erroneous invalid client print on give command
+* Prevented callvote when warmup/game is about to end (less than 10 secondes remaining)
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
