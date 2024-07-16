@@ -13,6 +13,7 @@ See also [[Libs Changelog]].
 #### Unix
 #### Windows
 ### Client
+* Fixed pmove crash from tvgame
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
 ### Renderer
@@ -31,6 +32,7 @@ See also [[Libs Changelog]].
 * Fixed localent indexing to force creating new local entity wih negative value in `CG_RailTrail2`
 * Fixed erroneous invalid client print on give command
 * Prevented callvote when warmup/game is about to end (less than 10 secondes remaining)
+* Allowed non-negative `g_warmup` values, was capped at 11 secondes minimum
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -47,6 +49,9 @@ See also [[Libs Changelog]].
 * Fixed flying rifle grenade on swapping / firing weapon
 * Fixed allied rank icons using wrong shaders
 * Fixed burning wounded players causes permanent smoke with `burn` command
+* Reframe 1st person weapon animation
+  * Knife
+  * Mobile MG42 / Mobile Browning
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
 * Added `timerReset` bind to `Controls/Advanced` menu 
@@ -73,6 +78,7 @@ See also [[Libs Changelog]].
 #### Weapons
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
+* Fixed switch alternate weapons for mg and scoped weapons not being properly unset on revive
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
