@@ -33,6 +33,7 @@ See also [[Libs Changelog]].
 * Fixed erroneous invalid client print on give command
 * Prevented callvote when warmup/game is about to end (less than 10 secondes remaining)
 * Allowed non-negative `g_warmup` values, was capped at 11 secondes minimum
+* Added support for devmap-specific map autoexecs
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
