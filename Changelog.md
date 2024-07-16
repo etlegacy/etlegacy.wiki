@@ -53,7 +53,9 @@ See also [[Libs Changelog]].
 * Reframe 1st person weapon animation
   * Knife
   * Mobile MG42 / Mobile Browning
-* Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain
+* Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
+* Fixed climbing animations in 3rd person model
+
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
 * Added `timerReset` bind to `Controls/Advanced` menu 
