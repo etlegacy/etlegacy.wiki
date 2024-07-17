@@ -6,6 +6,8 @@ See also [[Libs Changelog]].
 ## 2.83.0 - June 2024
 
 ### Engine
+* Add `com_maxfpsMinimized` / `com_maxfpsUnfocused` cvars, for allowing clients to specify maxfps for either window states
+explicitly
 #### General
 #### Android
 #### Raspberry PI
