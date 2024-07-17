@@ -75,11 +75,18 @@ See also [[Libs Changelog]].
     * X with a dot
     * Square stroke
     * Dot cross
+  * Added HUD `No Countdown` style to `followtext` comp
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
-* Debriefing HUD:
+* Debriefing :
   * Fixed map description in map vote window going over actual text box
   * Fixed map bias low precision computation
+* Limbo : 
+  * Added hotkeys to navigate in limbo menu
+    * 1 / 2 / 3 key => Axis / Allies / Spec
+    * e / c / f / m / s key => engineer / covops / fieldops / medic / soldier
+    * tab key => toggle between primary and secondary weaponview
+    * enter / y => confirm choices
 #### Weapons
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
