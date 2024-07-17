@@ -16,6 +16,8 @@ explicitly
 #### Windows
 ### Client
 * Fixed pmove crash from tvgame
+* Fixed `clc.demo.demoName` being empty on demo playback
+* Fixed naming scheme used by `video` command with no arguments, which tries to insert the demo name in front of the automatic numbering
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
 ### Renderer
