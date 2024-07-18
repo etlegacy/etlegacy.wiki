@@ -22,7 +22,7 @@ explicitly
   * Note: Pipes video/audio to ffmpeg for video recording. If `ffmpeg` isn't part of `$PATH`, the executable must be placed next to the etl binary
   * Changed `cl_avidemo` cvar behaviour to only sets framerate for the classic screenshot-based avidemo
   * Added `cl_aviFrameRate` cvar to set framerate for video 
-  * Added `cl_aviPipeFormat` cvar to set `ffmpeg`command line
+  * Added `cl_aviPipeFormat` cvar to set `ffmpeg`command line, see `ffmpeg` documentation: https://ffmpeg.org/documentation.html
   * Added `cl_aviPipeExtension` cvar to override the default `.mp4` extension used by video-pipe
 
 ### Server
