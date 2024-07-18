@@ -25,6 +25,7 @@ explicitly
   * Added `cl_aviFrameRate` cvar to set framerate for video 
   * Added `cl_aviPipeFormat` cvar to set `ffmpeg`command line, see `ffmpeg` documentation: https://ffmpeg.org/documentation.html
   * Added `cl_aviPipeExtension` cvar to override the default `.mp4` extension used by video-pipe
+* Fixed TTF console font scaling with `r_scale`
 
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
