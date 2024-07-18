@@ -19,7 +19,7 @@ explicitly
 * Fixed `clc.demo.demoName` being empty on demo playback
 * Fixed naming scheme used by `video` command with no arguments, which tries to insert the demo name in front of the automatic numbering
 * Added video-pipe to pipe video/audio to `ffmpeg`
-  * Note: Pipes video/audio to ffmpeg for video recording. If ffmpeg isn't part of $PATH, the executable must be placed next to the etl binary
+  * Note: Pipes video/audio to ffmpeg for video recording. If `ffmpeg` isn't part of `$PATH`, the executable must be placed next to the etl binary
   * Changed `cl_avidemo` cvar behaviour to only sets framerate for the classic screenshot-based avidemo
   * Added `cl_aviFrameRate` cvar to set framerate for video 
   * Added `cl_aviPipeFormat` cvar to set `ffmpeg`command line
