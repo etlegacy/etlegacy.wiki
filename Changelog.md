@@ -49,6 +49,7 @@ See also [[Libs Changelog]].
 * Allowed non-negative `g_warmup` values, was capped at 11 secondes minimum
 * Added support for devmap-specific map autoexecs
 * Fixed excessive knockback on long range hit, due to fallback wasn't apply correctly on knockback computation
+* Fixed crash with `et.gentity_set` (64-bit Windows)
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
