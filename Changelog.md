@@ -104,6 +104,7 @@ explicitly
     * e / c / f / m / s key => engineer / covops / fieldops / medic / soldier
     * tab key => toggle between primary and secondary weaponview
     * enter / y => confirm choices
+  * Fixed limbo key handling on open weaponpanel case was not cleared properly
 #### Weapons
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
