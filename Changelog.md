@@ -8,8 +8,7 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 * Added `com_maxfpsMinimized` / `com_maxfpsUnfocused` cvars, for allowing clients to specify maxfps for either window states
-* Added lua support to ETLTV
-explicitly
+* Added lua support to ETLTV explicitly
 #### Android
 #### Raspberry PI
 #### MacOS
