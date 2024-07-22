@@ -70,6 +70,7 @@ explicitly
   * Mobile MG42 / Mobile Browning
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
+* Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
