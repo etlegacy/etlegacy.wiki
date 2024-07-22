@@ -69,6 +69,7 @@ explicitly
   * Knife
   * Mobile MG42 / Mobile Browning
   * Panzerfaust
+  * Flamethrower
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
@@ -100,10 +101,11 @@ explicitly
   * Fixed map bias low precision computation
 * Limbo : 
   * Added hotkeys to navigate in limbo menu
-    * 1 / 2 / 3 key => Axis / Allies / Spec
+    * 1 / 2 / 3 key         => Axis / Allies / Spec
     * e / c / f / m / s key => engineer / covops / fieldops / medic / soldier
-    * tab key => toggle between primary and secondary weaponview
-    * enter / y => confirm choices
+    * tab key               => toggle between primary and secondary weaponview
+    * enter / y  key        => confirm choices
+    * space key             => open weapon panel selection (then use 1-9 keys to select weapon)
   * Fixed limbo key handling on open weaponpanel case was not cleared properly
 #### Weapons
 * Reduced mg tank jiggle by half
