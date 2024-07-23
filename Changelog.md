@@ -52,6 +52,19 @@ See also [[Libs Changelog]].
 * Added support for devmap-specific map autoexecs
 * Fixed excessive knockback on long range hit, due to fallback wasn't apply correctly on knockback computation
 * Fixed crash with `et.gentity_set` (64-bit Windows)
+* Extended `give` commands : 
+  * Added `give skill` none to reset skills
+  * Added `give hp` as an alias for give health
+  * Added `give health` none to damage a player`s health to 0
+  * Added `give weapon` as an alias for give weapons
+  * Added `give weapon <number>` to give only a specific weapon instead of all
+  * Changed `give all` to give up to 'maxammo' for each weapon, previously gave forced 9999 ammo for each weapon
+  * Changed `give ammo` now only giving up to 'maxammo' for each weapon, previously gave forced 9999 ammo for each weapon
+  * Changed `give ammo -9999` now caps the ammo at 0 instead of setting player ammo to negative values
+  * Added `give ammo all` to force 9999 ammo for each weapon
+  * Added `give ammo clip` to give a clip worth of ammo to each weapon
+  * Added `give ammo none` to remove all ammo and empty all clips from each weapon
+  * Made plain `give` to show most available combinations
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
