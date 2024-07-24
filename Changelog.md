@@ -71,6 +71,7 @@ See also [[Libs Changelog]].
 * Fixed crash when activating `trigger_multiple` through `alertentity`
 * Fixed potential out of bounds read with `uiInfo.map/campaignList`
 * Fixed `GetCurrentWeapon` lua hook could cause a crash if client is invalid
+* Fixed player getting stuck on spectator spawn point due to `r.currentOrigin` was not updated / reset for spectators
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
