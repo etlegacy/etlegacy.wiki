@@ -91,6 +91,7 @@ See also [[Libs Changelog]].
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
+* Made `Smoke Bomb` puff direction deterministic
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
