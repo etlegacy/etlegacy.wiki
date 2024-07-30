@@ -88,6 +88,7 @@ See also [[Libs Changelog]].
   * Mobile MG42 / Mobile Browning
   * Panzerfaust
   * Flamethrower
+  * Mortars
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
@@ -114,6 +115,7 @@ See also [[Libs Changelog]].
     * Square stroke
     * Dot cross
   * Added HUD `No Countdown` style to `followtext` comp
+  * Replaced `|` to separate akimbo ammo with `:`, so it will no break vertical alignment
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 * Debriefing :
