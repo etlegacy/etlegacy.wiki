@@ -101,6 +101,7 @@ See also [[Libs Changelog]].
 * Allowed disconnecting / exiting via 'Enter' key while related pop-up message show up
 * Fixed aspect ratio correction for limbo/debriefing mouse movement
 * Fixed mouse cursor if menu bypasses mouse input by properly hiding it
+* Fixed potentially invisible cursor during intermission
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
