@@ -65,6 +65,7 @@ See also [[Libs Changelog]].
   * Added `give ammo clip` to give a clip worth of ammo to each weapon
   * Added `give ammo none` to remove all ammo and empty all clips from each weapon
   * Made plain `give` to show most available combinations
+* Fixed ammo/medpick pack throwing can be pick it up at a 45° YAW angle
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
