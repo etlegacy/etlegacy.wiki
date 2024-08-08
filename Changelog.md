@@ -116,6 +116,7 @@ See also [[Libs Changelog]].
     * Dot cross
   * Added HUD `No Countdown` style to `followtext` comp
   * Replaced `|` to separate akimbo ammo with `:`, so it will no break vertical alignment
+  * Added `Needle` style to add a needle on the chargebar indicating when the next charge is ready to be used
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 * Debriefing :
