@@ -93,6 +93,7 @@ See also [[Libs Changelog]].
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
 * Made `Smoke Bomb` puff direction deterministic
+* Fixed Akimbo post-reload firing animation
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
