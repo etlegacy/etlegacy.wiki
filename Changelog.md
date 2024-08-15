@@ -137,6 +137,7 @@ See also [[Libs Changelog]].
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
 * Fixed switch alternate weapons for mg and scoped weapons not being properly unset on revive
+* Fixed flamethrower DPS increased with higher `sv_fps` by normalizing flamethrower damage to default `sv_fps 20`
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
