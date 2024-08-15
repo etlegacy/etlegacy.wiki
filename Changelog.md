@@ -106,6 +106,7 @@ See also [[Libs Changelog]].
 * Fixed aspect ratio correction for limbo/debriefing mouse movement
 * Fixed mouse cursor if menu bypasses mouse input by properly hiding it
 * Fixed potentially invisible cursor during intermission
+* Fixed replay menu path resetting when re-opening the menu
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
@@ -138,6 +139,7 @@ See also [[Libs Changelog]].
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
 * Fixed switch alternate weapons for mg and scoped weapons not being properly unset on revive
 * Fixed flamethrower DPS increased with higher `sv_fps` by normalizing flamethrower damage to default `sv_fps 20`
+* Fixed `weapprev` not working while holding silenced akimbo pistols
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
