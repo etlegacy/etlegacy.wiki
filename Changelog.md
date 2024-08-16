@@ -10,7 +10,6 @@ See also [[Libs Changelog]].
 * Added `com_maxfpsMinimized` / `com_maxfpsUnfocused` cvars, for allowing clients to specify maxfps for either window states
 * Added lua support to ETLTV explicitly
 * Fixed 64-bit VM_Call/SystemCall argument expansion
-* Fixed incorrect constants used for `GL_RGB` and `GL_RGBA`, which caused them to display as `????`
 #### Android
 #### Raspberry PI
 #### MacOS
@@ -37,7 +36,8 @@ See also [[Libs Changelog]].
 ### Renderer
 * Allowed setting multisample to 16x for supersample antialiasing
 * Fixed potential Out of bound memory access in `RE_UploadCinematic`
-* Fixed a crash with high PNG screenshoot resolution by using hunk memory instead of zone memory for allocating PNG screenshot data 
+* Fixed a crash with high PNG screenshoot resolution by using hunk memory instead of zone memory for allocating PNG screenshot data
+* Fixed incorrect constants used for `GL_RGB` and `GL_RGBA`, which caused them to display as `????`
 ### Mod
 #### General
 * Used equivalent or best weapons on `ref putallies / putaxis` commands
