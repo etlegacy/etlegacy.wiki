@@ -17,7 +17,7 @@ See also [[Libs Changelog]].
 #### MacOS
 #### Unix
 #### Windows
-* Fixeed 64-bit Windows using incorrect path in `VM_DllSyscall` as `__x86_64__` wasn't defined on Windows
+* Fixed 64-bit Windows using incorrect path in `VM_DllSyscall` as `__x86_64__` wasn't defined on Windows
 ### Client
 * Fixed pmove crash from tvgame
 * Fixed `clc.demo.demoName` being empty on demo playback
