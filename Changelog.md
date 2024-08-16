@@ -133,6 +133,7 @@ See also [[Libs Changelog]].
 * Debriefing :
   * Fixed map description in map vote window going over actual text box
   * Fixed map bias low precision computation
+  * Changed popularity color transition to red (0%), yellow (50%), green (100%) gradiant (depending of popularity)
 * Limbo : 
   * Added hotkeys to navigate in limbo menu
     * 1 / 2 / 3 key         => Axis / Allies / Spec
