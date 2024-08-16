@@ -10,6 +10,7 @@ See also [[Libs Changelog]].
 * Added `com_maxfpsMinimized` / `com_maxfpsUnfocused` cvars, for allowing clients to specify maxfps for either window states
 * Added lua support to ETLTV explicitly
 * Fixed 64-bit VM_Call/SystemCall argument expansion
+* Fixed incorrect constants used for `GL_RGB` and `GL_RGBA`, which caused them to display as `????`
 #### Android
 #### Raspberry PI
 #### MacOS
