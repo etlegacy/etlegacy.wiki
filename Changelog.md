@@ -29,6 +29,7 @@ See also [[Libs Changelog]].
   * Added `cl_aviPipeExtension` cvar to override the default `.mp4` extension used by video-pipe
 * Fixed TTF console font scaling with `r_scale`
 * Added `con_scale` cvar (0.5 to 4) to scale console text size
+* Fixed `r_mode -2` resolution detection on non-primary display
 
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
