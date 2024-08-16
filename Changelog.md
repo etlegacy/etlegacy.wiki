@@ -35,6 +35,7 @@ See also [[Libs Changelog]].
 ### Renderer
 * Allowed setting multisample to 16x for supersample antialiasing
 * Fixed potential Out of bound memory access in `RE_UploadCinematic`
+* Fixed a crash with high PNG screenshoot resolution by using hunk memory instead of zone memory for allocating PNG screenshot data 
 ### Mod
 #### General
 * Used equivalent or best weapons on `ref putallies / putaxis` commands
