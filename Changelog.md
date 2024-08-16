@@ -10,6 +10,7 @@ See also [[Libs Changelog]].
 * Added `com_maxfpsMinimized` / `com_maxfpsUnfocused` cvars, for allowing clients to specify maxfps for either window states
 * Added lua support to ETLTV explicitly
 * Fixed 64-bit VM_Call/SystemCall argument expansion
+* Fixed a crash when sorting `etmain/fs_game` directories which are not present
 #### Android
 #### Raspberry PI
 #### MacOS
