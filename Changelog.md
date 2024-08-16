@@ -38,6 +38,8 @@ See also [[Libs Changelog]].
 * Fixed potential Out of bound memory access in `RE_UploadCinematic`
 * Fixed a crash with high PNG screenshoot resolution by using hunk memory instead of zone memory for allocating PNG screenshot data
 * Fixed incorrect constants used for `GL_RGB` and `GL_RGBA`, which caused them to display as `????`
+* Fixed `imagelist` over/underflow on some maps
+
 ### Mod
 #### General
 * Used equivalent or best weapons on `ref putallies / putaxis` commands
