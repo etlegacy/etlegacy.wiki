@@ -74,6 +74,7 @@ See also [[Libs Changelog]].
   * Made plain `give` to show most available combinations
 * Fixed ammo/medpick pack throwing can be pick it up at a 45° YAW angle
 * Made medic's passive heal deterministic by resetting and pausing the regen timer on max health
+* Fixed incorrect `lastPlayed` increment on never played map
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
