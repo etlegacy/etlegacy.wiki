@@ -147,6 +147,7 @@ See also [[Libs Changelog]].
 * Fixed switch alternate weapons for mg and scoped weapons not being properly unset on revive
 * Fixed flamethrower DPS increased with higher `sv_fps` by normalizing flamethrower damage to default `sv_fps 20`
 * Fixed `weapprev` not working while holding silenced akimbo pistols
+* Fixed flamethrower flame chunck visibility on 2 last flames sprites, so it keep visible until the flame gone
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
