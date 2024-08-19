@@ -32,6 +32,8 @@ See also [[Libs Changelog]].
 * Fixed TTF console font scaling with `r_scale`
 * Added `con_scale` cvar (0.5 to 4) to scale console text size
 * Fixed `r_mode -2` resolution detection on non-primary display
+* Improved `timedemo` output by adding min / max / 99th percentile / 99.9th percentile minimum framerate and Stability which represents the % of frames that were rendered at or above `com_maxfps` value
+* Added `benchmark` command - wrapper command that executes `timedemo 1; demo <demoname>`
 
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
