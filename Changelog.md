@@ -11,7 +11,7 @@ See also [[Libs Changelog]].
 * Added lua support to ETLTV explicitly
 * Fixed 64-bit VM_Call/SystemCall argument expansion
 * Fixed a crash when sorting `etmain/fs_game` directories which are not present
-* Ensured correct 4-byte alignment for IPv4 addresses
+* Enhanced IPv4 / IPv6 internal usage
 #### Android
 #### Raspberry PI
 #### MacOS
