@@ -108,6 +108,7 @@ See also [[Libs Changelog]].
 * Made `Smoke Bomb` puff direction deterministic
 * Fixed Akimbo post-reload firing animation
 * Added missing shader for orange vchat sprite (fire in the hole)
+* Fixed smoke sprites not fading out correctly 
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
