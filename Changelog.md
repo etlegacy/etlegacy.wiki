@@ -78,6 +78,7 @@ See also [[Libs Changelog]].
 * Made medic's passive heal deterministic by resetting and pausing the regen timer on max health
 * Fixed incorrect `lastPlayed` increment on never played map
 * Fixed warmup annoucement weren't played when `warmuptitle` comp was invisible
+* Allowed `obj` command during intermission
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -98,6 +99,8 @@ See also [[Libs Changelog]].
 * Fixed burning wounded players causes permanent smoke with `burn` command
 * Reframe 1st person weapon animation
   * Knife
+  * Pliers
+  * MP40 / Thompson
   * Mobile MG42 / Mobile Browning
   * Panzerfaust
   * Flamethrower
