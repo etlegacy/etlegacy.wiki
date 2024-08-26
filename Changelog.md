@@ -138,6 +138,7 @@ See also [[Libs Changelog]].
   * Added HUD `No Countdown` style to `followtext` comp
   * Replaced `|` to separate akimbo ammo with `:`, so it will no break vertical alignment
   * Added `Needle` style to add a needle on the chargebar indicating when the next charge is ready to be used
+  * Added `Needle` style to health bar showing HP bonus from medics count in team
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
 * Debriefing :
