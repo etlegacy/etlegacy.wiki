@@ -114,6 +114,10 @@ See also [[Libs Changelog]].
 * Added missing shader for orange vchat sprite (fire in the hole)
 * Fixed smoke sprites not fading out correctly
 * Increased `Bazooka` barrel smoke time after firing to match the duration before the weapon can be switched off
+* Fixed rifle muzzle flash alignment
+* Fixed kar98 silencer silencer alignment
+* Fixed kar98 brass ejection alignment
+* Fixed rifle disappearing for a brief time right after unscoping
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
