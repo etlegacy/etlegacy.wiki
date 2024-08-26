@@ -101,6 +101,7 @@ See also [[Libs Changelog]].
   * Knife
   * Pliers
   * MP40 / Thompson
+  * Garand / K43 + scoped version
   * Mobile MG42 / Mobile Browning
   * Panzerfaust
   * Flamethrower
