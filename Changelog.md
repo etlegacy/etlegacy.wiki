@@ -111,7 +111,8 @@ See also [[Libs Changelog]].
 * Made `Smoke Bomb` puff direction deterministic
 * Fixed Akimbo post-reload firing animation
 * Added missing shader for orange vchat sprite (fire in the hole)
-* Fixed smoke sprites not fading out correctly 
+* Fixed smoke sprites not fading out correctly
+* Increased `Bazooka` barrel smoke time after firing to match the duration before the weapon can be switched off
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
