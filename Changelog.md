@@ -159,6 +159,8 @@ See also [[Libs Changelog]].
   * Fixed map description in map vote window going over actual text box
   * Fixed map bias low precision computation
   * Changed popularity color transition to red (0%), yellow (50%), green (100%) gradiant (depending of popularity)
+  * Moved prestige note into tooltip, allowing hit region draw to always displayed
+  * Added a 2nd clic check to collect prestige button to confirm the choice
 * Limbo : 
   * Added hotkeys to navigate in limbo menu
     * 1 / 2 / 3 key         => Axis / Allies / Spec
