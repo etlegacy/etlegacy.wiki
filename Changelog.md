@@ -97,7 +97,7 @@ See also [[Libs Changelog]].
 * Fixed flying rifle grenade on swapping / firing weapon
 * Fixed allied rank icons using wrong shaders
 * Fixed burning wounded players causes permanent smoke with `burn` command
-* Reframe 1st person weapon animation
+* Reframe some 1st person weapon animation
   * Knife
   * Pliers
   * MP40 / Thompson
@@ -106,6 +106,10 @@ See also [[Libs Changelog]].
   * Panzerfaust
   * Flamethrower
   * Mortars
+* Reframe 3rd person weapon animation
+  * MG42 Reload Anim
+  * SMGs or Pistols Reload while jumping
+  * Jump animation on landing on the ground (was hovering/gliding player on short distance)
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
@@ -130,6 +134,7 @@ See also [[Libs Changelog]].
 * Fixed mouse cursor if menu bypasses mouse input by properly hiding it
 * Fixed potentially invisible cursor during intermission
 * Fixed replay menu path resetting when re-opening the menu
+* Fixed focused edit/numericfield not drawing tooltips
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
