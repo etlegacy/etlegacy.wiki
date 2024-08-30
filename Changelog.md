@@ -79,6 +79,7 @@ See also [[Libs Changelog]].
 * Fixed incorrect `lastPlayed` increment on never played map
 * Fixed warmup annoucement weren't played when `warmuptitle` comp was invisible
 * Allowed `obj` command during intermission
+* Fixed crash if `et.G_Damage` is called with a weapon MOD
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
