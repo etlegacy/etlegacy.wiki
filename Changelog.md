@@ -154,6 +154,7 @@ See also [[Libs Changelog]].
   * Added `Needle` style to health bar showing HP bonus from medics count in team
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
+  * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
 * Debriefing :
   * Fixed map description in map vote window going over actual text box
   * Fixed map bias low precision computation
