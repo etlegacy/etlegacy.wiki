@@ -110,6 +110,7 @@ See also [[Libs Changelog]].
   * MG42 Reload Anim
   * SMGs or Pistols Reload while jumping
   * Jump animation on landing on the ground (was hovering/gliding player on short distance)
+  * Skip reload animations for Panzer and Flamer as there is no reload at all
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
