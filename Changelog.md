@@ -76,7 +76,7 @@ See also [[Libs Changelog]].
   * Made plain `give` to show most available combinations
 * Fixed ammo/medpick pack throwing can be pick it up at a 45° YAW angle
 * Made medic's passive heal deterministic by resetting and pausing the regen timer on max health
-* Fixed incorrect `lastPlayed` increment on never played map
+* Fixed map vote incorrect `lastPlayed` increment on never played map
 * Fixed warmup annoucement weren't played when `warmuptitle` comp was invisible
 * Allowed `obj` command during intermission
 * Fixed `g_maxGameClients` interaction with `class` command was forcing player to spectator if team is full
@@ -88,6 +88,7 @@ See also [[Libs Changelog]].
 * Fixed `GetCurrentWeapon` lua hook could cause a crash if client is invalid
 * Fixed player getting stuck on spectator spawn point due to `r.currentOrigin` was not updated / reset for spectators
 * Fixed crash if `et.G_Damage` is called with a weapon MOD
+* Fixed disconnecting player crashes other player watching him in multiview
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
@@ -139,6 +140,7 @@ See also [[Libs Changelog]].
 * Fixed potentially invisible cursor during intermission
 * Fixed replay menu path resetting when re-opening the menu
 * Fixed focused edit/numericfield not drawing tooltips
+* Turned off `Force colors` popup message flag for default Shoutcaster HUD
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
