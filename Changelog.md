@@ -79,7 +79,7 @@ See also [[Libs Changelog]].
 * Fixed incorrect `lastPlayed` increment on never played map
 * Fixed warmup annoucement weren't played when `warmuptitle` comp was invisible
 * Allowed `obj` command during intermission
-* Fixed crash if `et.G_Damage` is called with a weapon MOD
+* Fixed `g_maxGameClients` interaction with `class` command was forcing player to spectator if team is full
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -87,6 +87,7 @@ See also [[Libs Changelog]].
 * Fixed potential out of bounds read with `uiInfo.map/campaignList`
 * Fixed `GetCurrentWeapon` lua hook could cause a crash if client is invalid
 * Fixed player getting stuck on spectator spawn point due to `r.currentOrigin` was not updated / reset for spectators
+* Fixed crash if `et.G_Damage` is called with a weapon MOD
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
