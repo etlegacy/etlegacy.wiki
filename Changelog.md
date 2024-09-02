@@ -115,6 +115,7 @@ See also [[Libs Changelog]].
   * Jump animation on landing on the ground (was hovering/gliding player on short distance)
   * Skip reload animations for Panzer and Flamer as there is no reload at all
   * Fixed grenade priming torso anim while jumping was not played
+  * Fixed strafeleft animation with binoculars
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
