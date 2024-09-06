@@ -37,6 +37,7 @@ See also [[Libs Changelog]].
 
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
+* Added possibility to watch `tv_84` demos on client (listen server)
 ### Renderer
 * Allowed setting multisample to 16x for supersample antialiasing
 * Fixed potential Out of bound memory access in `RE_UploadCinematic`
@@ -115,7 +116,9 @@ See also [[Libs Changelog]].
   * Jump animation on landing on the ground (was hovering/gliding player on short distance)
   * Skip reload animations for Panzer and Flamer as there is no reload at all
   * Fixed grenade priming torso anim while jumping was not played
-  * Fixed strafeleft animation with binoculars
+  * Fixed strafeleft and proned zooming binoc animation with binoculars
+  * Fixed pliers animation was not looping and therefore caused jarring torso moves
+  * Showed weapons while climbing
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
@@ -129,6 +132,7 @@ See also [[Libs Changelog]].
 * Fixed kar98 brass ejection alignment
 * Fixed rifle disappearing for a brief time right after unscoping
 * Fixed Scoped Garand's Magazine was missing
+* Fixed some particle effects with `MissileCam` on 
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
