@@ -81,6 +81,7 @@ See also [[Libs Changelog]].
 * Fixed warmup annoucement weren't played when `warmuptitle` comp was invisible
 * Allowed `obj` command during intermission
 * Fixed `g_maxGameClients` interaction with `class` command was forcing player to spectator if team is full
+* Added `cg_weapaltMgAutoProne` cvar to automatically prone on `weapalt` command with settable weapon (MG42, browning...)
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
