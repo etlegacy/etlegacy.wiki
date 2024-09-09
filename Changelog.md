@@ -110,6 +110,7 @@ See also [[Libs Changelog]].
   * Panzerfaust
   * Flamethrower
   * Mortars
+* Added priority system for 3rd persons animations
 * Reframe 3rd person weapon animation
   * MG42 Reload Anim
   * SMGs or Pistols Reload while jumping
@@ -119,6 +120,11 @@ See also [[Libs Changelog]].
   * Fixed strafeleft and proned zooming binoc animation with binoculars
   * Fixed pliers animation was not looping and therefore caused jarring torso moves
   * Showed weapons while climbing
+  * Fixed touching ground now outprioritizes jumping animations (instead of jump-hovering while already on the ground)
+  * Fixed run-jumping into a ladder was causing the ladder animation now to outprioritize the still playing jumping animation
+  * Fixed priming grenades now outprioritizes raising grenades
+  * Fixed attack knife animation now outprioritizes raising the knife
+
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
