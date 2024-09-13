@@ -154,6 +154,7 @@ See also [[Libs Changelog]].
 * Fixed replay menu path resetting when re-opening the menu
 * Fixed focused edit/numericfield not drawing tooltips
 * Turned off `Force colors` popup message flag for default Shoutcaster HUD
+* Added `cg_drawHintFade` to control hint icon fade time, default to 250ms
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
@@ -173,6 +174,8 @@ See also [[Libs Changelog]].
   * Fixed `XPgain` popup doesn't stack up properly in some cases
   * Added health bar and name of medic targeted by view camera when waiting for revive
   * Added `Explosive Owner` style to `crosshairName` comp, showing primed dynamite / mines and satchel owner
+  * Reduced hint icon fade time from 1000ms to 250ms
+  * Reduced crosshair info fade time from 1000ms to 250ms
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
