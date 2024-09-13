@@ -82,6 +82,7 @@ See also [[Libs Changelog]].
 * Allowed `obj` command during intermission
 * Fixed `g_maxGameClients` interaction with `class` command was forcing player to spectator if team is full
 * Added `cg_weapaltMgAutoProne` cvar to automatically prone on `weapalt` command with settable weapon (MG42, browning...)
+* Removed `G_MISC_CROSSHAIR_DYNAMITE (8)` and `G_MISC_CROSSHAIR_LANDMINE (16)` values from `g_misc` cvar
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -170,6 +171,8 @@ See also [[Libs Changelog]].
   * Added `Needle` style to health bar showing HP bonus from medics count in team
   * Fixed weapon obituary icon missalignment
   * Fixed `XPgain` popup doesn't stack up properly in some cases
+  * Added health bar and name of medic targeted by view camera when waiting for revive
+  * Added `Explosive Owner` style to `crosshairName` comp, showing primed dynamite / mines and satchel owner
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
