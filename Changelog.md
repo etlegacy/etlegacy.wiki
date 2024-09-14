@@ -177,6 +177,7 @@ See also [[Libs Changelog]].
   * Reduced hint icon fade time from 1000ms to 250ms
   * Reduced crosshair info fade time from 1000ms to 250ms
   * Added `cursorhintstext` comp to show the hint cursor value as percentage 
+  * Added 100% hint indicator on task completed (construction done, steal uniform, arming/disarming dynamite/landmine)
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
