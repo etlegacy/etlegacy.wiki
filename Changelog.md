@@ -98,6 +98,7 @@ See also [[Libs Changelog]].
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
 * Fixed `'FIGHT!'` voice line when following someone
 * Fixed announce `'Prepare To Fight'` voice line with `g_doWarmup 1`
+
 #### Graphics
 * Fixed incorrect impacts bullet for entities other than clients
 * Fixed TGA field order for auth & landmine filter icons, as they were drawn upside down on 2.60b clients
@@ -127,6 +128,7 @@ See also [[Libs Changelog]].
   * Fixed run-jumping into a ladder was causing the ladder animation now to outprioritize the still playing jumping animation
   * Fixed priming grenades now outprioritizes raising grenades
   * Fixed attack knife animation now outprioritizes raising the knife
+  * Changed knife animation to be holded hunder hand instead of pistol style
 
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
