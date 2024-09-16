@@ -130,6 +130,7 @@ See also [[Libs Changelog]].
   * Fixed attack knife animation now outprioritizes raising the knife
   * Changed knife animation to be holded hunder hand instead of pistol style
   * Fixed attaching / detaching rifle grenades
+  * Fixed `no power` animation when player is proned as torso will change as standing animation
 
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
