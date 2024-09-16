@@ -158,6 +158,7 @@ See also [[Libs Changelog]].
 * Fixed focused edit/numericfield not drawing tooltips
 * Turned off `Force colors` popup message flag for default Shoutcaster HUD
 * Added `cg_drawHintFade` to control hint icon fade time, default to 250ms
+* Fixed binding for `timerReset` command from controls menu
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
