@@ -84,6 +84,9 @@ See also [[Libs Changelog]].
 * Added `cg_weapaltMgAutoProne` cvar to automatically prone on `weapalt` command with settable weapon (MG42, browning...)
 * Removed `G_MISC_CROSSHAIR_DYNAMITE (8)` and `G_MISC_CROSSHAIR_LANDMINE (16)` values from `g_misc` cvar
 * Added `et_Chat` Lua hook
+* Added kill assist system, granding 0 to 3 battle sense pts depending of the ammount max health damage inflicted. Up to 4 players to be rewarded on the same target
+* Added team bleeding complaint, customizable with `g_teambleedComplaint` cvar with value in percetage of team bled between 0-100. Negative value disable it.
+
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -131,7 +134,6 @@ See also [[Libs Changelog]].
   * Changed knife animation to be holded hunder hand instead of pistol style
   * Fixed attaching / detaching rifle grenades
   * Fixed `no power` animation when player is proned as torso will change as standing animation
-
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
