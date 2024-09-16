@@ -129,6 +129,7 @@ See also [[Libs Changelog]].
   * Fixed priming grenades now outprioritizes raising grenades
   * Fixed attack knife animation now outprioritizes raising the knife
   * Changed knife animation to be holded hunder hand instead of pistol style
+  * Fixed attaching / detaching rifle grenades
 
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
@@ -206,6 +207,7 @@ See also [[Libs Changelog]].
 * Fixed flamethrower DPS increased with higher `sv_fps` by normalizing flamethrower damage to default `sv_fps 20`
 * Fixed `weapprev` not working while holding silenced akimbo pistols
 * Fixed flamethrower flame chunck visibility on 2 last flames sprites, so it keep visible until the flame gone
+* Fixed double satchel exploit with fast weapon switch
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
