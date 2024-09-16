@@ -83,6 +83,7 @@ See also [[Libs Changelog]].
 * Fixed `g_maxGameClients` interaction with `class` command was forcing player to spectator if team is full
 * Added `cg_weapaltMgAutoProne` cvar to automatically prone on `weapalt` command with settable weapon (MG42, browning...)
 * Removed `G_MISC_CROSSHAIR_DYNAMITE (8)` and `G_MISC_CROSSHAIR_LANDMINE (16)` values from `g_misc` cvar
+* Added `et_Chat` Lua hook
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
