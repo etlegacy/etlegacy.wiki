@@ -87,7 +87,6 @@ See also [[Libs Changelog]].
 * Added kill assist system, granding 0 to 3 battle sense pts depending of the ammount max health damage inflicted. Up to 4 players to be rewarded on the same target
 * Added team bleeding complaint, customizable with `g_teambleedComplaint` cvar with value in percetage of team bled between 0-100. Negative value disable it.
 
-
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
 * Fixed crash when activating `trigger_multiple` through `alertentity`
@@ -117,6 +116,7 @@ See also [[Libs Changelog]].
   * Panzerfaust
   * Flamethrower
   * Mortars
+  * Syringe
 * Added priority system for 3rd persons animations
 * Reframe 3rd person weapon animation
   * MG42 Reload Anim
@@ -134,6 +134,8 @@ See also [[Libs Changelog]].
   * Changed knife animation to be holded hunder hand instead of pistol style
   * Fixed attaching / detaching rifle grenades
   * Fixed `no power` animation when player is proned as torso will change as standing animation
+  * Added a missing firing animation for Bazooka
+  * Reframed both RAISE animations for PF and Bazooka to have less weapon clipping through the body and a smoother transition towards idle/fire
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
@@ -163,6 +165,7 @@ See also [[Libs Changelog]].
 * Turned off `Force colors` popup message flag for default Shoutcaster HUD
 * Added `cg_drawHintFade` to control hint icon fade time, default to 250ms
 * Fixed binding for `timerReset` command from controls menu
+* Fixed menufile fallback case was not working if custom menufile wasn't founded
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
