@@ -151,6 +151,7 @@ See also [[Libs Changelog]].
 * Fixed Scoped Garand's Magazine was missing
 * Fixed some particle effects with `MissileCam` on
 * Fixed weapon smoke upon respawning and switching weapon by resetting it
+* Fixed MG42 bipod wasn't deployed
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
