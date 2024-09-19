@@ -149,7 +149,8 @@ See also [[Libs Changelog]].
 * Fixed kar98 brass ejection alignment
 * Fixed rifle disappearing for a brief time right after unscoping
 * Fixed Scoped Garand's Magazine was missing
-* Fixed some particle effects with `MissileCam` on 
+* Fixed some particle effects with `MissileCam` on
+* Fixed weapon smoke upon respawning and switching weapon by resetting it
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
