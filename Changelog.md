@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.83.0 - June 2024
+## 2.83.0 - Soon 2024
 
 ### Engine
 #### General
@@ -166,6 +166,7 @@ See also [[Libs Changelog]].
 * Added `cg_drawHintFade` to control hint icon fade time, default to 250ms
 * Fixed binding for `timerReset` command from controls menu
 * Fixed menufile fallback case was not working if custom menufile wasn't founded
+* Changed `cg_commandMapTime` cvar default value from 250 to 0 for quicker map look at
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
@@ -206,6 +207,7 @@ See also [[Libs Changelog]].
     * enter / y  key        => confirm choices
     * space key             => open weapon panel selection (then use 1-9 keys to select weapon)
   * Fixed limbo key handling on open weaponpanel case was not cleared properly
+  * Changed Team/Class and XP Counter speed roll to be faster
 #### Weapons
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
