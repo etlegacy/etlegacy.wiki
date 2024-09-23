@@ -87,6 +87,8 @@ See also [[Libs Changelog]].
 * Added `et_Chat` Lua hook
 * Added kill assist system, granding 0 to 3 battle sense pts depending of the ammount max health damage inflicted. Up to 4 players to be rewarded on the same target
 * Added team bleeding complaint, customizable with `g_teambleedComplaint` cvar with value in percetage of team bled between 0-100. Negative value disable it.
+* Added `cg_spritesFollowHeads` cvar to makes player icons (revive icon etc.) to follow player heads when they are downed
+* Added 'g_debugEvents' cvar to log server events server side
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -213,6 +215,8 @@ See also [[Libs Changelog]].
     * space key             => open weapon panel selection (then use 1-9 keys to select weapon)
   * Fixed limbo key handling on open weaponpanel case was not cleared properly
   * Changed Team/Class and XP Counter speed roll to be faster
+  * Removed plus-/minusButton from maps buttons panel
+  * Changed AUTOSPAWN text to clarify this is about spawnpoints, instead of spawning behavior
 #### Weapons
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
