@@ -104,6 +104,7 @@ See also [[Libs Changelog]].
 * Fixed `'FIGHT!'` voice line when following someone
 * Fixed announce `'Prepare To Fight'` voice line with `g_doWarmup 1`
 * Made sure weapon sounds stop on death (such as reload sounds)
+* Added `noAmmoSound` when trying to switch to empty weapon
 
 #### Graphics
 * Fixed incorrect impacts bullet for entities other than clients
