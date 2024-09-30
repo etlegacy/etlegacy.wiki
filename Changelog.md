@@ -141,6 +141,7 @@ See also [[Libs Changelog]].
   * Fixed `no power` animation when player is proned as torso will change as standing animation
   * Added a missing firing animation for Bazooka
   * Reframed both RAISE animations for PF and Bazooka to have less weapon clipping through the body and a smoother transition towards idle/fire
+  * Fixed 3P landmine model orientation and position on hand
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
