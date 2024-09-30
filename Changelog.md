@@ -98,6 +98,7 @@ See also [[Libs Changelog]].
 * Fixed player getting stuck on spectator spawn point due to `r.currentOrigin` was not updated / reset for spectators
 * Fixed crash if `et.G_Damage` is called with a weapon MOD
 * Fixed disconnecting player crashes other player watching him in multiview
+* Improved slightly `G_TempTraceIgnoreEntities` detection
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
