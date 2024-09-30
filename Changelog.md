@@ -227,6 +227,7 @@ See also [[Libs Changelog]].
 * Fixed `weapprev` not working while holding silenced akimbo pistols
 * Fixed flamethrower flame chunck visibility on 2 last flames sprites, so it keep visible until the flame gone
 * Fixed double satchel exploit with fast weapon switch
+* Changed Sten/MP34 now do not produce bullet tracers. This gives them a unique characteristic and buffs them by not automatically giving away the player's position.
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
