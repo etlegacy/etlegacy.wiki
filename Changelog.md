@@ -76,7 +76,7 @@ See also [[Libs Changelog]].
   * Added `give ammo clip` to give a clip worth of ammo to each weapon
   * Added `give ammo none` to remove all ammo and empty all clips from each weapon
   * Made plain `give` to show most available combinations
-* Fixed ammo/medpick pack throwing can be pick it up at a 45° YAW angle
+* Fixed ammo/medic pack throwing can be pick it up at a 45° YAW angle
 * Made medic's passive heal deterministic by resetting and pausing the regen timer on max health
 * Fixed map vote incorrect `lastPlayed` increment on never played map
 * Fixed warmup annoucement weren't played when `warmuptitle` comp was invisible
