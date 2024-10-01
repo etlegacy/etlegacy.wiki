@@ -159,6 +159,7 @@ See also [[Libs Changelog]].
 * Fixed some particle effects with `MissileCam` on
 * Fixed weapon smoke upon respawning and switching weapon by resetting it
 * Fixed MG42 bipod wasn't deployed
+* Add 'cg_muzzleFlash 2' cvar value for hiding muzzle flash in 1st person only
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
