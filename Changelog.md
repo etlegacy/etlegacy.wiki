@@ -203,6 +203,7 @@ See also [[Libs Changelog]].
   * Added `cursorhintsbar` comp, which seperate bar progression from `cursorhints` comp
   * Added "No stack" style to `XPGain` comp, allowing popup to not stack together but construction and repair
   * Allowed missile camera in demo playback
+  * Added `Dynamic Heat Color` style for `weaponicon` HUD comp
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
