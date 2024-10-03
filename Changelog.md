@@ -88,7 +88,8 @@ See also [[Libs Changelog]].
 * Added kill assist system, granding 0 to 3 battle sense pts depending of the ammount max health damage inflicted. Up to 4 players to be rewarded on the same target
 * Added team bleeding complaint, customizable with `g_teambleedComplaint` cvar with value in percetage of team bled between 0-100. Negative value disable it.
 * Added `cg_spritesFollowHeads` cvar to makes player icons (revive icon etc.) to follow player heads when they are downed
-* Added 'g_debugEvents' cvar to log server events server side
+* Added `g_debugEvents` cvar to log server events server side
+* Added `g_forcerespawn -1` to respawn instantly
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -160,6 +161,9 @@ See also [[Libs Changelog]].
 * Fixed weapon smoke upon respawning and switching weapon by resetting it
 * Fixed MG42 bipod wasn't deployed
 * Add 'cg_muzzleFlash 2' cvar value for hiding muzzle flash in 1st person only
+* Fixed jump-crouch and swim hitbox
+* Fixed 3rd person mortar flash smoke wasn't emit
+* Fixed 1st person mounted tank gun dlight wasn't emit
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
@@ -232,7 +236,8 @@ See also [[Libs Changelog]].
 * Fixed `weapprev` not working while holding silenced akimbo pistols
 * Fixed flamethrower flame chunck visibility on 2 last flames sprites, so it keep visible until the flame gone
 * Fixed double satchel exploit with fast weapon switch
-* Changed Sten/MP34 now do not produce bullet tracers. This gives them a unique characteristic and buffs them by not automatically giving away the player's position.
+* Changed Sten/MP34 now do not produce bullet tracers. This gives them a unique characteristic and buffs them by not automatically giving away the player's position
+* Fixed MG42 excess client-side overheat events
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
