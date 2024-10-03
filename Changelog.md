@@ -109,6 +109,7 @@ See also [[Libs Changelog]].
 * Fixed announce `'Prepare To Fight'` voice line with `g_doWarmup 1`
 * Made sure weapon sounds stop on death (such as reload sounds)
 * Added `noAmmoSound` when trying to switch to empty weapon
+* Paused reload sound while game is paused
 
 #### Graphics
 * Fixed incorrect impacts bullet for entities other than clients
