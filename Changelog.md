@@ -35,6 +35,8 @@ See also [[Libs Changelog]].
 * Improved `timedemo` output by adding min / max / 99th percentile / 99.9th percentile minimum framerate and Stability which represents the % of frames that were rendered at or above `com_maxfps` value
 * Added `benchmark` command - wrapper command that executes `timedemo 1; demo <demoname>`
 * Added `cl_interpolation` cvar for buffering server packets to smooth over packetloss/ping instability. Values 0-4 depending on `sv_fps` and `snaps`. Set to 0 for most responsive gameplay.
+* Added possibility to pause pausable sounds with SDL and OpenAL sounds backend
+* Added `s_debugPause` cvar for easier debugging
 
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
