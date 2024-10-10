@@ -114,6 +114,7 @@ See also [[Libs Changelog]].
 * Fixed crash if `et.G_Damage` is called with a weapon MOD
 * Fixed disconnecting player crashes other player watching him in multiview
 * Improved slightly `G_TempTraceIgnoreEntities` detection
+* Improved hit box height computation for antilag
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
