@@ -92,6 +92,16 @@ See also [[Libs Changelog]].
 * Added `cg_spritesFollowHeads` cvar to makes player icons (revive icon etc.) to follow player heads when they are downed
 * Added `g_debugEvents` cvar to log server events server side
 * Added `g_forcerespawn -1` to respawn instantly
+* Added `g_debugAnim` cvar 
+  * 3 - show animation script - animation debug info
+  * 4 - show animation script - event debug info
+  * 5 - 3 & 4
+* Added values to `cg_debugAnim` cvar : 
+  * 1 - show animation runtime debug info / first person or third person
+  * 2 - like 1 with some extra info
+  * 3 - show animation script - animation debug info
+  * 4 - show animation script - event debug info
+  * 5 - 3 & 4
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -117,7 +127,7 @@ See also [[Libs Changelog]].
 * Fixed flying rifle grenade on swapping / firing weapon
 * Fixed allied rank icons using wrong shaders
 * Fixed burning wounded players causes permanent smoke with `burn` command
-* Reframe some 1st person weapon animation
+* Reframe 1st person weapon animation
   * Knife
   * Pliers
   * MP40 / Thompson
@@ -167,6 +177,7 @@ See also [[Libs Changelog]].
 * Fixed jump-crouch and swim hitbox
 * Fixed 3rd person mortar flash smoke wasn't emit
 * Fixed 1st person mounted tank gun dlight wasn't emit
+* Added new death animation (Reframed deaths that skip the flailing with arms around parts of existing death animations)
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
