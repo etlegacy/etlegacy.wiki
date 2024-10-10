@@ -102,6 +102,8 @@ See also [[Libs Changelog]].
   * 3 - show animation script - animation debug info
   * 4 - show animation script - event debug info
   * 5 - 3 & 4
+* Fixed `G_ScriptAction_Delete` iteration loop by excluding `ENTITYNUM_WORLD` (worldspawn), `ENTITYNUM_NONE` and `BODYQUE` ents from loop
+* Fixed `G_ScriptAction_Delete` return values to qtrue from the function, otherwise script execution gets stuck if the call doesn't delete any entities
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
