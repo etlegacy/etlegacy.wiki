@@ -260,6 +260,7 @@ See also [[Libs Changelog]].
 * Fixed double satchel exploit with fast weapon switch
 * Changed Sten/MP34 now do not produce bullet tracers. This gives them a unique characteristic and buffs them by not automatically giving away the player's position
 * Fixed MG42 excess client-side overheat events
+* Fixed panzer/arty creating `EV_MORTAR_IMPACT` events
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
