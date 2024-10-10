@@ -104,6 +104,9 @@ See also [[Libs Changelog]].
   * 5 - 3 & 4
 * Fixed `G_ScriptAction_Delete` iteration loop by excluding `ENTITYNUM_WORLD` (worldspawn), `ENTITYNUM_NONE` and `BODYQUE` ents from loop
 * Fixed `G_ScriptAction_Delete` return values to qtrue from the function, otherwise script execution gets stuck if the call doesn't delete any entities
+* Fixed to `create` script action implicit link, entities should handle linking in their spawn function, if they require linking
+* Fixed `func_fakebrush` entities content by using `CONTENTS_PLAYERCLIP`, this allows creating fakebrushes that only block player movement but don't interfere with gameplay by blocking bullets and projectiles
+* Changed `func_fakebrush` now requires `origin`, `mins`, `maxs` and `contents` to be set explicitly, to avoid unexpected default values to be used implicitly
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
