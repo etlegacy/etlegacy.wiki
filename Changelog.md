@@ -199,6 +199,7 @@ See also [[Libs Changelog]].
 * Fixed menufile fallback case was not working if custom menufile wasn't founded
 * Changed `cg_commandMapTime` cvar default value from 250 to 0 for quicker map look at
 * Fixed somes ui / sprites shader clamp map
+* Added backup of `hud.dat` when upgrading to new version
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
