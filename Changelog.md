@@ -37,6 +37,7 @@ See also [[Libs Changelog]].
 * Added `cl_interpolation` cvar for buffering server packets to smooth over packetloss/ping instability. Values 0-4 depending on `sv_fps` and `snaps`. Set to 0 for most responsive gameplay.
 * Added possibility to pause pausable sounds with SDL and OpenAL sounds backend
 * Added `s_debugPause` cvar for easier debugging
+* Fixed `uiMenuCommand_t` enum order back to normal. This caused issues with other mods running on ETL, as the enum is also compiled into the engine, which sends auto-update popups via `VM_Call` to UI
 
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
