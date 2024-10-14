@@ -184,6 +184,8 @@ See also [[Libs Changelog]].
 * Fixed 3rd person mortar flash smoke wasn't emit
 * Fixed 1st person mounted tank gun dlight wasn't emit
 * Added new death animation (Reframed deaths that skip the flailing with arms around parts of existing death animations)
+* Changed muzzle flash size by down scaling it by 20%
+* Added `cg_muzzleFlashScale` cvar, default to `0.8`
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
