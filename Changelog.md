@@ -15,6 +15,8 @@ See also [[Libs Changelog]].
 #### Android
 #### Raspberry PI
 #### MacOS
+* No more support for macOs12
+
 #### Unix
 #### Windows
 * Fixed 64-bit Windows using incorrect path in `VM_DllSyscall` as `__x86_64__` wasn't defined on Windows
@@ -48,6 +50,8 @@ See also [[Libs Changelog]].
 * Fixed a crash with high PNG screenshoot resolution by using hunk memory instead of zone memory for allocating PNG screenshot data
 * Fixed incorrect constants used for `GL_RGB` and `GL_RGBA`, which caused them to display as `????`
 * Fixed `imagelist` over/underflow on some maps
+* Added  `r_debugShaderSurfaceFlags` cvar for highlights any shader with passed SURF_* bitflag set (e.g. for highlighting SURF_LANDMINE shaders:
+`r_debugShaderSurfaceFlags 2147483648`)
 
 ### Mod
 #### General
@@ -108,6 +112,7 @@ See also [[Libs Changelog]].
 * Fixed to `create` script action implicit link, entities should handle linking in their spawn function, if they require linking
 * Fixed `func_fakebrush` entities content by using `CONTENTS_PLAYERCLIP`, this allows creating fakebrushes that only block player movement but don't interfere with gameplay by blocking bullets and projectiles
 * Changed `func_fakebrush` now requires `origin`, `mins`, `maxs` and `contents` to be set explicitly, to avoid unexpected default values to be used implicitly
+* Added `cg_autoCmdExecuted` cvar to allows setting a command that automatically gets executed when first snapshot was received (Also executes for each `map_restart`)
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -187,6 +192,19 @@ See also [[Libs Changelog]].
 * Added new death animation (Reframed deaths that skip the flailing with arms around parts of existing death animations)
 * Changed muzzle flash size by down scaling it by 20%
 * Added `cg_muzzleFlashScale` cvar, default to `0.8`
+* Added `cg_muzzleFlashDlight` cvar :
+  * 0 - force muzzle flash dynamic light off
+  * 1 - force muzzle flash dynamic light on
+  * 2 - force muzzle flash dynamic light on only for others not yourself
+  * 3 - depends on cg_muzzleFlash (default)
+* Rework airstrike bomb : 
+ * Reduced model size
+ * Fixed UV Wrap
+ * Added pseudo-shadows to texture and some random details
+ * De-saturated to fit the game colors more
+ * Tilted bomb angle a bit more towards the ground
+* Fixed throwing weapons now dissapear correctly from hands
+* Slightly shrink Panzerfaust Brass
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
@@ -253,6 +271,7 @@ See also [[Libs Changelog]].
   * Changed Team/Class and XP Counter speed roll to be faster
   * Removed plus-/minusButton from maps buttons panel
   * Changed AUTOSPAWN text to clarify this is about spawnpoints, instead of spawning behavior
+  * Ensured SMG is selected as secondary weapon when possible and primary weapon is not SMG
 #### Weapons
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
