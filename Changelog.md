@@ -114,6 +114,7 @@ See also [[Libs Changelog]].
 * Fixed `func_fakebrush` entities content by using `CONTENTS_PLAYERCLIP`, this allows creating fakebrushes that only block player movement but don't interfere with gameplay by blocking bullets and projectiles
 * Changed `func_fakebrush` now requires `origin`, `mins`, `maxs` and `contents` to be set explicitly, to avoid unexpected default values to be used implicitly
 * Added `cg_autoCmdExecuted` cvar to allows setting a command that automatically gets executed when first snapshot was received (Also executes for each `map_restart`)
+* Added `cg_weapBankCollisions` cvar (default to 0) to allow selecting soldier SMG on weaponbank 2
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -133,6 +134,7 @@ See also [[Libs Changelog]].
 * Made sure weapon sounds stop on death (such as reload sounds)
 * Added `noAmmoSound` when trying to switch to empty weapon
 * Paused reload sound while game is paused
+* Improved `noAmmoSound` on failed weapon switch (empty one)
 
 #### Graphics
 * Fixed incorrect impacts bullet for entities other than clients
@@ -206,6 +208,7 @@ See also [[Libs Changelog]].
  * Tilted bomb angle a bit more towards the ground
 * Fixed throwing weapons now dissapear correctly from hands
 * Slightly shrink Panzerfaust Brass
+* Added `cg_drawAirplanes` cvar toggle airstrike airplane visiblity (was tied to `cg_visualeffect`)
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
@@ -225,6 +228,7 @@ See also [[Libs Changelog]].
 * Changed `cg_commandMapTime` cvar default value from 250 to 0 for quicker map look at
 * Fixed somes ui / sprites shader clamp map
 * Added backup of `hud.dat` when upgrading to new version
+* Added debug draw Artillery on `sv_cheats 1`. This will draw a sprite when using binocs as fops showing if artillery can be called in at the spot or not
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
@@ -273,6 +277,7 @@ See also [[Libs Changelog]].
   * Removed plus-/minusButton from maps buttons panel
   * Changed AUTOSPAWN text to clarify this is about spawnpoints, instead of spawning behavior
   * Ensured SMG is selected as secondary weapon when possible and primary weapon is not SMG
+
 #### Weapons
 * Reduced mg tank jiggle by half
 * Changed rifle grenade `fireDelayTime` from `100` to `0` ms
