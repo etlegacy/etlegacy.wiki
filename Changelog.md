@@ -68,7 +68,7 @@ See also [[Libs Changelog]].
 * Prevented callvote when warmup/game is about to end (less than 10 secondes remaining)
 * Allowed non-negative `g_warmup` values, was capped at 11 secondes minimum
 * Added support for devmap-specific map autoexecs
-* Fixed excessive knockback on long range hit, due to fallback wasn't apply correctly on knockback computation
+* Fixed excessive knockback on long range hit, due to falloff wasn't apply correctly on knockback computation
 * Fixed crash with `et.gentity_set` (64-bit Windows)
 * Extended `give` commands : 
   * Added `give skill` none to reset skills
@@ -283,6 +283,7 @@ See also [[Libs Changelog]].
 * Changed Sten/MP34 now do not produce bullet tracers. This gives them a unique characteristic and buffs them by not automatically giving away the player's position
 * Fixed MG42 excess client-side overheat events
 * Fixed panzer/arty creating `EV_MORTAR_IMPACT` events
+* Fixed MG42/Mortar weapon 1st view on slopes was hiding a large part of the field of view
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
