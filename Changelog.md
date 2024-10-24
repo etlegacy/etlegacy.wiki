@@ -40,6 +40,7 @@ See also [[Libs Changelog]].
 * Added possibility to pause pausable sounds with SDL and OpenAL sounds backend
 * Added `s_debugPause` cvar for easier debugging
 * Fixed `uiMenuCommand_t` enum order back to normal. This caused issues with other mods running on ETL, as the enum is also compiled into the engine, which sends auto-update popups via `VM_Call` to UI
+* Increased `con_openspeed` cvar from 3 → 5, compromise to get both a fast console open and still a smooth transition
 
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
