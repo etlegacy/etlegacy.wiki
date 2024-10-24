@@ -209,6 +209,12 @@ See also [[Libs Changelog]].
 * Fixed throwing weapons now dissapear correctly from hands
 * Slightly shrink Panzerfaust Brass
 * Added `cg_drawAirplanes` cvar toggle airstrike airplane visiblity (was tied to `cg_visualeffect`)
+* Reframed animations much more closely into action duration
+* Reduced random jerking of player arms while firing
+* Allowed animation changes while jumping
+* Added an animation for deploying/retract MG42 tripod
+* Added an animation on crashlanding. Now plays a short but sweet leg break leg animation
+* Added an animation on using doors or buttons. Now plays a short but sweet low priority 'activate' animation
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
