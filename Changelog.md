@@ -215,6 +215,10 @@ See also [[Libs Changelog]].
 * Added an animation for deploying/retract MG42 tripod
 * Added an animation on crashlanding. Now plays a short but sweet leg break leg animation
 * Added an animation on using doors or buttons. Now plays a short but sweet low priority 'activate' animation
+* Added `cg_gunFov` cvar and ETL dynamic gun fov : 
+  * cg_gunFov 0  : dynamic mode (default)
+  * cg_gunFov 75 : keeps the guns as they were in 2.82.1
+  * cg_gunFov 90 : keeps the guns as they were in Vanilla ET (previously not possible)
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
