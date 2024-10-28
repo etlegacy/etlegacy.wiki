@@ -272,6 +272,13 @@ See also [[Libs Changelog]].
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
+  * Added hotkeys : 
+    * t - hotkey toggles showing only the focused component
+    * v - hotkey toggles visibility of focused component
+    * alt + mwheel - changes scale/text size instead of component size
+    * alt + shift + v - sets all components visible
+  * Changed generate noise for `popupmessages` items to be more consistently (used to be modulo to cg.time, which was unpredictable and fps dependent)
+  * Changed generate noise for fireteam overlay, draw a box with an info that mentions to join a real fireteam instead
 * Debriefing :
   * Fixed map description in map vote window going over actual text box
   * Fixed map bias low precision computation
