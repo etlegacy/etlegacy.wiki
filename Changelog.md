@@ -267,6 +267,8 @@ See also [[Libs Changelog]].
   * Added "No stack" style to `XPGain` comp, allowing popup to not stack together but construction and repair
   * Allowed missile camera in demo playback
   * Added `Dynamic Heat Color` style for `weaponicon` HUD comp
+  * Reduced `demotext` comp transparency by half
+  * Reduced slightly `popmessages` comp fonts size to add up 1 more line
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
