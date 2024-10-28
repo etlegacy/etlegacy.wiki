@@ -269,6 +269,8 @@ See also [[Libs Changelog]].
   * Added `Dynamic Heat Color` style for `weaponicon` HUD comp
   * Reduced `demotext` comp transparency by half
   * Reduced slightly `popmessages` comp fonts size to add up 1 more line
+  * Ensured unique names when cloning via HUD Editor
+  * Added toggle HUD Editor bind to Menu (default `F7`)
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
