@@ -215,10 +215,10 @@ See also [[Libs Changelog]].
 * Added an animation for deploying/retract MG42 tripod
 * Added an animation on crashlanding. Now plays a short but sweet leg break leg animation
 * Added an animation on using doors or buttons. Now plays a short but sweet low priority 'activate' animation
-* Added `cg_gunFov` cvar and ETL dynamic gun fov : 
-  * cg_gunFov 0  : dynamic mode (default)
-  * cg_gunFov 75 : keeps the guns as they were in 2.82.1
-  * cg_gunFov 90 : keeps the guns as they were in Vanilla ET (previously not possible)
+* Added `cg_gunFovOffset` cvar and ETL dynamic gun fov : 
+  * cg_gunFovOffset 0  : dynamic mode (default)
+  * cg_gunFovOffset 75 : keeps the guns as they were in 2.82.1
+  * cg_gunFovOffset 90 : keeps the guns as they were in Vanilla ET (previously not possible)
 * Improved `kar98` and `mp34` brass ejection offsets
 
 #### UI
@@ -240,6 +240,9 @@ See also [[Libs Changelog]].
 * Fixed somes ui / sprites shader clamp map
 * Added backup of `hud.dat` when upgrading to new version
 * Added debug draw Artillery on `sv_cheats 1`. This will draw a sprite when using binocs as fops showing if artillery can be called in at the spot or not
+* Fixed HUD Editor and Limbo panel to be opened on demo playback
+* Fixed wrong maxhealth on team mates by assuming +15 maxhealth on teammates if self had the battle sense health skill
+* Changed `Geometric Detail` cvar usage from `r_lodbias` to `r_lodscale`, allowing higher model geometry on distance
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
@@ -271,6 +274,7 @@ See also [[Libs Changelog]].
   * Reduced slightly `popmessages` comp fonts size to add up 1 more line
   * Ensured unique names when cloning via HUD Editor
   * Added toggle HUD Editor bind to Menu (default `F7`)
+  * Reduced max `pmitemsbig` message stack from `8` to `3`
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
@@ -281,6 +285,7 @@ See also [[Libs Changelog]].
     * alt + shift + v - sets all components visible
   * Changed generate noise for `popupmessages` items to be more consistently (used to be modulo to cg.time, which was unpredictable and fps dependent)
   * Changed generate noise for fireteam overlay, draw a box with an info that mentions to join a real fireteam instead
+  * Added `Toggle Help` button
 * Debriefing :
   * Fixed map description in map vote window going over actual text box
   * Fixed map bias low precision computation
