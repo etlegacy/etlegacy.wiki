@@ -126,6 +126,7 @@ See also [[Libs Changelog]].
 * Fixed disconnecting player crashes other player watching him in multiview
 * Improved slightly `G_TempTraceIgnoreEntities` detection
 * Improved hit box height computation for antilag
+* Fixed objective item pickup spam in log file
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
@@ -275,6 +276,7 @@ See also [[Libs Changelog]].
   * Ensured unique names when cloning via HUD Editor
   * Added toggle HUD Editor bind to Menu (default `F7`)
   * Reduced max `pmitemsbig` message stack from `8` to `3`
+  * Adjusted XP score scale by ten thousand
   * Added XP Gain multiplicator indicator
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
