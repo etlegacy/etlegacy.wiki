@@ -275,6 +275,7 @@ See also [[Libs Changelog]].
   * Ensured unique names when cloning via HUD Editor
   * Added toggle HUD Editor bind to Menu (default `F7`)
   * Reduced max `pmitemsbig` message stack from `8` to `3`
+  * Added XP Gain multiplicator indicator
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
