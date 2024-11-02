@@ -221,6 +221,7 @@ See also [[Libs Changelog]].
   * cg_gunFovOffset 75 : keeps the guns as they were in 2.82.1
   * cg_gunFovOffset 90 : keeps the guns as they were in Vanilla ET (previously not possible)
 * Improved `kar98` and `mp34` brass ejection offsets
+* Added damage skin on player heads
 
 #### UI
 * Moved HUD editor tab from `Options/View` to `Options`
