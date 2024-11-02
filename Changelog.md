@@ -53,6 +53,7 @@ See also [[Libs Changelog]].
 * Fixed `imagelist` over/underflow on some maps
 * Added  `r_debugShaderSurfaceFlags` cvar for highlights any shader with passed SURF_* bitflag set (e.g. for highlighting SURF_LANDMINE shaders:
 `r_debugShaderSurfaceFlags 2147483648`)
+* Removed cheat protection from `r_lodScale` cvar
 
 ### Mod
 #### General
@@ -115,6 +116,7 @@ See also [[Libs Changelog]].
 * Changed `func_fakebrush` now requires `origin`, `mins`, `maxs` and `contents` to be set explicitly, to avoid unexpected default values to be used implicitly
 * Added `cg_autoCmdExecuted` cvar to allows setting a command that automatically gets executed when first snapshot was received (Also executes for each `map_restart`)
 * Added `cg_weapBankCollisions` cvar (default to 0) to allow selecting soldier SMG on weaponbank 2
+* Added `Objective_Destroyed` log for dynamites
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
