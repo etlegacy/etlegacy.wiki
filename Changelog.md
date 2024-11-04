@@ -117,6 +117,8 @@ See also [[Libs Changelog]].
 * Added `cg_autoCmdExecuted` cvar to allows setting a command that automatically gets executed when first snapshot was received (Also executes for each `map_restart`)
 * Added `cg_weapBankCollisions` cvar (default to 0) to allow selecting soldier SMG on weaponbank 2
 * Added `Objective_Destroyed` log for dynamites
+* Enhanced hitscan `aim-following` selection as spectator
+* Changed `SPRINT` hold behaviour on hitscan as spectator to not cycle through next player
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
@@ -197,7 +199,7 @@ See also [[Libs Changelog]].
 * Fixed 1st person mounted tank gun dlight wasn't emit
 * Added new death animation (Reframed deaths that skip the flailing with arms around parts of existing death animations)
 * Changed muzzle flash size by down scaling it by 20%
-* Added `cg_muzzleFlashScale` cvar, default to `0.8`
+* Added `cg_muzzleFlashOld` cvar, default to `0`. for using vanilla muzzle flash
 * Added `cg_muzzleFlashDlight` cvar :
   * 0 - force muzzle flash dynamic light off
   * 1 - force muzzle flash dynamic light on
