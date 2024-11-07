@@ -119,6 +119,7 @@ See also [[Libs Changelog]].
 * Added `Objective_Destroyed` log for dynamites
 * Enhanced hitscan `aim-following` selection as spectator
 * Changed `SPRINT` hold behaviour on hitscan as spectator to not cycle through next player
+* Added back `cg_crosshairX/Y` and added `cg_crosshairScaleX/Y` for cvar crosshair
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
