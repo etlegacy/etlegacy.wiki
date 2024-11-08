@@ -12,6 +12,8 @@ See also [[Libs Changelog]].
 * Fixed 64-bit VM_Call/SystemCall argument expansion
 * Fixed a crash when sorting `etmain/fs_game` directories which are not present
 * Enhanced IPv4 / IPv6 internal usage
+* Enhanced cgame loading error message for clients
+
 #### Android
 #### Raspberry PI
 #### MacOS
@@ -132,6 +134,8 @@ See also [[Libs Changelog]].
 * Improved slightly `G_TempTraceIgnoreEntities` detection
 * Improved hit box height computation for antilag
 * Fixed objective item pickup spam in log file
+* Ensured HUD with no parent load properly to default missing component
+* Added animation demo backwards compatibility
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
@@ -295,6 +299,7 @@ See also [[Libs Changelog]].
   * Changed generate noise for `popupmessages` items to be more consistently (used to be modulo to cg.time, which was unpredictable and fps dependent)
   * Changed generate noise for fireteam overlay, draw a box with an info that mentions to join a real fireteam instead
   * Added `Toggle Help` button
+  * Added parent selection and no parent option, allowing exporting standalone HUD to ease sharing
 * Debriefing :
   * Fixed map description in map vote window going over actual text box
   * Fixed map bias low precision computation
@@ -326,6 +331,7 @@ See also [[Libs Changelog]].
 * Fixed MG42 excess client-side overheat events
 * Fixed panzer/arty creating `EV_MORTAR_IMPACT` events
 * Fixed MG42/Mortar weapon 1st view on slopes was hiding a large part of the field of view
+* Added empty syringue animation on succesful usage
 
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
