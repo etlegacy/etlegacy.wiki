@@ -13,6 +13,7 @@ See also [[Libs Changelog]].
 * Fixed a crash when sorting `etmain/fs_game` directories which are not present
 * Enhanced IPv4 / IPv6 internal usage
 * Enhanced cgame loading error message for clients
+* Allowed viewlog to be spawned during runtime 
 
 #### Android
 #### Raspberry PI
