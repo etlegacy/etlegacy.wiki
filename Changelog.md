@@ -289,6 +289,7 @@ See also [[Libs Changelog]].
   * Reduced max `pmitemsbig` message stack from `8` to `3`
   * Adjusted XP score scale by ten thousand
   * Added XP Gain multiplicator indicator
+  * Added `No XP Add Up` style to `XpGain` comp
 * HUD Editor changes :
   * Allowed invisible comp to be selectable when all the layout (including invisible) are draw
   * Fixed HUD selection for shoutcaster mode from combo box failed to load selected HUD
