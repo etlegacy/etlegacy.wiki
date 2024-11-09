@@ -14,6 +14,7 @@ See also [[Libs Changelog]].
 * Enhanced IPv4 / IPv6 internal usage
 * Enhanced cgame loading error message for clients
 * Allowed viewlog to be spawned during runtime 
+* Added `-h/--help` and `-t/--title` cmdline args, to show help text and set the window title respectively
 
 #### Android
 #### Raspberry PI
