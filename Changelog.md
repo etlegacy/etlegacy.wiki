@@ -45,6 +45,7 @@ See also [[Libs Changelog]].
 * Added `s_debugPause` cvar for easier debugging
 * Fixed `uiMenuCommand_t` enum order back to normal. This caused issues with other mods running on ETL, as the enum is also compiled into the engine, which sends auto-update popups via `VM_Call` to UI
 * Increased `con_openspeed` cvar from 3 → 5, compromise to get both a fast console open and still a smooth transition
+* Added "DEVELOPMENT BUILD" banner for non-release builds in UI menu and console
 
 ### Server
 * Fixed `sv_hidden 1` blocked incoming clients due to mandatory info request
@@ -124,6 +125,7 @@ See also [[Libs Changelog]].
 * Enhanced hitscan `aim-following` selection as spectator
 * Changed `SPRINT` hold behaviour on hitscan as spectator to not cycle through next player
 * Added back `cg_crosshairX/Y` and added `cg_crosshairScaleX/Y` for cvar crosshair
+* Added log demo version
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
