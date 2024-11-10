@@ -161,6 +161,8 @@ See also [[Libs Changelog]].
     * Color of the outline of the cross.
   * cg_customCrosshairCrossOutlineWidth
     * Width of the outline around the cross.
+* Fixed third person view on multiview
+* Updated multiview help window
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
