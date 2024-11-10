@@ -360,6 +360,7 @@ See also [[Libs Changelog]].
   * Removed plus-/minusButton from maps buttons panel
   * Changed AUTOSPAWN text to clarify this is about spawnpoints, instead of spawning behavior
   * Ensured SMG is selected as secondary weapon when possible and primary weapon is not SMG
+  * Added `cg_limboClassClickConfirm` cvar default to `0` to let class Limbo selection take effect immediately
 
 #### Weapons
 * Reduced mg tank jiggle by half
