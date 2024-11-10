@@ -126,6 +126,41 @@ See also [[Libs Changelog]].
 * Changed `SPRINT` hold behaviour on hitscan as spectator to not cycle through next player
 * Added back `cg_crosshairX/Y` and added `cg_crosshairScaleX/Y` for cvar crosshair
 * Added log demo version
+* Added a set of "vectorized", configurable crosshairs
+  * cg_customCrosshair
+    * 0 - disabled
+    * 1 - dot with small cross
+    * 2 - only dot
+    * 3 - only small cross
+    * 4 - full cross
+  * cg_customCrosshairDotWidth
+    * Circumference of the center dot.
+  * cg_customCrosshairDotColor
+    * Color of the center dot (or intersection for full cross).
+  * cg_customCrosshairDotOutlineRounded
+    * Switch if outline around the center dot should be rounded or not.
+  * cg_customCrosshairDotOutlineColor
+    * Color of the outline around the center dot.
+  * cg_customCrosshairDotOutlineWidth
+    * Width of the outline around the center dot.
+  * cg_customCrosshairCrossWidth
+    * Circumference of the cross.
+  * cg_customCrosshairCrossLength
+    * Length of the cross.
+  * cg_customCrosshairCrossGap
+    * Fixed gap between the center dot and the cross.
+  * cg_customCrosshairCrossSpreadDistance
+    * Distance that is used for 100% spread value.
+  * cg_customCrosshairCrossSpreadOTGCoef
+    * Coefficient used on 'cg_customCrosshairCrossSpreadDistance' for when a player is Off-the-ground (OTG).
+  * cg_customCrosshairCrossColor
+    * Color of the cross.
+  * cg_customCrosshairCrossOutlineRounded
+    * Switch if outline around the cross should be rounded or not.
+  * cg_customCrosshairCrossOutlineColor
+    * Color of the outline of the cross.
+  * cg_customCrosshairCrossOutlineWidth
+    * Width of the outline around the cross.
 
 #### Stability & Performance
 * Fixed `WolfRevivePushEnt` framerate dependency by applying push effect only every 50ms to match sv_fps 20 behavior
