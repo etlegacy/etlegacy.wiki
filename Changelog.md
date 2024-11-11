@@ -288,6 +288,7 @@ See also [[Libs Changelog]].
 * Fixed HUD Editor and Limbo panel to be opened on demo playback
 * Fixed wrong maxhealth on team mates by assuming +15 maxhealth on teammates if self had the battle sense health skill
 * Changed `Geometric Detail` cvar usage from `r_lodbias` to `r_lodscale`, allowing higher model geometry on distance
+* Added back use of `.tga` crosshairs, instead of `.svg` (still available with cg_crosshairSVG)
 * HUD changes :
   * Fix coloration on `popupmessage` killfeed for team kill which was always red and not using the customized color
   * Fix coloration on `popupmessage` killfeed for suicide to use enemy / teammate color instead of teamkill color
