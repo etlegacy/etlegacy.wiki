@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.8X.X - (Next realease)
+## 2.8X.X - (Next release)
 ### Engine
 #### General
 #### Android
@@ -22,7 +22,7 @@ See also [[Libs Changelog]].
 #### UI
 #### Weapons
 
-## 2.83.1 - 11/11/2024
+## 2.83.1 - (released 11/11/2024)
 ### Engine
 * Removed the `exec  and `execq` commandline prioritization since it broke server configs
 
