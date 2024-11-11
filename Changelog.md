@@ -3,10 +3,8 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.83.1 - next released
+## 2.8X.X - (Next realease)
 ### Engine
-* Removed the `exec  and `execq` commandline prioritization since it broke server configs
-
 #### General
 #### Android
 #### Raspberry PI
@@ -23,6 +21,10 @@ See also [[Libs Changelog]].
 #### Graphics
 #### UI
 #### Weapons
+
+## 2.83.1 - 11/11/2024
+### Engine
+* Removed the `exec  and `execq` commandline prioritization since it broke server configs
 
 ## 2.83.0 - (released 11/11/2024)
 
