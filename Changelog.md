@@ -5,6 +5,8 @@ See also [[Libs Changelog]].
 ***
 ## 2.83.1 - next released
 ### Engine
+* Removed the `exec  and `execq` commandline prioritization since it broke server configs
+
 #### General
 #### Android
 #### Raspberry PI
