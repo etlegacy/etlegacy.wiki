@@ -22,11 +22,11 @@ See also [[Libs Changelog]].
 #### UI
 #### Weapons
 
-## 2.83.1 - (released 11/11/2024)
+## 2.83.1 - Mom it's working!! (released 11/11/2024)
 ### Engine
 * Removed the `exec  and `execq` commandline prioritization since it broke server configs
 
-## 2.83.0 - (released 11/11/2024)
+## 2.83.0 - Mom it's working! (released 11/11/2024)
 
 ### Engine
 #### General
