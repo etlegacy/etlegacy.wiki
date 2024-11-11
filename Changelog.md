@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.83.0 - Soon 2024
+## 2.83.0 - (released 11/11/2024)
 
 ### Engine
 #### General
@@ -177,6 +177,7 @@ See also [[Libs Changelog]].
 * Fixed objective item pickup spam in log file
 * Ensured HUD with no parent load properly to default missing component
 * Added animation demo backwards compatibility
+* Fixed jump-crouch and swim hitbox
 
 #### Audio
 * Changed landmines and satchel bounce effect (thx to ETPub or ETPro)
@@ -190,19 +191,21 @@ See also [[Libs Changelog]].
 #### Graphics
 * Fixed incorrect impacts bullet for entities other than clients
 * Fixed TGA field order for auth & landmine filter icons, as they were drawn upside down on 2.60b clients
-* Fixed flying rifle grenade on swapping / firing weapon
 * Fixed allied rank icons using wrong shaders
 * Fixed burning wounded players causes permanent smoke with `burn` command
-* Reframe 1st person weapon animation
-  * Knife
-  * Pliers
-  * MP40 / Thompson
-  * Garand / K43 + scoped version
-  * Mobile MG42 / Mobile Browning
-  * Panzerfaust
-  * Flamethrower
-  * Mortars
-  * Syringe
+* Reframe all 1st person weapon animation
+  * Fixed flying rifle grenade on swapping / firing weapon
+  * Increased `Bazooka` barrel smoke time after firing to match the duration before the weapon can be switched off
+  * Fixed Scoped Garand's Magazine was missing
+  * Fixed Akimbo post-reload firing animation
+  * Fixed rifle muzzle flash alignment
+  * Fixed kar98/garand silencer alignment
+  * Fixed kar98 brass ejection alignment
+  * Fixed rifle disappearing for a brief time right after unscoping
+  * Fixed weapon smoke upon respawning and switching weapon by resetting it
+  * Improved `kar98` and `mp34` brass ejection offsets
+  * Fixed throwing weapons now dissapear correctly from hands
+  * ... and a lot more ...
 * Added priority system for 3rd persons animations
 * Reframe 3rd person weapon animation
   * MG42 Reload Anim
@@ -223,24 +226,17 @@ See also [[Libs Changelog]].
   * Added a missing firing animation for Bazooka
   * Reframed both RAISE animations for PF and Bazooka to have less weapon clipping through the body and a smoother transition towards idle/fire
   * Fixed 3P landmine model orientation and position on hand
+  * Fixed MG42 bipod wasn't deployed
+  * Added an animation for deploying/retract MG42 tripod
+  * ... and a lot more ...
 * Smoothed `PM_GroundTrace` (OTG) for Jump Animation, removing "stumble" / "hobble" across seemingly flat terrain on 3rd person model
 * Fixed climbing animations in 3rd person model
 * Reduced heavily z-fighting on Health Packs (Medpacks) Ammo Packsand Landmines
 * Made `Smoke Bomb` puff direction deterministic
-* Fixed Akimbo post-reload firing animation
 * Added missing shader for orange vchat sprite (fire in the hole)
 * Fixed smoke sprites not fading out correctly
-* Increased `Bazooka` barrel smoke time after firing to match the duration before the weapon can be switched off
-* Fixed rifle muzzle flash alignment
-* Fixed kar98/garand silencer alignment
-* Fixed kar98 brass ejection alignment
-* Fixed rifle disappearing for a brief time right after unscoping
-* Fixed Scoped Garand's Magazine was missing
 * Fixed some particle effects with `MissileCam` on
-* Fixed weapon smoke upon respawning and switching weapon by resetting it
-* Fixed MG42 bipod wasn't deployed
 * Add 'cg_muzzleFlash 2' cvar value for hiding muzzle flash in 1st person only
-* Fixed jump-crouch and swim hitbox
 * Fixed 3rd person mortar flash smoke wasn't emit
 * Fixed 1st person mounted tank gun dlight wasn't emit
 * Added new death animation (Reframed deaths that skip the flailing with arms around parts of existing death animations)
@@ -257,20 +253,17 @@ See also [[Libs Changelog]].
  * Added pseudo-shadows to texture and some random details
  * De-saturated to fit the game colors more
  * Tilted bomb angle a bit more towards the ground
-* Fixed throwing weapons now dissapear correctly from hands
 * Slightly shrink Panzerfaust Brass
 * Added `cg_drawAirplanes` cvar toggle airstrike airplane visiblity (was tied to `cg_visualeffect`)
 * Reframed animations much more closely into action duration
 * Reduced random jerking of player arms while firing
 * Allowed animation changes while jumping
-* Added an animation for deploying/retract MG42 tripod
 * Added an animation on crashlanding. Now plays a short but sweet leg break leg animation
 * Added an animation on using doors or buttons. Now plays a short but sweet low priority 'activate' animation
 * Added `cg_gunFovOffset` cvar and ETL dynamic gun fov : 
   * cg_gunFovOffset 0  : dynamic mode (default)
   * cg_gunFovOffset 75 : keeps the guns as they were in 2.82.1
   * cg_gunFovOffset 90 : keeps the guns as they were in Vanilla ET (previously not possible)
-* Improved `kar98` and `mp34` brass ejection offsets
 * Added damage skin on player heads
 
 #### UI
