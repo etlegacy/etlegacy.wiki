@@ -3,6 +3,25 @@
 See also [[Libs Changelog]].
 
 ***
+## 2.83.1 - next released
+### Engine
+#### General
+#### Android
+#### Raspberry PI
+#### MacOS
+#### Unix
+#### Windows
+### Client
+### Server
+### Renderer
+### Mod
+#### General
+#### Stability & Performance
+#### Audio
+#### Graphics
+#### UI
+#### Weapons
+
 ## 2.83.0 - (released 11/11/2024)
 
 ### Engine
@@ -24,6 +43,7 @@ See also [[Libs Changelog]].
 #### Unix
 #### Windows
 * Fixed 64-bit Windows using incorrect path in `VM_DllSyscall` as `__x86_64__` wasn't defined on Windows
+* Windows binaries are now signed with an official certification
 ### Client
 * Fixed pmove crash from tvgame
 * Fixed `clc.demo.demoName` being empty on demo playback
