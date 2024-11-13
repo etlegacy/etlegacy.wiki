@@ -7,6 +7,9 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 #### Android
+* Reworked Permisions for App
+* Changed Downloaded Data Location to External Storage of the App so it acts like basepath
+* Fixed issue with demos from external sources not showing up in Replay Menu (they are still no playable)
 #### Raspberry PI
 #### MacOS
 #### Unix
