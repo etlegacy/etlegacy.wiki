@@ -26,6 +26,7 @@ See also [[Libs Changelog]].
 #### Graphics
 #### UI
 #### Weapons
+* Fixed flamethrower damage on different `sv_fps` values where on some scenarios the dps gets effectively halved
 
 ## 2.83.1 - Mom it's working!! (released 11/11/2024)
 ### Engine
