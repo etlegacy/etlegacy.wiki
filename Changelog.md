@@ -20,6 +20,8 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 #### Stability & Performance
+* Fixed a crash where non-client trigering a door movement was playing a player animation
+
 #### Audio
 #### Graphics
 #### UI
