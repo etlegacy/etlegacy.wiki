@@ -16,16 +16,22 @@ See also [[Libs Changelog]].
 #### Unix
 #### Windows
 ### Client
+* Fixed `+strafe` framerate dependency by normalizing all movement to 125FPS, so `m_forward/side` behave the same regardless of framerate.
+
 ### Server
 ### Renderer
 ### Mod
 #### General
+* Fixed `cg_autoswitch 1` removing rg when picking up rifle ammo
+
 #### Stability & Performance
 * Fixed a crash where non-client trigering a door movement was playing a player animation
 
 #### Audio
 #### Graphics
 #### UI
+* Fixed players name/health crosshair draw time instant fade out
+
 #### Weapons
 * Fixed flamethrower damage on different `sv_fps` values where on some scenarios the dps gets effectively halved
 * Fixed spread scale for scoped weapon was halved for scoped rifle and divided by almost 15 for FG42, decreasing too fast the spread recovery time
