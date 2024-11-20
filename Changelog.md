@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.8X.X - (Next release)
+## 2.83.2 - (Next release)
 ### Engine
 #### General
 #### Android
@@ -16,13 +16,13 @@ See also [[Libs Changelog]].
 #### Unix
 #### Windows
 ### Client
-* Fixed `+strafe` framerate dependency by normalizing all movement to 125FPS, so `m_forward/side` behave the same regardless of framerate.
+* Fixed `+strafe` framerate dependency by normalizing all movement to 125FPS, so `m_forward/side` behave the same regardless of framerate
 
 ### Server
 ### Renderer
 ### Mod
 #### General
-* Fixed `cg_autoswitch 1` removing rg when picking up rifle ammo
+* Fixed `cg_autoswitch 1` removing rifle grenade when picking up rifle ammo
 
 #### Stability & Performance
 * Fixed a crash where non-client trigering a door movement was playing a player animation
