@@ -29,6 +29,8 @@ See also [[Libs Changelog]].
 
 #### Audio
 #### Graphics
+* Fixed tracers displaying incorrectly while spectating player
+
 #### UI
 * Fixed players name/health crosshair draw time instant fade out
 
