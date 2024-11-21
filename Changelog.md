@@ -7,6 +7,7 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 #### Android
+* App no longer minimize when run in Fullscreen and System Bar is expanded
 * Fixed backward compability with older versions of legacy mod
 * Reworked Permisions for App
 * Changed Downloaded Data Location to External Storage of the App so it acts like basepath
