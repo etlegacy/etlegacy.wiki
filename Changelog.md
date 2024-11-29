@@ -25,16 +25,21 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed `cg_autoswitch 1` removing rifle grenade when picking up rifle ammo
+* Fixed incorrect objective touch trigger was taking up item when out of range
 
 #### Stability & Performance
 * Fixed a crash where non-client trigering a door movement was playing a player animation
+* Restored implicit linking of entities via `create` without reusing an existing bmodel, which is used in some mapscripts
 
 #### Audio
 #### Graphics
 * Fixed tracers displaying incorrectly while spectating player
+* Fixed various 1st person hand animation quirks
 
 #### UI
 * Fixed players name/health crosshair draw time instant fade out
+* Added back version info to development builds loading panel
+* Allowed `cg_customCrosshair` to be moved with `cg_crosshairX/Y` cvars
 
 #### Weapons
 * Fixed flamethrower damage on different `sv_fps` values where on some scenarios the dps gets effectively halved
