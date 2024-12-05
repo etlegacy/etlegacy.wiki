@@ -6,6 +6,7 @@ See also [[Libs Changelog]].
 ## 2.83.2 - (Next release)
 ### Engine
 * Fixed `Q_ParseColor` not setting Alpha by default to 1 when the value wasn't provided
+* Fixed windows resolution at initialisation when DPI is handle at OS system
 #### General
 #### Android
 * App no longer minimize when run in Fullscreen and System Bar is expanded
