@@ -40,6 +40,7 @@ See also [[Libs Changelog]].
 * Fixed players name/health crosshair draw time instant fade out
 * Added back version info to development builds loading panel
 * Allowed `cg_customCrosshair` to be moved with `cg_crosshairX/Y` cvars
+* Fixed `cursorhint` text and bar was draw on entity without a valid value
 
 #### Weapons
 * Fixed flamethrower damage on different `sv_fps` values where on some scenarios the dps gets effectively halved
