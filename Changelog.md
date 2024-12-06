@@ -33,6 +33,7 @@ See also [[Libs Changelog]].
 #### Stability & Performance
 * Fixed a crash where non-client trigering a door movement was playing a player animation
 * Restored implicit linking of entities via `create` without reusing an existing bmodel, which is used in some mapscripts
+* Improved Spectator aim-following trace computation
 
 #### Audio
 #### Graphics
