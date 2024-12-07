@@ -29,6 +29,7 @@ See also [[Libs Changelog]].
 * Fixed incorrect objective touch trigger was taking up item when out of range
 * Fixed debriefing scoreboard was parsing incorect data set
 * Prevented `/kill` command when spawnshield is active
+* Fixed crosshair selection wasn't possible for all availables crosshair
 
 #### Stability & Performance
 * Fixed a crash where non-client trigering a door movement was playing a player animation
