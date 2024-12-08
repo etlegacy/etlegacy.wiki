@@ -29,7 +29,6 @@ See also [[Libs Changelog]].
 * Fixed incorrect objective touch trigger was taking up item when out of range
 * Fixed debriefing scoreboard was parsing incorect data set
 * Prevented `/kill` command when spawnshield is active
-* Fixed crosshair selection wasn't possible for all availables crosshair
 
 #### Stability & Performance
 * Fixed a crash where non-client trigering a door movement was playing a player animation
@@ -46,6 +45,9 @@ See also [[Libs Changelog]].
 * Added back version info to development builds loading panel
 * Allowed `cg_customCrosshair` to be moved with `cg_crosshairX/Y` cvars
 * Fixed `cursorhint` text and bar was draw on entity without a valid value
+* Fixed crosshair selection wasn't possible for some crosshair
+* Fixed missing shader for some crosshair
+* Fixed missing crosshair draw in menu option
 
 #### Weapons
 * Fixed flamethrower damage on different `sv_fps` values where on some scenarios the dps gets effectively halved
