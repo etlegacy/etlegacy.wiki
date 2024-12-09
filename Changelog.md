@@ -52,6 +52,7 @@ See also [[Libs Changelog]].
 #### Weapons
 * Fixed flamethrower damage on different `sv_fps` values where on some scenarios the dps gets effectively halved
 * Fixed spread scale for scoped weapon was halved for scoped rifle and divided by almost 15 for FG42, decreasing too fast the spread recovery time
+* Removed slowdown while being scoped
 
 ## 2.83.1 - Mom it's working!! (released 11/11/2024)
 ### Engine
