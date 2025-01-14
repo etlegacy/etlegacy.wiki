@@ -40,6 +40,7 @@ See also [[Libs Changelog]].
 #### Graphics
 * Fixed tracers displaying incorrectly while spectating player
 * Fixed various 1st person hand animation quirks
+* Reduced z-fighting from 100 to 20 unit to handle some occurence on non-trivial distance
 
 #### UI
 * Fixed players name/health crosshair draw time instant fade out
