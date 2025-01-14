@@ -34,6 +34,7 @@ See also [[Libs Changelog]].
 * Fixed a crash where non-client trigering a door movement was playing a player animation
 * Restored implicit linking of entities via `create` without reusing an existing bmodel, which is used in some mapscripts
 * Improved Spectator aim-following trace computation
+* Fixed incorrect return values for create/delete script action, causing map errors
 
 #### Audio
 #### Graphics
@@ -48,6 +49,7 @@ See also [[Libs Changelog]].
 * Fixed crosshair selection wasn't possible for some crosshair
 * Fixed missing shader for some crosshair
 * Fixed missing crosshair draw in menu option
+* Removed `CREDITS` from ingame menu, as it is already available from main menu
 
 #### Weapons
 * Fixed flamethrower damage on different `sv_fps` values where on some scenarios the dps gets effectively halved
