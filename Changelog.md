@@ -39,7 +39,7 @@ See also [[Libs Changelog]].
 * Fixed `cg_autoswitch 1` removing rifle grenade when picking up rifle ammo
 * Fixed incorrect objective touch trigger was taking up item when out of range
 * Fixed debriefing scoreboard was parsing incorect data set
-* Prevented `/kill` command when spawnshield is active
+* Prevented `/kill` command when spawnshield is active (excluding revive)
 
 #### Stability & Performance
 * Fixed a crash where non-client trigering a door movement was playing a player animation
