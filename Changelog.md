@@ -3,27 +3,38 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.83.2 - (Next release)
+## 2.84 - (next released March 2025)
+### Engine
+#### General
+#### Android
+#### Raspberry PI
+#### MacOS
+#### Unix
+#### Windows
+### Client
+### Server
+### Renderer
+### Mod
+#### General
+#### Stability & Performance
+#### Audio
+#### Graphics
+#### UI
+#### Weapons
+
+## 2.83.2 - Mom it's working!!! (released 19/01/2025)
 ### Engine
 * Fixed `Q_ParseColor` not setting Alpha by default to 1 when the value wasn't provided
 * Fixed windows resolution at initialisation when DPI is handle at OS system
-#### General
 #### Android
 * App no longer minimize when run in Fullscreen and System Bar is expanded
 * Fixed backward compability with older versions of legacy mod
 * Reworked Permisions for App
 * Changed Downloaded Data Location to External Storage of the App so it acts like basepath
 * Fixed issue with demos from external sources not showing up in Replay Menu
-#### Raspberry PI
-#### MacOS
-#### Unix
-#### Windows
 ### Client
 * Fixed `+strafe` framerate dependency by normalizing all movement to 125FPS, so `m_forward/side` behave the same regardless of framerate
 
-### Server
-### Renderer
-### Mod
 #### General
 * Fixed `cg_autoswitch 1` removing rifle grenade when picking up rifle ammo
 * Fixed incorrect objective touch trigger was taking up item when out of range
@@ -36,7 +47,6 @@ See also [[Libs Changelog]].
 * Improved Spectator aim-following trace computation
 * Fixed incorrect return values for create/delete script action, causing map errors
 
-#### Audio
 #### Graphics
 * Fixed tracers displaying incorrectly while spectating player
 * Fixed various 1st person hand animation quirks
