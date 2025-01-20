@@ -20,6 +20,9 @@ See also [[Libs Changelog]].
 #### Stability & Performance
 #### Audio
 #### Graphics
+* Fixed blooded face not showing for disguised player
+* Reset `VoiceMedic` Request icon once a player has been healed back up to Max Health.
+
 #### UI
 #### Weapons
 
