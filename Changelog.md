@@ -16,6 +16,7 @@ See also [[Libs Changelog]].
 ### Renderer
 ### Mod
 #### General
+* Fixed `Backstab` with `Ka-Bar` was counting as `Knife` kill in stats
 #### Stability & Performance
 #### Audio
 #### Graphics
