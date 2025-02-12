@@ -7,6 +7,10 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 #### Android
+* Reworked UI Code
+* Added Options to Edit/Delete UI
+* UI Elements are now editable (as for now you can only change positions)
+* Fixed `shootBtn` TouchEvent postitions being wrongly calculated
 #### Raspberry PI
 #### MacOS
 #### Unix
