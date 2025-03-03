@@ -34,6 +34,7 @@ See also [[Libs Changelog]].
 
 #### UI
 #### Weapons
+* Fixed binocular and scope mask visibility in first person view
 
 ## 2.83.2 - Mom it's working!!! (released 19/01/2025)
 ### Engine
