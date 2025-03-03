@@ -26,7 +26,10 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed `Backstab` with `Ka-Bar` was counting as `Knife` kill in stats
+
 #### Stability & Performance
+* Fixed another incorrect return value in `G_ScriptAction_Delete`
+
 #### Audio
 #### Graphics
 * Fixed blooded face not showing for disguised player
