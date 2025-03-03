@@ -34,12 +34,13 @@ See also [[Libs Changelog]].
 #### Audio
 #### Graphics
 * Fixed blooded face not showing for disguised player
-* Reset `VoiceMedic` Request icon once a player has been healed back up to Max Health.
+* Reset `VoiceMedic` Request icon once a player has been healed back up to Max Health
 
 #### UI
 #### Weapons
 * Fixed binocular and scope mask visibility in first person view
-* Fixed spawntimer desynchronisation between server and client (rounding error on client side) 
+* Fixed spawntimer desynchronisation between server and client (rounding error on client side)
+* Fixed compass not drawing while wounded. By now, compass is now only hidden while in free spec (excluding shoutcaster mode) or while using multiview
 
 ## 2.83.2 - Mom it's working!!! (released 19/01/2025)
 ### Engine
