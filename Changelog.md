@@ -31,6 +31,7 @@ See also [[Libs Changelog]].
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
+* Improved `g_inactivity` and `tvg_inactivity` implementtion to prevent flooding command
 
 #### Audio
 #### Graphics
