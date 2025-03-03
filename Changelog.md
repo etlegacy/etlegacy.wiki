@@ -21,6 +21,7 @@ See also [[Libs Changelog]].
 #### Unix
 #### Windows
 ### Client
+* Fixed `qwfwd` (QuakeWorld Forward) proxy compatibility which is a recommended proxy for finding lower ping connection to QuakeWorld servers
 ### Server
 ### Renderer
 ### Mod
