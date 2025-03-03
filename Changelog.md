@@ -10,11 +10,11 @@ See also [[Libs Changelog]].
 #### Android
 * Reworked UI Code
 * Added Options to Edit/Delete UI
-* UI Elements are now editable (as for now you can only change positions)
+* UI Elements are now editable (Postitions and Scale of Buttons)
 * Removed handling of TouchEvents `shootBtn` in Java
 * All previous `shootBtn` TouchEvents has been moved to C side detect only margins of shootBtn and do `MOUSE1` similiar to Beloko/diii4a ports
 * Added svg/xml files from deltatouch/diii4a png files
-* Added option to change themes via swpipe gestures
+* Added option to change themes via swipe gestures
 * Removed `default_android.cfg` this is now absolete
 
 #### Raspberry PI
