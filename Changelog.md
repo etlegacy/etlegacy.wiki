@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
 * Improved `g_inactivity` and `tvg_inactivity` implementtion to prevent flooding command
+* Fixed hurt/heal/ammo triggers during pause were activated
 
 #### Audio
 #### Graphics
@@ -39,6 +40,8 @@ See also [[Libs Changelog]].
 * Reset `VoiceMedic` Request icon once a player has been healed back up to Max Health
 
 #### UI
+* Displayed objective indicator when shoutcaster
+
 #### Weapons
 * Fixed binocular and scope mask visibility in first person view
 * Fixed spawntimer desynchronisation between server and client (rounding error on client side)
