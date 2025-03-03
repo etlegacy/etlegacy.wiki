@@ -6,6 +6,7 @@ See also [[Libs Changelog]].
 ## 2.84 - (next released March 2025)
 ### Engine
 #### General
+* Added etpro support ETLTV
 #### Android
 * Reworked UI Code
 * Added Options to Edit/Delete UI
