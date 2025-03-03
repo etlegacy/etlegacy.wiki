@@ -28,6 +28,7 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed `Backstab` with `Ka-Bar` was counting as `Knife` kill in stats
+* Disabled self-killing prevention on `sv_cheats 1` (dev mod)
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -39,9 +40,15 @@ See also [[Libs Changelog]].
 #### Graphics
 * Fixed blooded face not showing for disguised player
 * Reset `VoiceMedic` Request icon once a player has been healed back up to Max Health
+* Fixed `cg_gunFovOffset` "taking effect" below 90 - as this is assumed to be "zooming in"
+* Added `cg_gunReviveFadeIn` cvar (default 1) to fade in 1st person weapon when revived
+* Fixed 1st person hand silencer screw animation
 
 #### UI
 * Displayed objective indicator when shoutcaster
+
+* Limbo changes : 
+  * Highlighted resolved / selected spawnpoint on map
 
 #### Weapons
 * Fixed binocular and scope mask visibility in first person view
