@@ -33,6 +33,7 @@ See also [[Libs Changelog]].
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
 * Improved `g_inactivity` and `tvg_inactivity` implementtion to prevent flooding command
 * Fixed hurt/heal/ammo triggers during pause were activated
+* Fixed 0-velocity missile bouncing scenarios where issuing too much bouncing event
 
 #### Audio
 #### Graphics
