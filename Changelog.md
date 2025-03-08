@@ -50,6 +50,7 @@ See also [[Libs Changelog]].
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
+  * Fixed autospawn indicator not updating correctly
 
 #### Weapons
 * Fixed binocular and scope mask visibility in first person view
