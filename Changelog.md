@@ -46,6 +46,7 @@ See also [[Libs Changelog]].
 
 #### UI
 * Displayed objective indicator when shoutcaster
+* Fixed fireteam health indicator on wounded players
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
