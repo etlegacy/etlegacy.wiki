@@ -16,6 +16,7 @@ See also [[Libs Changelog]].
 * Added svg/xml files from deltatouch/diii4a png files
 * Added option to change themes via swipe gestures
 * Removed `default_android.cfg` this is now absolete
+* Added Custom Keyboard Extension (Long Press on Keyboard Button to show same for hiding it, so far no text input allowed)     
 
 #### Raspberry PI
 #### MacOS
