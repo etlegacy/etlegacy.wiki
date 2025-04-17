@@ -26,11 +26,18 @@ See also [[Libs Changelog]].
 ### Client
 * Fixed `qwfwd` (QuakeWorld Forward) proxy compatibility which is a recommended proxy for finding lower ping connection to QuakeWorld servers
 ### Server
+* Added server extension `trap_SnapshotCallbackExt` for new systemcalls `G_SNAPSHOT_CALLBACK_EXT` and `GAME_SNAPSHOT_CALLBACK_EXT` (the default engine snapshot callback returns the followee clientNum instead of the clientNum of the follower). Without new snapshot callback it is impossible to send entities to select few clients.
+* Added server extension `trap_SnapshotSetClientMask` for new systemcall `G_SNAPSHOT_SETCLIENTMASK`. Extension for setting client mask for given clientNum. Clients in the mask will be added to snapshot regardless of PVS. Mask is reset every server frame, so game needs to set it every frame.
+* Added new entity `ET_EBS_SHOUTCAST` replacing `ET_LANDMINESPOT_HINT`, enabled only if above engine extensions exist and on stopwatch gametype. Updates only if there are present shoutcasters on server. Sends health, ammoclip, ammo.
+* ETLTV tv server now always broadcasts master client's client entities to viewers.
+* Added `net_overhead_print` and `net_overhead_clear` server commands to help evaluating network overhead (debug builds only)
+
 ### Renderer
 ### Mod
 #### General
 * Fixed `Backstab` with `Ka-Bar` was counting as `Knife` kill in stats
 * Disabled self-killing prevention on `sv_cheats 1` (dev mod)
+* Fixed incorrect player position at the start of intermission
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -45,6 +52,8 @@ See also [[Libs Changelog]].
 * Fixed `cg_gunFovOffset` "taking effect" below 90 - as this is assumed to be "zooming in"
 * Added `cg_gunReviveFadeIn` cvar (default 1) to fade in 1st person weapon when revived
 * Fixed 1st person hand silencer screw animation
+* Increased 1st person grenade charge animation time
+* Fixed NoJuice Animation continuing when switching to Syringe
 
 #### UI
 * Displayed objective indicator when shoutcaster
@@ -53,6 +62,9 @@ See also [[Libs Changelog]].
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
   * Fixed autospawn indicator not updating correctly
+
+* Menu changes:
+  * Increased Map/Player Callvote Menu heigh
 
 #### Weapons
 * Fixed binocular and scope mask visibility in first person view
