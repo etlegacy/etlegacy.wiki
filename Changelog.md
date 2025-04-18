@@ -58,6 +58,7 @@ See also [[Libs Changelog]].
 #### UI
 * Displayed objective indicator when shoutcaster
 * Fixed fireteam health indicator on wounded players
+* Fixed needle draw for RG powerbar was missing when holding pliers and grenades
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
