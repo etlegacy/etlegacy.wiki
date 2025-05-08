@@ -38,6 +38,7 @@ See also [[Libs Changelog]].
 * Fixed `Backstab` with `Ka-Bar` was counting as `Knife` kill in stats
 * Disabled self-killing prevention on `sv_cheats 1` (dev mod)
 * Fixed incorrect player position at the start of intermission
+* Fixed excessive demo version prints
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -71,6 +72,7 @@ See also [[Libs Changelog]].
 * Fixed binocular and scope mask visibility in first person view
 * Fixed spawntimer desynchronisation between server and client (rounding error on client side)
 * Fixed compass not drawing while wounded. By now, compass is now only hidden while in free spec (excluding shoutcaster mode) or while using multiview
+* Increased FPS_RECOIL_FACTOR from 71 to 83 to balance the increased time window for sprint + scope
 
 ## 2.83.2 - Mom it's working!!! (released 19/01/2025)
 ### Engine
