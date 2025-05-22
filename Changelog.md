@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.84 - (next released March 2025)
+## 2.84 - (next released Soon)
 ### Engine
 #### General
 * Added etpro support ETLTV
@@ -45,6 +45,7 @@ See also [[Libs Changelog]].
 * Improved `g_inactivity` and `tvg_inactivity` implementtion to prevent flooding command
 * Fixed hurt/heal/ammo triggers during pause were activated
 * Fixed 0-velocity missile bouncing scenarios where issuing too much bouncing event
+* Fixed omnibot `GetEntityName` shaal return empty name with of null value when ent is valid
 
 #### Audio
 #### Graphics
