@@ -1,3 +1,11 @@
+## Smartphone Android Versions and specs Requirement
+
+We are currently targeting Android 15 (API 35).
+
+Minimum Android Version you can run App is Android 8 (API 26).
+
+Your phone needs to support `aarch64` architecute same goes for Android Version, but you can also run this app on `x86_64` and `x86`
+
 ## Android Installer
 
 The Android installer installs the whole ET: Legacy universe. It will download the original Wolfenstein: Enemy Territory assets if they are not found on your computer.
