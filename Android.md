@@ -1,4 +1,4 @@
-## Smartphone Android Versions and specs Requirement
+## Smartphone Android Versions and Spec Requirements
 
 We are currently targeting Android 15 (API 35).
 
