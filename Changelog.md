@@ -18,7 +18,7 @@ See also [[Libs Changelog]].
 * Removed `default_android.cfg` this is now absolete
 * Added Custom Keyboard Extension (Long Press on Keyboard Button to show/hide it, so far no text input allowed)
 * Physical Keyboard (USB) is now `90%` working, no bluetooth keyboard tested.
-* Mouse is now fully working
+* Mouse input is now fully working
 
 #### Raspberry PI
 #### MacOS
