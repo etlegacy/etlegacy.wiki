@@ -47,7 +47,6 @@ See also [[Libs Changelog]].
 * Fixed incorrect player position at the start of intermission
 * Fixed excessive demo version prints
 * Added headshot obituaries
-* Added `selectclosestspawnpt` command that automatically selects the minor spawn closest to you
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
