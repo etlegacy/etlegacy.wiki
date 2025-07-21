@@ -7,6 +7,7 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 * Added etpro support ETLTV
+
 #### Android
 * Reworked UI Code
 * Added Options to Edit/Delete UI
@@ -23,15 +24,20 @@ See also [[Libs Changelog]].
 #### Raspberry PI
 #### MacOS
 #### Unix
+* Implemented `Sys_Microseconds` function
 #### Windows
 ### Client
 * Fixed `qwfwd` (QuakeWorld Forward) proxy compatibility which is a recommended proxy for finding lower ping connection to QuakeWorld servers
+
 ### Server
 * Added server extension `trap_SnapshotCallbackExt` for new systemcalls `G_SNAPSHOT_CALLBACK_EXT` and `GAME_SNAPSHOT_CALLBACK_EXT` (the default engine snapshot callback returns the followee clientNum instead of the clientNum of the follower). Without new snapshot callback it is impossible to send entities to select few clients.
 * Added server extension `trap_SnapshotSetClientMask` for new systemcall `G_SNAPSHOT_SETCLIENTMASK`. Extension for setting client mask for given clientNum. Clients in the mask will be added to snapshot regardless of PVS. Mask is reset every server frame, so game needs to set it every frame.
 * Added new entity `ET_EBS_SHOUTCAST` replacing `ET_LANDMINESPOT_HINT`, enabled only if above engine extensions exist and on stopwatch gametype. Updates only if there are present shoutcasters on server. Sends health, ammoclip, ammo.
 * ETLTV tv server now always broadcasts master client's client entities to viewers.
 * Added `net_overhead_print` and `net_overhead_clear` server commands to help evaluating network overhead (debug builds only)
+* Changeed `sv_fps` cvar to `CVAR_SYSTEMINFO` so client(s) can tell what is the exact server fps at all times
+* Changed `tvgame` and `game` modules register `CVAR_SYSTEMINFO` flag only in case if engine doesn't have `sv_fps` cvar registered (if it exists they cannot overwrite neither the value nor the flag of cvar)
+
 
 ### Renderer
 ### Mod
@@ -40,6 +46,8 @@ See also [[Libs Changelog]].
 * Disabled self-killing prevention on `sv_cheats 1` (dev mod)
 * Fixed incorrect player position at the start of intermission
 * Fixed excessive demo version prints
+* Added headshot obituaries
+* Added `selectclosestspawnpt` command that automatically selects the minor spawn closest to you
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
