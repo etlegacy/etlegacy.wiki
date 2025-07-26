@@ -76,6 +76,15 @@ See also [[Libs Changelog]].
 * Added style option `suffix` to draw unit on ping and speed components
 * Added weapon heat bar component `weaponheatbar`
 * Added style option `only ticking` to only draw weapon icon on cooking state
+* Added `cg_scopeReticleStyle` cvar :
+  * 0 - use default
+  * 1 - force cross
+  * 2 - force 3 posts (center dot will be drawn if of a different color)
+  * 3 - force center dot only
+* Added `cg_scopeReticleColor` cvar to color of the scope reticle
+* Added `cg_scopeReticleDotColor` cvar to color the scope reticle center dot
+* Added `cg_scopeReticleLineTickness` cvar to resize the scope reticle lines
+* Added` cg_scopeReticleDotTickness` cvar to resize the scole reticle center dot
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
