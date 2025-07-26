@@ -73,6 +73,9 @@ See also [[Libs Changelog]].
 * Fixed Right Mouse Button outside of UI elements goes back to last focused UI element
 * Added rotating map compass via `Point North` style option for compass
 * Fixed cardinal points alignment on compass
+* Added style option `suffix` to draw unit on ping and speed components
+* Added weapon heat bar component `weaponheatbar`
+* Added style option `only ticking` to only draw weapon icon on cooking state
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
