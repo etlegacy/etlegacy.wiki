@@ -38,7 +38,6 @@ See also [[Libs Changelog]].
 * Changeed `sv_fps` cvar to `CVAR_SYSTEMINFO` so client(s) can tell what is the exact server fps at all times
 * Changed `tvgame` and `game` modules register `CVAR_SYSTEMINFO` flag only in case if engine doesn't have `sv_fps` cvar registered (if it exists they cannot overwrite neither the value nor the flag of cvar)
 
-
 ### Renderer
 ### Mod
 #### General
@@ -47,6 +46,7 @@ See also [[Libs Changelog]].
 * Fixed incorrect player position at the start of intermission
 * Fixed excessive demo version prints
 * Added headshot obituaries
+* Fixed omnibot skipping ponctual event frame update (gibbing, ...)
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -69,6 +69,10 @@ See also [[Libs Changelog]].
 * Displayed objective indicator when shoutcaster
 * Fixed fireteam health indicator on wounded players
 * Fixed needle draw for RG powerbar was missing when holding pliers and grenades
+* Fixed scrollbar behavior as dragging scrollbar would stop at arbitrary points
+* Fixed Right Mouse Button outside of UI elements goes back to last focused UI element
+* Added rotating map compass via `Point North` style option for compass
+* Fixed cardinal points alignment on compass
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
