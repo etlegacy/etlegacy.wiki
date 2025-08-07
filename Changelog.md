@@ -72,6 +72,7 @@ See also [[Libs Changelog]].
 * Displayed objective indicator when shoutcaster
 * Fixed fireteam health indicator on wounded players
 * Fixed needle draw for RG powerbar was missing when holding pliers and grenades
+* Fixed compass not drawing while wounded
 * Fixed scrollbar behavior as dragging scrollbar would stop at arbitrary points
 * Fixed Right Mouse Button outside of UI elements goes back to last focused UI element
 * Added rotating map compass via `Point North` style option for compass
