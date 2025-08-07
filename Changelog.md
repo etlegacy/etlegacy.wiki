@@ -64,6 +64,9 @@ See also [[Libs Changelog]].
 * Fixed 1st person hand silencer screw animation
 * Increased 1st person grenade charge animation time
 * Fixed NoJuice Animation continuing when switching to Syringe
+* Faster 3P death animations for explosives
+* Changed smoke textures on Low Texture Details
+* Fix tons of `nomipmaps` to `nopicmip` option on textures
 
 #### UI
 * Displayed objective indicator when shoutcaster
@@ -84,7 +87,9 @@ See also [[Libs Changelog]].
 * Added `cg_scopeReticleColor` cvar to color of the scope reticle
 * Added `cg_scopeReticleDotColor` cvar to color the scope reticle center dot
 * Added `cg_scopeReticleLineTickness` cvar to resize the scope reticle lines
-* Added` cg_scopeReticleDotTickness` cvar to resize the scole reticle center dot
+* Added `cg_scopeReticleDotTickness` cvar to resize the scole reticle center dot
+* Added  `cg_fireteamSpritesColor` cvar to color the fireateam sprite color
+* Added  `cg_fireteamSpritesColorSelected` cvar to color the fireateam sprite color when buddy is selected
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
