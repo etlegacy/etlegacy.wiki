@@ -7,6 +7,8 @@ See also [[Libs Changelog]].
 ### Engine
 #### General
 * Added etpro support ETLTV
+* Fixed etltv server message queue wasn't freed
+* Fixed off by one error in `Q_TruncateStr`, which was causing some string to be truncated
 
 #### Android
 * Reworked UI Code
@@ -91,6 +93,7 @@ See also [[Libs Changelog]].
 * Added `cg_scopeReticleDotTickness` cvar to resize the scole reticle center dot
 * Added  `cg_fireteamSpritesColor` cvar to color the fireateam sprite color
 * Added  `cg_fireteamSpritesColorSelected` cvar to color the fireateam sprite color when buddy is selected
+* Added fireteam spawnpoint number in fireteam component
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
