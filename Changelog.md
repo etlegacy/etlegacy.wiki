@@ -94,6 +94,7 @@ See also [[Libs Changelog]].
 * Added  `cg_fireteamSpritesColor` cvar to color the fireateam sprite color
 * Added  `cg_fireteamSpritesColorSelected` cvar to color the fireateam sprite color when buddy is selected
 * Added fireteam spawnpoint number in fireteam component
+* Added `cg_customCrosshairDynamicColor` cvar to enable dynamic heal coloration with custom crosshair
 
 * Limbo changes : 
   * Highlighted resolved / selected spawnpoint on map
