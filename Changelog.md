@@ -69,6 +69,7 @@ See also [[Libs Changelog]].
 * Faster 3P death animations for explosives
 * Changed smoke textures on Low Texture Details
 * Fix tons of `nomipmaps` to `nopicmip` option on textures
+* Offsetted minor spawn ID's slightly off the ground
 
 #### UI
 * Displayed objective indicator when shoutcaster
