@@ -50,6 +50,7 @@ See also [[Libs Changelog]].
 * Added headshot obituaries
 * Fixed omnibot skipping ponctual event frame update (gibbing, ...)
 * Fixed emplaced gun repair was stucking stamina recovering when empty
+* Added "Dynamite defused" message on center print screen
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
