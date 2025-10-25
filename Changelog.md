@@ -49,6 +49,7 @@ See also [[Libs Changelog]].
 * Fixed excessive demo version prints
 * Added headshot obituaries
 * Fixed omnibot skipping ponctual event frame update (gibbing, ...)
+* Fixed emplaced gun repair was stucking stamina recovering when empty
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -56,6 +57,8 @@ See also [[Libs Changelog]].
 * Fixed hurt/heal/ammo triggers during pause were activated
 * Fixed 0-velocity missile bouncing scenarios where issuing too much bouncing event
 * Fixed omnibot `GetEntityName` shaal return empty name with of null value when ent is valid
+* Fixed dynamite hitbox trigger detection when near TOI, which was smaller than vanilla and would not trigger planted state on some objective
+* Improved pliers ticking usage server side (less computation)
 
 #### Audio
 #### Graphics
