@@ -9,6 +9,7 @@ See also [[Libs Changelog]].
 * Added etpro support ETLTV
 * Fixed etltv server message queue wasn't freed
 * Fixed off by one error in `Q_TruncateStr`, which was causing some string to be truncated
+* Added LuaJIT support
 
 #### Android
 * Reworked UI Code
