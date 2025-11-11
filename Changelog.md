@@ -74,6 +74,8 @@ See also [[Libs Changelog]].
 * Changed smoke textures on Low Texture Details
 * Fix tons of `nomipmaps` to `nopicmip` option on textures
 * Offsetted minor spawn ID's slightly off the ground
+* Fixed client side coronas not replicating wrapping behavior for color and scale like server side coronas do, resulting in mismatched visuals for same parameters depending on whether the corona was client or server sided
+* Fixed server side coronas culling too early from view on widescreen aspect ratios
 
 #### UI
 * Displayed objective indicator when shoutcaster
@@ -95,21 +97,22 @@ See also [[Libs Changelog]].
 * Added `cg_scopeReticleColor` cvar to color of the scope reticle
 * Added `cg_scopeReticleDotColor` cvar to color the scope reticle center dot
 * Added `cg_scopeReticleLineTickness` cvar to resize the scope reticle lines
-* Added `cg_scopeReticleDotTickness` cvar to resize the scole reticle center dot
-* Added  `cg_fireteamSpritesColor` cvar to color the fireateam sprite color
-* Added  `cg_fireteamSpritesColorSelected` cvar to color the fireateam sprite color when buddy is selected
-* Added fireteam spawnpoint number in fireteam component
+* Added `cg_scopeReticleDotTickness` cvar to resize the scope reticle center dot
+* Added  `cg_fireteamSpritesColor` cvar to color the fireteam sprite color
+* Added  `cg_fireteamSpritesColorSelected` cvar to color the fireteam sprite color when buddy is selected
+* Added fireteam spawn point number in fireteam component
 * Added `cg_customCrosshairDynamicColor` cvar to enable dynamic heal coloration with custom crosshair
 * Removed `cg_teamChatHeight` cvar
-* Changed ingame chat maximum messages buffer from 8 to 128.
-* Added dynamic chat line number display depending of heigh space
+* Changed in-game chat maximum messages buffer from `8` to `128`
+* Added dynamic chat line number depending of height space
+* 
 
 * Limbo changes : 
-  * Highlighted resolved / selected spawnpoint on map
+  * Highlighted resolved / selected spawn point on map
   * Fixed autospawn indicator not updating correctly
 
 * Menu changes:
-  * Increased Map/Player Callvote Menu heigh
+  * Increased Map/Player Callvote Menu height
 
 #### Weapons
 * Fixed binocular and scope mask visibility in first person view
