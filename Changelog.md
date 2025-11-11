@@ -51,6 +51,7 @@ See also [[Libs Changelog]].
 * Fixed omnibot skipping ponctual event frame update (gibbing, ...)
 * Fixed emplaced gun repair was stucking stamina recovering when empty
 * Added "Dynamite defused" message on center print screen
+* Fixed multiple database lock issues on `XpSave` feature on
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
