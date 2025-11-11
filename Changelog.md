@@ -53,6 +53,7 @@ See also [[Libs Changelog]].
 * Fixed emplaced gun repair was stucking stamina recovering when empty
 * Added "Dynamite defused" message on center print screen
 * Fixed multiple database lock issues on `XpSave` feature on
+* Added `setclosestspawnpt` command that automatically selects the minor (or major) spawn closest to you.
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
