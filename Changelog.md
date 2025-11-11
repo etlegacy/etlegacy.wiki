@@ -107,7 +107,8 @@ See also [[Libs Changelog]].
 * Removed `cg_teamChatHeight` cvar
 * Changed in-game chat maximum messages buffer from `8` to `128`
 * Added dynamic chat line number depending of height space
-* 
+* Changed compass draw order to be draw on top of all HUD elements
+* Fixed draw order from HUD loaded from files
 
 * Limbo changes : 
   * Highlighted resolved / selected spawn point on map
