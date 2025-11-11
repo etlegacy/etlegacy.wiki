@@ -104,7 +104,7 @@ See also [[Libs Changelog]].
 * Added  `cg_fireteamSpritesColor` cvar to color the fireteam sprite color
 * Added  `cg_fireteamSpritesColorSelected` cvar to color the fireteam sprite color when buddy is selected
 * Added fireteam spawn point number in fireteam component
-* Added `cg_customCrosshairDynamicColor` cvar to enable dynamic heal coloration with custom crosshair
+* Added `cg_customCrosshairHealth` cvar to enable dynamic heal coloration with custom crosshair
 * Removed `cg_teamChatHeight` cvar
 * Changed in-game chat maximum messages buffer from `8` to `128`
 * Added dynamic chat line number depending of height space
