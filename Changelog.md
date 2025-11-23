@@ -31,6 +31,9 @@ See also [[Libs Changelog]].
 #### Windows
 ### Client
 * Fixed `qwfwd` (QuakeWorld Forward) proxy compatibility which is a recommended proxy for finding lower ping connection to QuakeWorld servers
+* Fixed demo timeout when rewinding
+* Fixed gamestate not updating on demo rewind in some cases
+* Allowed rewinding/fast-forwarding when demo is paused
 
 ### Server
 * Added server extension `trap_SnapshotCallbackExt` for new systemcalls `G_SNAPSHOT_CALLBACK_EXT` and `GAME_SNAPSHOT_CALLBACK_EXT` (the default engine snapshot callback returns the followee clientNum instead of the clientNum of the follower). Without new snapshot callback it is impossible to send entities to select few clients.
@@ -54,6 +57,11 @@ See also [[Libs Changelog]].
 * Added "Dynamite defused" message on center print screen
 * Fixed multiple database lock issues on `XpSave` feature on
 * Added `setclosestspawnpt` command that automatically selects the minor (or major) spawn closest to you.
+* Fixed landmines flag breaking on demo rewind
+* Fixed out of bound access in demo rewind (i.e causing visual glitches when 'W' key got pressed on map sw_goldrush_te around the lighthouse after the tank passed the tank barrier)
+* Fixed missing endline on send console command
+* Draw demo overlay/help window during intermission
+* Fixed multiview commands weren't displayed with console autocompletion
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -110,6 +118,9 @@ See also [[Libs Changelog]].
 * Added dynamic chat line number depending of height space
 * Changed compass draw order to be draw on top of all HUD elements
 * Fixed draw order from HUD loaded from files
+* Added `popupmessages4`component
+* Added `double digits` style option to `spawntimer`, `reinforcement`, `roundtimer` component
+* Added `No echo` filter option to popupmessage component, allowing filtering echo message wich are not objective annoucement
 
 * Limbo changes : 
   * Highlighted resolved / selected spawn point on map
