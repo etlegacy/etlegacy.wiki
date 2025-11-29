@@ -123,6 +123,7 @@ See also [[Libs Changelog]].
 * Added `double digits` style option to `spawntimer`, `reinforcement`, `roundtimer` component
 * Added `No echo` filter option to popupmessage component, allowing filtering echo message wich are not objective annoucement
 * Fixed needle bar placement in HUD for certain combinations
+* Fixed shader scripts for shadown flag icon `cm_flagshadow` so that its not drawn outside of compass
 
 * Limbo changes : 
   * Highlighted resolved / selected spawn point on map
