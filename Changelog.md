@@ -124,6 +124,17 @@ See also [[Libs Changelog]].
 * Added `No echo` filter option to popupmessage component, allowing filtering echo message wich are not objective annoucement
 * Fixed needle bar placement in HUD for certain combinations
 * Fixed shader scripts for shadown flag icon `cm_flagshadow` so that its not drawn outside of compass
+* Rework fireteam overlay (fixes and improvements) :
+  * Fixed general bad scaling/positioning of various elements due to usage of integer size/positions, everything is now using floats to move/scale more accurately
+  * Fixed No header option always forcing minimum of 2 lines to be drawn even if fireteam only contained 1 member
+  * Fixed locations/spawn point locations not cropping properly when comp max width was reached, both are now equally cropped if max width is reached
+  * Fixed numeric spawn point display being too close to location string
+  * Fixed colorless name and status colored name not working correctly if player name contained a caret
+  * Fixed powerup icon next to names drawing too much to the left, and using hardcoded width offset instead of respecting text scaling option of the comp
+  * Fixed fireteam header ignoring comp text style options
+  * Fixed fireteam names ignoring comp text style options, unless names were right-algined
+  * Added ability to draw names left-aligned with fixed width, by setting cg_fireteamNameAlign -1
+
 
 * Limbo changes : 
   * Highlighted resolved / selected spawn point on map
