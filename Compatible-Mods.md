@@ -60,7 +60,7 @@ $ LD_PRELOAD=/usr/lib32/libXext.so.6 ./etl.i386
 ### Android
 
 * Minimum Android SDK Version: 26
-* Target Android SDK Version: 33
-* Compiled with Android SDK Version: 33
+* Target Android SDK Version: 36
+* Compiled with Android SDK Version: 36
 * Compatible architectures:  `x86 x86_64 aarch64`
 * Only Client Side is available
