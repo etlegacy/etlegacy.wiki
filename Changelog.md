@@ -160,17 +160,17 @@ See also [[Libs Changelog]].
   * End Angle  : The angle between 0 and 360 relative to the start point pointing to the last point to be draw on the circle
   * Thickness  : The circle thickness in pixel
 * Added the possibility to control feed tempo time customization from editor : 
-  * Time      : 
-  * Stay Time : 
-  * Fade Time : 
+  * Time      : Delay before showing the message
+  * Stay Time : Delay for displaying message before starting fading it
+  * Fade Time : Delay of fading effect before removing message
 * Removed `cg_popupFadeTime`, `cg_popupStayTime`, `cg_popupTime`, `cg_popupXPGainFadeTime`, `cg_popupXPGainStayTime` and `cg_popupXPGainTime` cvars
-* Added following feature binded to s / r / m keys (Thoses are helper to properly shape text and bar comp): 
-  * s : shape the selected component bound into a square, using the longest side for both side
-  * r : shape the selected component bound into a rectangle with proper ratio using 20% on the lngest side for the smaller side
-  * m : mirror the width and heigh of the selected component bound
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
+  * Added following feature binded to s / r / m keys (Thoses are helper to properly shape text and bar comp): 
+    * s : shape the selected component bound into a square, using the longest side for both side
+    * r : shape the selected component bound into a rectangle with proper ratio using 20% on the longest side for the smaller side
+    * m : mirror the width and height of the selected component bound
 
 * Limbo changes : 
   * Highlighted resolved / selected spawn point on map
