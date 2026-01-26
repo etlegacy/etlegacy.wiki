@@ -10,6 +10,8 @@ See also [[Libs Changelog]].
 * Fixed etltv server message queue wasn't freed
 * Fixed off by one error in `Q_TruncateStr`, which was causing some string to be truncated
 * Added LuaJIT support
+* Removed SVG/NanoSVG suppport. Implementation was partially broken, thus discouraged and caused a significant increase in loading times.
+* Rasterized embed SDL splash and shrink splash image < 512 res
 
 #### Android
 * Reworked UI Code
@@ -45,6 +47,10 @@ See also [[Libs Changelog]].
 * Changed `tvgame` and `game` modules register `CVAR_SYSTEMINFO` flag only in case if engine doesn't have `sv_fps` cvar registered (if it exists they cannot overwrite neither the value nor the flag of cvar)
 
 ### Renderer
+* Added `r_debugShader` cvar to display shader name by trace
+* Added `maxpicmip` directive to shader option to control picmip individually
+* Added `///etl///` directive to shader option so only ETL client can parse those directive (ignored by 2.6b client)
+
 ### Mod
 #### General
 * Fixed `Backstab` with `Ka-Bar` was counting as `Knife` kill in stats
@@ -63,13 +69,20 @@ See also [[Libs Changelog]].
 * Draw demo overlay/help window during intermission
 * Fixed multiview commands weren't displayed with console autocompletion
 * Fixed corpses floating 1u off ground when player died on ground
+* Fixed `cg_weapaltSwitches 0` wasn't working correctly
+* Fixed Gib Event to be received correctly on client side and not sink into oblivion due to max event per entity received
+* Added `g_teamInfoUpdateRate` cvar to control `teaminfo` update rate. (Higher rate generate more traffic network which can impact server performance)
+* Fixed intermission camera breaking when limbo menu is opened
+* Don't draw the selected spawnpoint indicator if we're spectating, have different team selected, or intermission is active
+* Don't send `getspawnpt` during intermission, or if we're spectating, when limbo menu is opened
+* Don't respond to `getspawnpt` commands from spectators
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
 * Improved `g_inactivity` and `tvg_inactivity` implementtion to prevent flooding command
 * Fixed hurt/heal/ammo triggers during pause were activated
 * Fixed 0-velocity missile bouncing scenarios where issuing too much bouncing event
-* Fixed omnibot `GetEntityName` shaal return empty name with of null value when ent is valid
+* Fixed omnibot `GetEntityName` shall return empty name with of null value when ent is valid
 * Fixed dynamite hitbox trigger detection when near TOI, which was smaller than vanilla and would not trigger planted state on some objective
 * Improved pliers ticking usage server side (less computation)
 
@@ -88,6 +101,10 @@ See also [[Libs Changelog]].
 * Offsetted minor spawn ID's slightly off the ground
 * Fixed client side coronas not replicating wrapping behavior for color and scale like server side coronas do, resulting in mismatched visuals for same parameters depending on whether the corona was client or server sided
 * Fixed server side coronas culling too early from view on widescreen aspect ratios
+* Reduced blood puffs effect by reducing scale by 85% and opacity by 65% from the original value
+* Added `cg_bloodForcePuffsForDamage` cvar. Default "1" - if enabled always shows smoke puffs for shooting invulnerable players (spawn prot., rez shield) otherwise always shows blood puffs.
+* Lerped rifle grenades to look nicer
+* Removed smoke/blood puffs for self in first person view
 
 #### UI
 * Displayed objective indicator when shoutcaster
@@ -134,7 +151,26 @@ See also [[Libs Changelog]].
   * Fixed fireteam header ignoring comp text style options
   * Fixed fireteam names ignoring comp text style options, unless names were right-algined
   * Added ability to draw names left-aligned with fixed width, by setting cg_fireteamNameAlign -1
+* Masked password prompt text with '*' to protect from potential leak when sharing screen
+* Moved the dev banner in main menu to be top centered
+* Removed `nomipmaps` for simple icons
+* Added the possibility to draw a bar as a circle add following customization
+  * Density    : Control the number of squares to be draw to complete the circle depending of the thickness.
+  * Star Angle : The angle between 0 and 360 where the first point is draw on the circle
+  * End Angle  : The angle between 0 and 360 relative to the start point pointing to the last point to be draw on the circle
+  * Thickness  : The circle thickness in pixel
+* Added the possibility to control feed tempo time customization from editor : 
+  * Time      : 
+  * Stay Time : 
+  * Fade Time : 
+* Removed `cg_popupFadeTime`, `cg_popupStayTime`, `cg_popupTime`, `cg_popupXPGainFadeTime`, `cg_popupXPGainStayTime` and `cg_popupXPGainTime` cvars
+* Added following feature binded to s / r / m keys (Thoses are helper to properly shape text and bar comp): 
+  * s : shape the selected component bound into a square, using the longest side for both side
+  * r : shape the selected component bound into a rectangle with proper ratio using 20% on the lngest side for the smaller side
+  * m : mirror the width and heigh of the selected component bound
 
+* HUD Editor
+  * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
 
 * Limbo changes : 
   * Highlighted resolved / selected spawn point on map
@@ -143,11 +179,22 @@ See also [[Libs Changelog]].
 * Menu changes:
   * Increased Map/Player Callvote Menu height
 
+* Demo UI
+  * Fixed cursor timeout when interacting with demo UI
+  * Enhanced demo UI buttons : 
+    * Buttons now have proper graphics, rather than using '<', '||' and '>' strings
+    * Play/pause button now shows a pause or play icon, depending whether the playback is paused or not
+    * Buttons now have a hover color, and audible feedback when clicked
+    * Current / end time of demo is now visible underneath the ticker
+    * The ticker now performs actions on key up rather than key down - this allows dragging the ticker to a specific time, and then releasing mouse button
+    * Hovering over the ticker or dragging it now displays a tooltip, indicating the timestamp at mouse cursor position
+
 #### Weapons
 * Fixed binocular and scope mask visibility in first person view
 * Fixed spawntimer desynchronisation between server and client (rounding error on client side)
 * Fixed compass not drawing while wounded. By now, compass is now only hidden while in free spec (excluding shoutcaster mode) or while using multiview
 * Increased FPS_RECOIL_FACTOR from 71 to 83 to balance the increased time window for sprint + scope
+* Disabled zoom sway for binoculars
 
 ## 2.83.2 - Mom it's working!!! (released 19/01/2025)
 ### Engine
