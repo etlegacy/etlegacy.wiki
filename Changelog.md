@@ -76,6 +76,8 @@ See also [[Libs Changelog]].
 * Don't draw the selected spawnpoint indicator if we're spectating, have different team selected, or intermission is active
 * Don't send `getspawnpt` during intermission, or if we're spectating, when limbo menu is opened
 * Don't respond to `getspawnpt` commands from spectators
+* Added `cg_shoutcastTeamScoreRed` and `cg_shoutcastTeamScoreBlue` cvars to display team score in shoutcaster team name comp
+* Added commands to handle teams score by increasing / decreasing / reset score and swap team name/score values : `scPlusRedScore`, `scMinusRedScore`, `scResetRedScore` , `scPlusBlueScore`, `scMinusBlueScore`, `scResetBlueScore`, `scSwapTeamLabels`
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -164,6 +166,8 @@ See also [[Libs Changelog]].
   * Stay Time : Delay for displaying message before starting fading it
   * Fade Time : Delay of fading effect before removing message
 * Removed `cg_popupFadeTime`, `cg_popupStayTime`, `cg_popupTime`, `cg_popupXPGainFadeTime`, `cg_popupXPGainStayTime` and `cg_popupXPGainTime` cvars
+* Added `Show score` style to display the score with the team name on shoutcaster team name comp
+* Added `Swap score` style to display the score first then the team name on shoutcaster team name comp
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
