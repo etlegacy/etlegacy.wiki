@@ -107,6 +107,7 @@ See also [[Libs Changelog]].
 * Added `cg_bloodForcePuffsForDamage` cvar. Default "1" - if enabled always shows smoke puffs for shooting invulnerable players (spawn prot., rez shield) otherwise always shows blood puffs.
 * Lerped rifle grenades to look nicer
 * Removed smoke/blood puffs for self in first person view
+* Fixed spawnpoint drawing position on fallback path
 
 #### UI
 * Displayed objective indicator when shoutcaster
