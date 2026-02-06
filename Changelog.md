@@ -45,6 +45,16 @@ See also [[Libs Changelog]].
 * Added `net_overhead_print` and `net_overhead_clear` server commands to help evaluating network overhead (debug builds only)
 * Changeed `sv_fps` cvar to `CVAR_SYSTEMINFO` so client(s) can tell what is the exact server fps at all times
 * Changed `tvgame` and `game` modules register `CVAR_SYSTEMINFO` flag only in case if engine doesn't have `sv_fps` cvar registered (if it exists they cannot overwrite neither the value nor the flag of cvar)
+* Added extended fucntionality of XPSave `g_xpSaver` you can now use these
+```
+#define XPSF_ENABLE              1  ///< enable XP Save on disconnect
+#define XPSF_NR_MAPRESET         2  ///< no reset on map restarts
+#define XPSF_NR_EVER             4  ///< no reset ever
+#define XPSF_WIPE_DUP_GUID       8  ///< call ClientDisconnect() on clients with the same GUID
+#define XPSF_DISABLE_STOPWATCH   16 ///< do not use xp-save when playing stopwatch
+#define XPSF_CONVERT             32 ///< if enabled the server tries to import old .xp format into etl database
+```
+* Added `g_xpSaverMaxAge` to determine how long to keep saved xp, skillpoints and medals of the player
 
 ### Renderer
 * Added `r_debugShader` cvar to display shader name by trace
