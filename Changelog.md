@@ -182,6 +182,7 @@ See also [[Libs Changelog]].
 * Added text alignment to `followtext` component
 * Fixed border and background draw to `followtext` component
 * Added `clipbar` component, allowing showing remaining available ammo in clip or in reserve in case of non clip weapon
+* Added health bar into fireteam overlay
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
