@@ -45,7 +45,7 @@ See also [[Libs Changelog]].
 * Added `net_overhead_print` and `net_overhead_clear` server commands to help evaluating network overhead (debug builds only)
 * Changeed `sv_fps` cvar to `CVAR_SYSTEMINFO` so client(s) can tell what is the exact server fps at all times
 * Changed `tvgame` and `game` modules register `CVAR_SYSTEMINFO` flag only in case if engine doesn't have `sv_fps` cvar registered (if it exists they cannot overwrite neither the value nor the flag of cvar)
-* Added extended fucntionality of XPSave `g_xpSaver` you can now use these
+* Added extended functionality of XPSave `g_xpSaver` you can now use these
 ```
 #define XPSF_ENABLE              1  ///< enable XP Save on disconnect
 #define XPSF_NR_MAPRESET         2  ///< no reset on map restarts
@@ -59,7 +59,7 @@ See also [[Libs Changelog]].
 ### Renderer
 * Added `r_debugShader` cvar to display shader name by trace
 * Added `maxpicmip` directive to shader option to control picmip individually
-* Added `///etl///` directive to shader option so only ETL client can parse those directive (ignored by 2.6b client)
+* Added `///etl///` directive to shader option so only ETL client can parse those directives (ignored by 2.6b client)
 
 ### Mod
 #### General
@@ -179,6 +179,9 @@ See also [[Libs Changelog]].
 * Removed `cg_popupFadeTime`, `cg_popupStayTime`, `cg_popupTime`, `cg_popupXPGainFadeTime`, `cg_popupXPGainStayTime` and `cg_popupXPGainTime` cvars
 * Added `Show score` style to display the score with the team name on shoutcaster team name comp
 * Added `Swap score` style to display the score first then the team name on shoutcaster team name comp
+* Added text alignment to `followtext` component
+* Fixed border and background draw to `followtext` component
+* Added `clipbar` component, allowing showing remaining available ammo in clip or in reserve in case of non clip weapon
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
@@ -186,6 +189,7 @@ See also [[Libs Changelog]].
     * s : shape the selected component bound into a square, using the longest side for both side
     * r : shape the selected component bound into a rectangle with proper ratio using 20% on the longest side for the smaller side
     * m : mirror the width and height of the selected component bound
+  * Fixed `customcrosshair` positioning in HUD editor
 
 * Limbo changes : 
   * Highlighted resolved / selected spawn point on map
