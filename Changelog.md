@@ -188,6 +188,7 @@ See also [[Libs Changelog]].
 * Fixed desync between crosshair bar and hint icon
 * Fixed levelshot in loading menu was stretched
 * Added custom icons to player connect/disconnect in popupmessage feed
+* Added spectator flag icon for team chat spectator text message
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
