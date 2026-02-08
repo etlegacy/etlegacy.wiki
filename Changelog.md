@@ -185,6 +185,7 @@ See also [[Libs Changelog]].
 * Added health bar into fireteam overlay
 * Added `Health Text` and `Health bar` style toggle option for fireteam overlay comp
 * Fixed some compass icons were draw outside border
+* Fixed desync between crosshair bar and hint icon
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
