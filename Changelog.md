@@ -88,6 +88,7 @@ See also [[Libs Changelog]].
 * Don't respond to `getspawnpt` commands from spectators
 * Added `cg_shoutcastTeamScoreRed` and `cg_shoutcastTeamScoreBlue` cvars to display team score in shoutcaster team name comp
 * Added commands to handle teams score by increasing / decreasing / reset score and swap team name/score values : `scPlusRedScore`, `scMinusRedScore`, `scResetRedScore` , `scPlusBlueScore`, `scMinusBlueScore`, `scResetBlueScore`, `scSwapTeamLabels`
+* Fixed `team_maxLandmines` not triggering a Config String update, showing errornous landmines values
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -195,6 +196,8 @@ See also [[Libs Changelog]].
 * Centered weapon icon into the weapons icons column
 * Added medium cyan color to health text / mini bar when member is invinsible
 * Moved member selection from yellow background row color to class icon coloration
+* Displayed revivable bodies of fireteam members in command map even when they're outside of pvs
+* Skiped single option menus in `classmenu` menu selection
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
