@@ -182,13 +182,19 @@ See also [[Libs Changelog]].
 * Added text alignment to `followtext` component
 * Fixed border and background draw to `followtext` component
 * Added `clipbar` component, allowing showing remaining available ammo in clip or in reserve in case of non clip weapon
-* Added health bar into fireteam overlay
-* Added `Health Text` and `Health bar` style toggle option for fireteam overlay comp
+* Added mini health bar into fireteam overlay
+* Added `Health Text` and `Mini Health Bar` style toggle option for fireteam overlay comp
 * Fixed some compass icons were draw outside border
 * Fixed desync between crosshair bar and hint icon
 * Fixed levelshot in loading menu was stretched
 * Added custom icons to player connect/disconnect in popupmessage feed
 * Added spectator flag icon for team chat spectator text message
+* Reworked status row style by displaying the health in bar, blinking on wounded player (from yellow to red), red on dead/limbo, medium cyan when invinsible (spawn/revived)
+* Added wounded, dead, invinsible icons status
+* Chaged icons status position to use a fixed column size, so member name will not be moved on icons displayed
+* Centered weapon icon into the weapons icons column
+* Added medium cyan color to health text / mini bar when member is invinsible
+* Moved member selection from yellow background row color to class icon coloration
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
