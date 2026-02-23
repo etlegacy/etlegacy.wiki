@@ -250,6 +250,7 @@ weapon selection until the player manually switched banks
 * Fixed compass not drawing while wounded. By now, compass is now only hidden while in free spec (excluding shoutcaster mode) or while using multiview
 * Increased FPS_RECOIL_FACTOR from 71 to 83 to balance the increased time window for sprint + scope
 * Disabled zoom sway for binoculars
+* Allowed syringe hits to pass through deployables (satchel / dynamite / landmine)
 
 ## 2.83.2 - Mom it's working!!! (released 19/01/2025)
 ### Engine
