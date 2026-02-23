@@ -90,6 +90,10 @@ See also [[Libs Changelog]].
 * Added `cg_shoutcastTeamScoreRed` and `cg_shoutcastTeamScoreBlue` cvars to display team score in shoutcaster team name comp
 * Added commands to handle teams score by increasing / decreasing / reset score and swap team name/score values : `scPlusRedScore`, `scMinusRedScore`, `scResetRedScore` , `scPlusBlueScore`, `scMinusBlueScore`, `scResetBlueScore`, `scSwapTeamLabels`
 * Fixed `team_maxLandmines` not triggering a Config String update, showing errornous landmines values
+* Fixed player XP overwriting in player stats creation
+* Fixed explosive launches for bodies by limiting the velocity especially in chained/overlapping blast scenarios
+* Fixed SMG pickup selection drop with `cg_autoswitch 0`, which never selected the replacement pickup weapon, leaving the client with no active
+weapon selection until the player manually switched banks
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
@@ -101,6 +105,8 @@ See also [[Libs Changelog]].
 * Improved pliers ticking usage server side (less computation)
 
 #### Audio
+* Added click sound when selecting spawn in limbo
+
 #### Graphics
 * Fixed blooded face not showing for disguised player
 * Reset `VoiceMedic` Request icon once a player has been healed back up to Max Health
@@ -199,14 +205,25 @@ See also [[Libs Changelog]].
 * Moved member selection from yellow background row color to class icon coloration
 * Displayed revivable bodies of fireteam members in command map even when they're outside of pvs
 * Skiped single option menus in `classmenu` menu selection
+* Displayed scroll bar in UI windows only when necessary
+* Changed chat flag icon to be displayed only on the first line starting the message
+* Added `dynamic ticks` and `dynamic direction` style option to compass component
+  * On static map :
+    * Can enable `dynamic tick` and `dynamic direction`
+    * If dynamic `dynamic tick` is enable, `dynamic direction` is ignored
+  * On dynamic map `dynamic tick` and `dynamic direction` are ignored
+* Added compass direction icon to square compass
+* Added decor to square compass
+* Adjusted `crosshairbar` and `crosshairtext` position to be slighty upper, opens up a lot of surrounding crosshair space
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
-  * Added following feature binded to s / r / m keys (Thoses are helper to properly shape text and bar comp): 
-    * s : shape the selected component bound into a square, using the longest side for both side
-    * r : shape the selected component bound into a rectangle with proper ratio using 20% on the longest side for the smaller side
-    * m : mirror the width and height of the selected component bound
+  * Added following feature binded to `s` / `r` / `m` keys (Thoses are helper to properly shape text and bar comp): 
+    * `s` : shape the selected component bound into a square, using the longest side for both side
+    * `r` : shape the selected component bound into a rectangle with proper ratio using 20% on the longest side for the smaller side
+    * `m` : mirror the width and height of the selected component bound
   * Fixed `customcrosshair` positioning in HUD editor
+  * Fixed an issue when HUD components are draw on right and bottom HUD Editor panel they keep visible and generate visual noise into the panels
 
 * Limbo changes : 
   * Highlighted resolved / selected spawn point on map
@@ -214,6 +231,8 @@ See also [[Libs Changelog]].
 
 * Menu changes:
   * Increased Map/Player Callvote Menu height
+  * Added CHANGELOG menu
+  * Changed popup update appearance to be only displayed once per session
 
 * Demo UI
   * Fixed cursor timeout when interacting with demo UI
