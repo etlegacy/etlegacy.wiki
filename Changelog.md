@@ -94,6 +94,7 @@ See also [[Libs Changelog]].
 * Fixed explosive launches for bodies by limiting the velocity especially in chained/overlapping blast scenarios
 * Fixed SMG pickup selection drop with `cg_autoswitch 0`, which never selected the replacement pickup weapon, leaving the client with no active
 weapon selection until the player manually switched banks
+* Added `cg_reinforceTickTock` cvar, alternate tick/tock cadence during reinforcement countdown
 
 #### Stability & Performance
 * Fixed another incorrect return value in `G_ScriptAction_Delete`
