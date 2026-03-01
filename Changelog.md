@@ -95,9 +95,16 @@ See also [[Libs Changelog]].
 * Fixed SMG pickup selection drop with `cg_autoswitch 0`, which never selected the replacement pickup weapon, leaving the client with no active
 weapon selection until the player manually switched banks
 * Added `cg_reinforceTickTock` cvar, alternate tick/tock cadence during reinforcement countdown
+* Added `g_legacyRevives` :
+  * When `g_legacyRevives` is 0, revive behavior remains unchanged to 2.60b.
+  * When g_legacyRevives is 1:
+    * Revived players are always reoriented to the view direction recorded when they were downed.
+    * The first revive per respawn blocks all pliers interactions with dynamite and gives visual feedback
+* Removed FPS sample rate cvar for measurement (`cg_drawFPS`) and hardcoding FPS samples to `MAX_FPS_FRAMES` (500)
+* Removed extra newline from surrender vote message
 
 #### Stability & Performance
-* Fixed another incorrect return value in `G_ScriptAction_Delete`
+* Fixed DEFINITIVELY `G_ScriptAction_Delete` behaviour
 * Improved `g_inactivity` and `tvg_inactivity` implementtion to prevent flooding command
 * Fixed hurt/heal/ammo triggers during pause were activated
 * Fixed 0-velocity missile bouncing scenarios where issuing too much bouncing event
@@ -112,7 +119,7 @@ weapon selection until the player manually switched banks
 * Fixed blooded face not showing for disguised player
 * Reset `VoiceMedic` Request icon once a player has been healed back up to Max Health
 * Fixed `cg_gunFovOffset` "taking effect" below 90 - as this is assumed to be "zooming in"
-* Added `cg_gunReviveFadeIn` cvar (default 1) to fade in 1st person weapon when revived
+* Added `cg_gunReviveFadeIn` cvar (default 0) to fade in 1st person weapon when revived
 * Fixed 1st person hand silencer screw animation
 * Increased 1st person grenade charge animation time
 * Fixed NoJuice Animation continuing when switching to Syringe
@@ -216,6 +223,9 @@ weapon selection until the player manually switched banks
 * Added compass direction icon to square compass
 * Added decor to square compass
 * Adjusted `crosshairbar` and `crosshairtext` position to be slighty upper, opens up a lot of surrounding crosshair space
+* Added `cg_cursorhintsLinger` (replace `cg_drawHintFade`) and `cg_cursorhintsAlpha` cvars to customized hint timing and opacity
+* Added `cg_crosshairhintsLinger ` and `cg_crosshairhintsAlpha ` cvars to customized no-shoot crosshair hint timing and opacity
+* Fixed name formatting for scores table if names contain `^` chars
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
