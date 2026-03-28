@@ -13,6 +13,7 @@ See also [[Libs Changelog]].
 * Added LuaJIT support
 * Removed SVG/NanoSVG suppport. Implementation was partially broken, thus discouraged and caused a significant increase in loading times.
 * Rasterized embed SDL splash and shrink splash image < 512 res
+* Fixed client detection on `cgame` and `ui`. Using the vm arguments to detect the client that the user has is not reliable as 2.60b sends garbage data to unused vm arguments, which make the mod think that 2.60b client is in fact ET: Legacy client, as the client version is not 0
 
 #### Android
 * Reworked UI Code
