@@ -37,6 +37,15 @@ See also [[Libs Changelog]].
 * Fixed demo timeout when rewinding
 * Fixed gamestate not updating on demo rewind in some cases
 * Allowed rewinding/fast-forwarding when demo is paused
+* Added console keyboard shortcuts : 
+  * `Shift PgUp` now jumps to the top of console scrollback
+  * `Shift PgDn` now jumps back to the bottom/live console output
+  * `Ctrl u` clears the entire line
+  * `Ctrl w` and `CTRL y` console line editing (`CTRL w` stops on: `\\`, `/`, `_` and camelCase changes)
+* Sorted by alphabetica order cvar list on auto completion
+* Aligned cvar list on auto completion
+* Added coloration for commands and cvars values by default match and show current value on auto completion
+* Added descriptions to cvars in console
 
 ### Server
 * Added server extension `trap_SnapshotCallbackExt` for new systemcalls `G_SNAPSHOT_CALLBACK_EXT` and `GAME_SNAPSHOT_CALLBACK_EXT` (the default engine snapshot callback returns the followee clientNum instead of the clientNum of the follower). Without new snapshot callback it is impossible to send entities to select few clients.
@@ -102,6 +111,9 @@ weapon selection until the player manually switched banks
     * The first revive per respawn blocks all pliers interactions with dynamite and gives visual feedback
 * Removed FPS sample rate cvar for measurement (`cg_drawFPS`) and hardcoding FPS samples to `MAX_FPS_FRAMES` (500)
 * Removed extra newline from surrender vote message
+* Reduced Omnibot pre-spawn suicide window from `2000` to `500` ms. Shortening the window makes bots complete the transition closer to
+immediate gameplay and reduces perceived join latency
+* Fixed `give ammo all` to also gives grenades
 
 #### Stability & Performance
 * Fixed DEFINITIVELY `G_ScriptAction_Delete` behaviour
@@ -134,6 +146,7 @@ weapon selection until the player manually switched banks
 * Lerped rifle grenades to look nicer
 * Removed smoke/blood puffs for self in first person view
 * Fixed spawnpoint drawing position on fallback path
+* Changed `cg_bloodDamageBlend` and `cg_atmosphericEffects` value to 0 by default to improved new players experience
 
 #### UI
 * Displayed objective indicator when shoutcaster
@@ -215,7 +228,7 @@ weapon selection until the player manually switched banks
 * Skiped single option menus in `classmenu` menu selection
 * Displayed scroll bar in UI windows only when necessary
 * Changed chat flag icon to be displayed only on the first line starting the message
-* Added `dynamic ticks` and `dynamic direction` style option to compass component
+* Added `dynamic ticks` and `dynamic direction` style option to `compass` component
   * On static map :
     * Can enable `dynamic tick` and `dynamic direction`
     * If dynamic `dynamic tick` is enable, `dynamic direction` is ignored
@@ -226,6 +239,8 @@ weapon selection until the player manually switched banks
 * Added `cg_cursorhintsLinger` (replace `cg_drawHintFade`) and `cg_cursorhintsAlpha` cvars to customized hint timing and opacity
 * Added `cg_crosshairhintsLinger ` and `cg_crosshairhintsAlpha ` cvars to customized no-shoot crosshair hint timing and opacity
 * Fixed name formatting for scores table if names contain `^` chars
+* Changed `popupmessages` weapon icons to use alternate version
+* Added `Color Gradient` style to `reinforcement` component
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
@@ -262,6 +277,18 @@ weapon selection until the player manually switched banks
 * Increased FPS_RECOIL_FACTOR from 71 to 83 to balance the increased time window for sprint + scope
 * Disabled zoom sway for binoculars
 * Allowed syringe hits to pass through deployables (satchel / dynamite / landmine)
+* Added weapon zoom by changing player fov limited to a range of `75` to `160` via following command : 
+  * `+weapzoom`
+  * `-weapzoom`
+  * `toggleweapzoom`
+* Added cvar to customized weapon zoom : 
+  * cg_weapzoomFov : fov used to zoom in
+  * cg_weapzoomInTimeMs : transition time when zooming in 
+  * cg_weapzoomOutTimeMs : transition time when zooming out 
+  * cg_weapzoomSensitivityScale : scale sensitivity when zoom in depending of unzoomed sensitibity
+  * cg_weapzoomSensitivityOverride : when set, use this exact value instead of scaled sensitivity
+  * cg_onWeapzoomStart : trigger a custom command when zooming in 
+  * cg_onWeapzoomEnd : trigger a custom command when zooming out
 
 ## 2.83.2 - Mom it's working!!! (released 19/01/2025)
 ### Engine
