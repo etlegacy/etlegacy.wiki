@@ -47,6 +47,7 @@ See also [[Libs Changelog]].
 * Aligned cvar list on auto completion
 * Added coloration for commands and cvars values by default match and show current value on auto completion
 * Added descriptions to cvars in console
+* Fixed divide by 0 when starting demo playback from localhost which may cause a crash
 
 ### Server
 * Added server extension `trap_SnapshotCallbackExt` for new systemcalls `G_SNAPSHOT_CALLBACK_EXT` and `GAME_SNAPSHOT_CALLBACK_EXT` (the default engine snapshot callback returns the followee clientNum instead of the clientNum of the follower). Without new snapshot callback it is impossible to send entities to select few clients.
@@ -115,6 +116,7 @@ weapon selection until the player manually switched banks
 * Reduced Omnibot pre-spawn suicide window from `2000` to `500` ms. Shortening the window makes bots complete the transition closer to
 immediate gameplay and reduces perceived join latency
 * Fixed `give ammo all` to also gives grenades
+* Allowed `vsay_team` for spectators
 * Adjusted XP reward gain on killing player near objective to maximum distance of 512u
 * Fixed players command output when player names contain carets
 
@@ -150,6 +152,8 @@ immediate gameplay and reduces perceived join latency
 * Removed smoke/blood puffs for self in first person view
 * Fixed spawnpoint drawing position on fallback path
 * Changed `cg_bloodDamageBlend` and `cg_atmosphericEffects` value to 0 by default to improved new players experience
+* Prevented corpses after gibbed limbo. This preserves normal corpse creation while removing the gibs-plus-indestructible-body bug for every limbo caller
+* Useed incoming damage direction for gibs so explosive gibs keep travelling with the incoming blast direction
 
 #### UI
 * Displayed objective indicator when shoutcaster
@@ -244,6 +248,8 @@ immediate gameplay and reduces perceived join latency
 * Fixed name formatting for scores table if names contain `^` chars
 * Changed `popupmessages` weapon icons to use alternate version
 * Added `Color Gradient` style to `reinforcement` component
+* Added `killed by` message to center print
+* Reduced (slightly) `crosshairtext` default alpha
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
@@ -262,6 +268,10 @@ immediate gameplay and reduces perceived join latency
   * Increased Map/Player Callvote Menu height
   * Added CHANGELOG menu
   * Changed popup update appearance to be only displayed once per session
+  * Added replay browser sort toggle in ascending or descending alphabetical order
+  * Added main menu Discord link
+  * Changed to default human server browser filter to on
+  * Added replay backspace navigation
 
 * Demo UI
   * Fixed cursor timeout when interacting with demo UI
