@@ -114,6 +114,7 @@ weapon selection until the player manually switched banks
 * Reduced Omnibot pre-spawn suicide window from `2000` to `500` ms. Shortening the window makes bots complete the transition closer to
 immediate gameplay and reduces perceived join latency
 * Fixed `give ammo all` to also gives grenades
+* Adjusted XP reward gain on killing player near objective to maximum distance of 512u
 
 #### Stability & Performance
 * Fixed DEFINITIVELY `G_ScriptAction_Delete` behaviour
