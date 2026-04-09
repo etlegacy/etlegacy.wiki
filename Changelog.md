@@ -128,6 +128,7 @@ immediate gameplay and reduces perceived join latency
 * Fixed omnibot `GetEntityName` shall return empty name with of null value when ent is valid
 * Fixed dynamite hitbox trigger detection when near TOI, which was smaller than vanilla and would not trigger planted state on some objective
 * Improved pliers ticking usage server side (less computation)
+* Fixed potential crash/incorrectness in awards parsing when debriefing is reached
 
 #### Audio
 * Added click sound when selecting spawn in limbo
@@ -250,6 +251,10 @@ immediate gameplay and reduces perceived join latency
 * Added `Color Gradient` style to `reinforcement` component
 * Added `killed by` message to center print
 * Reduced (slightly) `crosshairtext` default alpha
+* Added `iconfeed` HUD component tracking kills via skulls icons
+  * Added `cg_iconfeedStayTime` cvar to customize icons feed time appearance
+  * Added `cg_iconfeedScale` cvar to customize icons feed size
+* Fixed `weaponstability` component spread which was not correctly draw when being off the ground
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
