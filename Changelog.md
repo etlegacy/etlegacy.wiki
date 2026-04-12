@@ -72,6 +72,7 @@ See also [[Libs Changelog]].
 * Added `r_debugShader` cvar to display shader name by trace
 * Added `maxpicmip` directive to shader option to control picmip individually
 * Added `///etl///` directive to shader option so only ETL client can parse those directives (ignored by 2.6b client)
+* Ensure renderer doesn't drop on image loading fail and use default one
 
 ### Mod
 #### General
@@ -119,6 +120,7 @@ immediate gameplay and reduces perceived join latency
 * Allowed `vsay_team` for spectators
 * Adjusted XP reward gain on killing player near objective to maximum distance of 512u
 * Fixed players command output when player names contain carets
+* Fixed broken weapon stat adjustment in landmine recovery 
 
 #### Stability & Performance
 * Fixed DEFINITIVELY `G_ScriptAction_Delete` behaviour
