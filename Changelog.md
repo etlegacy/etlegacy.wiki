@@ -70,8 +70,6 @@ See also [[Libs Changelog]].
 
 ### Renderer
 * Added `r_debugShader` cvar to display shader name by trace
-* Added `maxpicmip` directive to shader option to control picmip individually
-* Added `///etl///` directive to shader option so only ETL client can parse those directives (ignored by 2.6b client)
 * Ensure renderer doesn't drop on image loading fail and use default one
 
 ### Mod
