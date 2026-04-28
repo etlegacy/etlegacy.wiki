@@ -120,7 +120,8 @@ immediate gameplay and reduces perceived join latency
 * Allowed `vsay_team` for spectators
 * Adjusted XP reward gain on killing player near objective to maximum distance of 512u
 * Fixed players command output when player names contain carets
-* Fixed broken weapon stat adjustment in landmine recovery 
+* Fixed broken weapon stat adjustment in landmine recovery
+* Added `cg_allowSelfKillSpawnProtection` cvar to let player issue `kill` command while being under spawn protection state
 
 #### Stability & Performance
 * Fixed DEFINITIVELY `G_ScriptAction_Delete` behaviour
