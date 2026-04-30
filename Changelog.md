@@ -131,6 +131,7 @@ immediate gameplay and reduces perceived join latency
 * Fixed dynamite hitbox trigger detection when near TOI, which was smaller than vanilla and would not trigger planted state on some objective
 * Improved pliers ticking usage server side (less computation)
 * Fixed potential crash/incorrectness in awards parsing when debriefing is reached
+* Prevented restricted weapon slots from ghost-blocking across map changes
 
 #### Audio
 * Added click sound when selecting spawn in limbo
