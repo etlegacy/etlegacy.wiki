@@ -67,6 +67,7 @@ See also [[Libs Changelog]].
 #define XPSF_CONVERT             32 ///< if enabled the server tries to import old .xp format into etl database
 ```
 * Added `g_xpSaverMaxAge` to determine how long to keep saved xp, skillpoints and medals of the player
+* Extended `sv_tracker` cvar to support multiple endpoints via space-separated list
 
 ### Renderer
 * Added `r_debugShader` cvar to display shader name by trace
