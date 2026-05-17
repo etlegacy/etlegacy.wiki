@@ -121,6 +121,8 @@ immediate gameplay and reduces perceived join latency
 * Fixed players command output when player names contain carets
 * Fixed broken weapon stat adjustment in landmine recovery
 * Added `cg_allowSelfKillSpawnProtection` cvar to let player issue `kill` command while being under spawn protection state
+* Fixed silencer / riflenade weapon wrong status when getting revived or on `vid_restart`
+* Fixed reset spawn timer on map change wasn't working
 
 #### Stability & Performance
 * Fixed DEFINITIVELY `G_ScriptAction_Delete` behaviour
@@ -258,6 +260,7 @@ immediate gameplay and reduces perceived join latency
   * Added `cg_iconfeedStayTime` cvar to customize icons feed time appearance
   * Added `cg_iconfeedScale` cvar to customize icons feed size
 * Fixed `weaponstability` component spread which was not correctly draw when being off the ground
+* Fixed debriefing chats flags icons scretching
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
