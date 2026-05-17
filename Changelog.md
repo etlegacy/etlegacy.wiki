@@ -261,6 +261,7 @@ immediate gameplay and reduces perceived join latency
   * Added `cg_iconfeedScale` cvar to customize icons feed size
 * Fixed `weaponstability` component spread which was not correctly draw when being off the ground
 * Fixed debriefing chats flags icons scretching
+* Hided round timer when `timelimit` is set to 0 (vanilla behaviour)
 
 * HUD Editor
   * Reworked the HUD with extra button to enable Tab customization depending of comp nature.
