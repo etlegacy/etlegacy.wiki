@@ -339,6 +339,7 @@ immediate gameplay and reduces perceived join latency
   * cg_onWeapzoomStart : trigger a custom command when zooming in 
   * cg_onWeapzoomEnd : trigger a custom command when zooming out
 
+***
 ## 2.83.2 - Mom it's working!!! (released 19/01/2025)
 ### Engine
 * Fixed `Q_ParseColor` not setting Alpha by default to 1 when the value wasn't provided
@@ -385,10 +386,12 @@ immediate gameplay and reduces perceived join latency
 * Removed slowdown while being scoped
 * Fixed scope / unscope switch time was twice too long
 
+***
 ## 2.83.1 - Mom it's working!! (released 11/11/2024)
 ### Engine
 * Removed the `exec`  and `execq` commandline prioritization since it broke server configs
 
+***
 ## 2.83.0 - Mom it's working! (released 11/11/2024)
 
 ### Engine
@@ -757,6 +760,7 @@ immediate gameplay and reduces perceived join latency
 * Fixed MG42/Mortar weapon 1st view on slopes was hiding a large part of the field of view
 * Added empty syringue animation on succesful usage
 
+***
 ## 2.82.1 - Patches Again! (released 19/04/2024)
 ### Engine
 #### General
@@ -846,6 +850,7 @@ immediate gameplay and reduces perceived join latency
 * Reduced mortar jiggle effect by quarter + add fade effect
 * Fixed FG42 1st person firing animation
 
+***
 ## 2.82.0 - Better late than never (released 08/03/2024)
 
 ### Engine
@@ -1067,6 +1072,7 @@ immediate gameplay and reduces perceived join latency
 * Changed satchel charge fade on player dead instead of wounded
 * Changed mgs nested fire rate from `50`ms to `66`ms to match ETpro
 
+***
 ## 2.81.1 - Incoming ... Again! (released 12/03/2023)
 
 ### Engine
@@ -1158,6 +1164,7 @@ immediate gameplay and reduces perceived join latency
 * Moved alternate sniper speed to walk movement
 * Changed unscoping weapon while in air from `250` to `500` ms
 
+***
 ## 2.81.0 - Incoming! (released 27/01/2023)
 
 > **Notes:** Unix binaries are now using different name such as `etl/etlded.x86` and `etl/etlded.x86_64`
@@ -1352,6 +1359,7 @@ immediate gameplay and reduces perceived join latency
 * Reduced speed from `127` to `80` (crouch speed) while player use scoped weapon and standing
 * Added back unscoping weapon while in air more than `250` ms, allowing player to walk on slope and stair without getting unscoped
 
+***
 ## 2.80.2 - Path Cleared! But like, for real this time! (released 08/05/2022)
 
 ### Engine
@@ -1406,6 +1414,7 @@ immediate gameplay and reduces perceived join latency
 
 #### Weapons
 
+***
 ## 2.80.1 - Path Cleared! (released 23/04/2022)
 
 ### Engine
@@ -1465,6 +1474,7 @@ immediate gameplay and reduces perceived join latency
 #### Weapons
 * Fixed airstrike first impact was delayed by 750ms (comparing to vanilla)
 
+***
 ## 2.80.0 - Clear the Path! (released 09/04/2022)
 
 ### Engine
@@ -1626,6 +1636,7 @@ immediate gameplay and reduces perceived join latency
 * Disabled activatelean by default, and add a switch to the menu
 * Adjusted engineers to pickup up to 8 grenades even without any level upgrades
 
+***
 ## 2.78.1 - Re-explore the area! (released 01/11/2021)
 
 ### Android
@@ -1666,6 +1677,7 @@ immediate gameplay and reduces perceived join latency
 * Fixed activate when trace starts inside BBox
 * Changed BBox height to prevent player from getting stuck into the world
 
+***
 ## 2.78 - Explore the area! (released 01/10/2021)
 
 ### Android
@@ -1792,6 +1804,7 @@ immediate gameplay and reduces perceived join latency
   * Updated to Lua lib 5.4.3
   * Updated to LuaSQL 2.6.0
 
+***
 ## 2.77.1 - Recapture the City! (released 17/03/2021)
 
 ### Engine
@@ -1834,7 +1847,7 @@ immediate gameplay and reduces perceived join latency
   * Fixed icons being drawn over minimap border
   * Hided followed player overlay when topshots window is on
 
-
+***
 ## 2.77 - Capture the City! (released 01/03/2021)
 
 > **Notes:** This release is also shipping OmniBot v0.87 and WolfAdmin v1.2.1
@@ -2232,6 +2245,7 @@ immediate gameplay and reduces perceived join latency
   * Added G_LuaHook_FixedMGFire,  G_LuaHook_MountedMGFire, G_LuaHook_AAGunFire callbacks
   * Renamed et_LuaSpawnEntitiesFromString callback to et_SpawnEntitiesFromString for consistency
 
+***
 ## 2.76 - The enemy is weakened! (released 13/01/2019)
 
 > **Note:** This release is also shipping OmniBot v0.86 and WolfAdmin v1.2.0
@@ -2548,6 +2562,7 @@ For the logbook:
 - At start of October 2018 SGT Pepper managed RPI/ARM to fly with ET: L
 - At the end of December 2018 some very old major bugs have been fixed - this is the best ET:  LEGACY release ever!
 
+***
 ## 2.75 - Learning to fly (released on 11/09/16)
 
 ### Engine
@@ -2704,6 +2719,7 @@ For the logbook:
 
 For the logbook: In November 2015  coverity scan defect density < 0.25 has been reached (was 0.9 at the beginning of 2014). More than 300 issues are history.
 
+***
 ## 2.74 - There and back again. (released on Aug 20, 2015)
 
 > ET: L 2.73 wasn't published - see also 2.73
@@ -2739,6 +2755,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * Fixed vote progression not displayed to spectators
 * Fixed missing browining icon shader
 
+***
 ## 2.73 - Lost in time 2. (unreleased)
 
 ### Engine
@@ -2816,6 +2833,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and various (tons of!) smaller adjustments and optimizations. Since the last release we have fixed about 150 issues reported by [coverity](http://www.coverity.com)
 
+***
 ## 2.72 - Lost in time. (released on Jan 7, 2015)
 
 ### Engine
@@ -2851,6 +2869,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... we did also fix tons of defects detected by coverity.
 
+***
 ## 2.71a (released on Dec 21, 2014)
 
 ### Engine
@@ -2982,6 +3001,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and various smaller adjustments and optimizations.
 
+***
 ## 2.71 rc 4 (released on Jul 6, 2014)
 
 > The default fs_homepath value has been changed in RC4!
@@ -3129,6 +3149,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and various smaller adjustments. We have a new logo!
 
+***
 ## 2.71 rc 3 (released on Oct 19, 2013)
 
 > Note: ET: L 2.71 rc 2 wasn't published - see also 2.71 rc2
@@ -3172,6 +3193,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and again more clean up and optimizations in engine and mod.
 
+***
 ## 2.71 rc 2 (unreleased)
 
 ### Engine
@@ -3275,6 +3297,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 ... and again more clean up in engine and mod.
 
+***
 ## 2.71 rc 1 (released on Feb 25, 2013)
 
 ### Engine
@@ -3358,6 +3381,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * Fixed 'exceeded MAX_MULTI_SPAWNTARGETS' error
 * Reset the remappedShaders data structure on map start
 
+***
 ## 2.70 rc 1 (released)
 
 2.70 is Linux and Windows only.
@@ -3399,6 +3423,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * Client side hitsounds
 * ...
 
+***
 ## 2.70 (beta 4)
 
 ### Engine
@@ -3409,6 +3434,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * Reverted change: ET:L uses ~/.etwolf as its home directory again
 * Other minor changes, for a complete list of changes "have a look here":http://etlegacy.com/projects/etlegacy/repository/revisions
 
+***
 ## 2.70 (beta 3)
 
 ### Engine
@@ -3420,6 +3446,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * ET: L now uses its own home directory (~/.etlegacy on linux)
 * Other minor changes
 
+***
 ## 2.70 (beta 2)
 
 ### Engine
@@ -3429,6 +3456,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * Added: ability to mute sound when the game is minimized (thanks acQu)
 * Switched from Makefile to premake build system (inspired by ET-XreaL)
 
+***
 ## 2.70 (beta 1)
 
 ### Engine
@@ -3437,6 +3465,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * Windowed mode behaves better (but it is not noob-friendly yet)
 * Libraries are now all linked dynamically (Linux needs: libjpeg, libcurl, sdl)
 
+***
 ## 2.70 (alpha 2)
 
 ### Engine
@@ -3446,6 +3475,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 * Fixed key binding on international keyboards
 * Disabled OpenAL
 
+***
 ## 2.70 (alpha)
 
 ### Engine
@@ -3460,6 +3490,7 @@ For the logbook: In November 2015  coverity scan defect density < 0.25 has been 
 
 # ET changelog/readme/info
 
+***
 ## 2.60b/d patch (released 08/05/06)
 
 * CVE-2006-2082: directory traversal / information leak in Quake III Arena auto download feature
@@ -3722,6 +3753,7 @@ sv_packetloss 30
  
 Thanks to Chad Siedhoff and the Activision Visioneers for helping with this patch!
 
+***
 ## 1.02 patch (released 09/09/03)
 
 * Weapon fixes include moving Land Mines and Adrenaline needles to separate weapon banks. Made switching to a weapon after dropping dynamite/satchel/landmines easier. Also added ability for 
@@ -3733,7 +3765,8 @@ banning system for when players are kicked by vote or from complaints (defaults 
 closer to you (instead of giving it to yourself by accident). Fixed vid_restarts causing players to be thrown into limbo on pure servers. Fixed changing game modes causing entities (mounted MG's) to be spawned incorrectly. Fixed some votes not displaying properly. Sped up fog rendering code and many other behind-the-scenes fixes!
 
 Thanks to Chad Siedhoff and the Activision Visioneers for helping with this patch!
-  
+
+***
 ## 1.01 patch (released 25/06/03)
 
 * Server Stability Issues:
@@ -3744,6 +3777,7 @@ The PB Server software routinely checks with the master PB Servers and downloads
 When PB can't keep itself up to date, various error messages will be displayed. For PB Server Admins, messages will be displayed to all players when a player joins who has a newer version of PB than what is currently running on the PB Server. Also, PB Servers running old versions will not be able to detect and deal with all of the latest versions of cheat/hack software. For players of the games, when their PB can't keep itself up to date, they will be removed (kicked) from PB Servers and may see one of a variety of messages ... "Distress", "Technical Problem loading ...", or "Update Timeout".
 For users who are unable to resolve the issues dealing with master PB Server communication or who have unreliable Internet connections that cause PB auto-updates to fail, you should use PBWEB to resolve the issue. To use PBWEB, you first must know where your home "pb" directory is located on your hard drive. To do this, enter "/fs_homepath" into your console (without the quotes). Players can press the tilde key (the ~ key) from any game screen to bring down (and/or raise) their console. After entering "/fs_homepath", the game will display the path to the home directory. At that location, the subdirectory called "pb" is the home "pb" directory. Launch PBWEB from the home directory. If PBWEB is not launched from inside the home "pb" directory, then it will not work. Note that PBWEB works for all games supported by PunkBuster and it works for both Players and also Admins running PB Servers.
 
+***
 ## 1.0 (released 28/05/03)
 
 * [Changelog](https://github.com/id-Software/Enemy-Territory/blob/master/src/docs/Changelog)
