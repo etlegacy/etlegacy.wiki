@@ -7,6 +7,30 @@ See also [[Libs Changelog]].
 **WIP**
 ### Engine
 #### General
+#### Android
+#### Raspberry PI
+#### MacOS
+#### Unix
+#### Windows
+
+### Client
+
+### Server
+
+### Renderer
+
+### Mod
+#### General
+#### Stability & Performance
+#### Audio
+#### Graphics
+#### UI
+#### Weapons
+
+***
+## 2.84 - Clear the Mines! (released 20/05/2026)
+### Engine
+#### General
 * Added etpro support ETLTV
 * Fixed etltv server message queue wasn't freed
 * Fixed off by one error in `Q_TruncateStr`, which was causing some string to be truncated
