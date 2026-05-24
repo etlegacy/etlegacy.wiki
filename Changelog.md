@@ -25,6 +25,9 @@ See also [[Libs Changelog]].
 #### Audio
 #### Graphics
 #### UI
+* Extended compass map to border when margin is not required (no decor, no cardinal point draw and the icons are draw inside the maps)
+* Fixed player team flag was draw twice in debriefing stats panel
+
 #### Weapons
 
 ***
