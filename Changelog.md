@@ -21,12 +21,17 @@ See also [[Libs Changelog]].
 
 ### Mod
 #### General
+* Fixed locked teams in warmup for campaign and mapvote
 #### Stability & Performance
 #### Audio
 #### Graphics
 #### UI
 * Extended compass map to border when margin is not required (no decor, no cardinal point draw and the icons are draw inside the maps)
 * Fixed player team flag was draw twice in debriefing stats panel
+* Fixed empty health bar when spectacting a bot
+
+* HUD Editor
+  * Fixed noise generator overwrite message text such as vote, banner, center print or objective print if a valid text message is displayed
 
 #### Weapons
 
