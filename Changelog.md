@@ -29,6 +29,7 @@ See also [[Libs Changelog]].
 * Extended compass map to border when margin is not required (no decor, no cardinal point draw and the icons are draw inside the maps)
 * Fixed player team flag was draw twice in debriefing stats panel
 * Fixed empty health bar when spectacting a bot
+* Fixed misleading FPS drop in FPS meter when showing another view than in-game one (i.e: limbo, scoreboard, ...)
 
 * HUD Editor
   * Fixed noise generator overwrite message text such as vote, banner, center print or objective print if a valid text message is displayed
