@@ -22,6 +22,7 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed locked teams in warmup for campaign and mapvote
+* Fixed players stat reset on intermission stat due to `CS_PLAYERS` updates wiping it
 #### Stability & Performance
 #### Audio
 #### Graphics
