@@ -35,6 +35,10 @@ See also [[Libs Changelog]].
 * HUD Editor
   * Fixed noise generator overwrite message text such as vote, banner, center print or objective print if a valid text message is displayed
 
+* Menus
+  * Added icons to replay menu folders
+  * Added `HOME` button to replay menu
+
 #### Weapons
 
 ***
