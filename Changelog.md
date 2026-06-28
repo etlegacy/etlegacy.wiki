@@ -24,6 +24,7 @@ See also [[Libs Changelog]].
 * Fixed locked teams in warmup for campaign and mapvote
 * Fixed players stat reset on intermission stat due to `CS_PLAYERS` updates wiping it
 * Added resolved minor spawnpoints information to client session about minor spawnpoint into fireteam in case of a resolved spawn point
+* Fixed stats in SW was cleared out before warmup countdown on new map
 #### Stability & Performance
 #### Audio
 #### Graphics
