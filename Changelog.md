@@ -10,6 +10,7 @@ See also [[Libs Changelog]].
 #### Android
 #### Raspberry PI
 #### MacOS
+* Don't trigger additional minimize for macos on focus lost event
 #### Unix
 #### Windows
 
@@ -25,14 +26,23 @@ See also [[Libs Changelog]].
 * Fixed players stat reset on intermission stat due to `CS_PLAYERS` updates wiping it
 * Added resolved minor spawnpoints information to client session about minor spawnpoint into fireteam in case of a resolved spawn point
 * Fixed stats in SW was cleared out before warmup countdown on new map
+* Added version matching to HUD profile and keep invalid/unparsable HUD into suffixed `_invalid` files
+* Added `ET_EBS_FIRETEAM` entity which contains player's health, weapon, major and minor spawn points
+* Fixed shoutcast entity writing player information from previous frame
+* Fixed shoutcast entity unnecessary snapshot callbacks
+* Removed major and minor spawn points from CS_PLAYERS configstring
+
 #### Stability & Performance
 #### Audio
 #### Graphics
 #### UI
 * Extended compass map to border when margin is not required (no decor, no cardinal point draw and the icons are draw inside the maps)
 * Fixed player team flag was draw twice in debriefing stats panel
-* Fixed empty health bar when spectacting a bot
+* Fixed empty health bar when spectating a bot
 * Fixed misleading FPS drop in FPS meter when showing another view than in-game one (i.e: limbo, scoreboard, ...)
+* Added `draw prefix` option to `fps` component
+* Fixed levelshot pin wasn't squared on 16:9 res
+* Fixed competitor HUD component missplacement
 
 * HUD Editor
   * Fixed noise generator overwrite message text such as vote, banner, center print or objective print if a valid text message is displayed
