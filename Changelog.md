@@ -31,6 +31,7 @@ See also [[Libs Changelog]].
 * Fixed shoutcast entity writing player information from previous frame
 * Fixed shoutcast entity unnecessary snapshot callbacks
 * Removed major and minor spawn points from CS_PLAYERS configstring
+* Fixed a visual bug which caused fireteam to display incorrect spawn point when default map spawn for a team was invalid
 
 #### Stability & Performance
 #### Audio
