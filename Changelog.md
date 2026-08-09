@@ -44,6 +44,9 @@ See also [[Libs Changelog]].
 * Added `draw prefix` option to `fps` component
 * Fixed levelshot pin wasn't squared on 16:9 res
 * Fixed competitor HUD component missplacement
+* Fixed NW cardinal point display on compass
+* Added dynamic size for icons on compass edge
+* Draw expanded map behind compass
 
 * HUD Editor
   * Fixed noise generator overwrite message text such as vote, banner, center print or objective print if a valid text message is displayed
