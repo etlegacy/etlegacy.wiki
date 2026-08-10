@@ -32,6 +32,7 @@ See also [[Libs Changelog]].
 * Fixed shoutcast entity unnecessary snapshot callbacks
 * Removed major and minor spawn points from CS_PLAYERS configstring
 * Fixed a visual bug which caused fireteam to display incorrect spawn point when default map spawn for a team was invalid
+* Removed prestige system
 
 #### Stability & Performance
 #### Audio
@@ -47,6 +48,8 @@ See also [[Libs Changelog]].
 * Fixed NW cardinal point display on compass
 * Added dynamic size for icons on compass edge
 * Draw expanded map behind compass
+* Changed clip bar component draw order behind ammo count component
+* Fixed forced mono colored UFT-8 name display for crosshair bar, fireteam and shoutcaster overlay. The player name was missing UTF-8 characters.
 
 * HUD Editor
   * Fixed noise generator overwrite message text such as vote, banner, center print or objective print if a valid text message is displayed
