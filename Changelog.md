@@ -3,19 +3,19 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.8X.X - (next released XX/XX/2026)
+## 2.84.1 - (next released XX/XX/2026)
 **WIP**
 ### Engine
 #### General
 #### Android
 #### Raspberry PI
 #### MacOS
-* Don't trigger additional minimize for macos on focus lost event
+* Don't trigger additional minimize on focus lost event
 #### Unix
 #### Windows
 
 ### Client
-
+* Fixed cm_optimizePatchPlanes not correctly applying on first load - #3513
 ### Server
 
 ### Renderer
@@ -33,6 +33,9 @@ See also [[Libs Changelog]].
 * Removed major and minor spawn points from CS_PLAYERS configstring
 * Fixed a visual bug which caused fireteam to display incorrect spawn point when default map spawn for a team was invalid
 * Removed prestige system
+* Skipped skill rating updates for maps without decisive winner
+* Fixed time played statistics was not always accurate in SW and campaign modes
+* Fixed reset player stats on console `map_restart`
 
 #### Stability & Performance
 #### Audio
