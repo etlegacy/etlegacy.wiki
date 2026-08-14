@@ -29,41 +29,34 @@ On Mac or Linux:
 
 ### git pre-commit hook
 
-Git can execute scripts before doing the actual commit. This pre-commit script can be saved as `.git/hooks/pre-commit` and will check all modified files if they can be uncrustified.
-
-If there are crustified files, it will issue a warning and abort the commit.
+Git can execute scripts before doing the actual commit. This pre-commit script can be saved as `.git/hooks/pre-commit` and will check all modified files. If there are crustified files, it will uncrustify them before commit.
 
 ```
 #!/bin/bash
 #
-# Save this file as .git/hooks/pre-commit
+# Auto-format staged C/C++ files before committing
+# Save this file as .git/hooks/pre-commit and make it executable with 'chmod +x'
 #
 
-# Redirect output to stderr.
-exec 1>&2
+files=$(git diff --cached --name-only --diff-filter=ACM |
+		grep -E '\.(c|h|cpp)$' |
+		grep -vE '^(libs|vendor)/')
 
-RET=0
+[ -z "$files" ] && exit 0
 
-changed_files=$(git diff --cached --name-only)
-crustified_files=""
-
-for file in $changed_files;
-do
-    # compare uncrustified file with original
-    uncrustify -q -c uncrustify.cfg -f $file | cmp --quiet $file -
-    if [[ $? = 1 ]];
-    then
-	crustified_files+=" $file"
-	RET=1
-    fi
-done
-
-if [[ $RET = 1 ]];
-then
-    echo "Commit aborted because code is crustified."
-    echo "Please run  'uncrustify --no-backup -c uncrustify.cfg $crustified_files'  before commiting."
-    echo "To ignore this check run 'git commit --no-verify'."
+if ! command -v uncrustify >/dev/null 2>&1; then
+	echo "pre-commit: uncrustify not found, skipping format check" >&2
+	exit 0
 fi
 
-exit $RET
+echo "pre-commit: running uncrustify on:"
+echo "$files"
+
+printf '%s\n' "$files" | xargs -d'\n' uncrustify -c uncrustify.cfg --no-backup || {
+	echo "pre-commit: uncrustify failed, commit aborted" >&2
+	exit 1
+}
+
+# re-stage files that uncrustify rewrote
+printf '%s\n' "$files" | xargs -d'\n' git add --
 ```
