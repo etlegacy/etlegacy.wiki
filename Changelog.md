@@ -53,6 +53,10 @@ See also [[Libs Changelog]].
 * Draw expanded map behind compass
 * Changed clip bar component draw order behind ammo count component
 * Fixed forced mono colored UFT-8 name display for crosshair bar, fireteam and shoutcaster overlay. The player name was missing UTF-8 characters.
+* Fixed alternate hud compass cardinals points were missing
+* Fixed reinforcement timer default scale font was twice the default value
+* Adjusted shoutcaster compass size and position to fit in the top right corner
+* Fixed not correctly positionned spawnpoint numbers for shoutcaster compass with dynamic direction
 
 * HUD Editor
   * Fixed noise generator overwrite message text such as vote, banner, center print or objective print if a valid text message is displayed
