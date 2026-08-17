@@ -55,7 +55,7 @@ See also [[Libs Changelog]].
   * Added `HOME` button to replay menu
 
 ***
-## 2.84 - Clear the Mines! (released 20/05/2026)
+## 2.84.0 - Clear the Mines! (released 20/05/2026)
 ### Engine
 #### General
 * Added etpro support ETLTV
