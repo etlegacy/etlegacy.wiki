@@ -6,19 +6,11 @@ See also [[Libs Changelog]].
 ## 2.84.1
 
 ### Engine
-#### General
-#### Android
-#### Raspberry PI
 #### MacOS
 * Don't trigger additional minimize on focus lost event
-#### Unix
-#### Windows
 
 ### Client
 * Fixed cm_optimizePatchPlanes not correctly applying on first load - #3513
-### Server
-
-### Renderer
 
 ### Mod
 #### General
@@ -37,9 +29,6 @@ See also [[Libs Changelog]].
 * Fixed time played statistics was not always accurate in SW and campaign modes
 * Fixed reset player stats on console `map_restart`
 
-#### Stability & Performance
-#### Audio
-#### Graphics
 #### UI
 * Extended compass map to border when margin is not required (no decor, no cardinal point draw and the icons are draw inside the maps)
 * Fixed player team flag was draw twice in debriefing stats panel
@@ -64,8 +53,6 @@ See also [[Libs Changelog]].
 * Menus
   * Added icons to replay menu folders
   * Added `HOME` button to replay menu
-
-#### Weapons
 
 ***
 ## 2.84 - Clear the Mines! (released 20/05/2026)
