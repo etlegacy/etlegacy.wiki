@@ -3,14 +3,14 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.84.1
+## 2.84.1 - Mines Cleared! (released 19/08/2026)
 
 ### Engine
 #### MacOS
 * Don't trigger additional minimize on focus lost event
 
 ### Client
-* Fixed cm_optimizePatchPlanes not correctly applying on first load - #3513
+* Fixed `cm_optimizePatchPlanes` not correctly applying on first load - #3513
 
 ### Mod
 #### General
