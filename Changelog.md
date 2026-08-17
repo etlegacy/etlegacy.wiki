@@ -3,8 +3,8 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.84.1 - (next released XX/XX/2026)
-**WIP**
+## 2.84.1
+
 ### Engine
 #### General
 #### Android
