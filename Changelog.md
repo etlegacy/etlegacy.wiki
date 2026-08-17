@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.84.1 - Mines Cleared! (released 19/08/2026)
+## 2.85.0 - Mines Cleared! (released 19/08/2026)
 
 ### Engine
 #### MacOS
