@@ -25,7 +25,7 @@ See also [[Libs Changelog]].
 * Scope XP save to Objective and Mapvote via g_xpSave
 * Add configurable XP save reset policy for Objective/Mapvote
   - Add Reset XP button on intermission screen
-  - Add maps-based, time-based and time decay XP save reset mode with g_xpSaveResetMode am=nd  g_xpSaveResetThreshold cvars
+  - Add maps-based, time-based and time decay XP save reset mode with g_xpSaveResetMode and  g_xpSaveResetThreshold cvars
   - Add reset_xpsave server command
   - Allow bots to use XP save
 * Fix artillery shot counter decremented on dead bodies
