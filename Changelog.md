@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.86.0 - Mines Cleared!! (released 20/08/2026)
+## 2.86.0 - Mines Cleared!! (released 25/08/2026)
 
 ### Mod
 * Fixed hud_vX files were not listed properly when connection to pure server
