@@ -21,6 +21,16 @@ See also [[Libs Changelog]].
 * Made map bias more dynamic
 * Skipped skill rating updates when no players participated
 * Fixed SR update leaks current match into prior map bias
+* Remove broken g_resetXPMapCount and mapvote XP reset display
+* Scope XP save to Objective and Mapvote via g_xpSave
+* Add configurable XP save reset policy for Objective/Mapvote
+  - Add Reset XP button on intermission screen
+  - Add maps-based, time-based and time decay XP save reset mode with g_xpSaveResetMode am=nd  g_xpSaveResetThreshold cvars
+  - Add reset_xpsave server command
+  - Allow bots to use XP save
+* Fix artillery shot counter decremented on dead bodies
+* Fix shot count when primed grenade is dropped on death
+
 
 ***
 ## 2.85.0 - Mines Cleared! (released 19/08/2026)
