@@ -9,28 +9,26 @@ See also [[Libs Changelog]].
 * Fixed hud_vX files were not listed properly when connection to pure server
 * Decoupled ranks from skill rating. This restore rank progression to the existing XP system so that ranks reflect in-game progression again and are no longer dependent on stale empirical data
 * Improved shuffle by SR algorithm with greedy SR draft that
-  - Prioritizes balanced team player counts.
-  - Assigns the highest remaining rated player to the team with the lowest combined skill rating.
-  - Handles map bias as a tri-state:
-  - mapProb > 0.5f: Axis advantage, favor Allies.
-  - mapProb < 0.5f: Allies advantage, favor Axis.
-  - mapProb == 0.5f: No bias, use a random 50/50 choice.
+  - Prioritizes balanced team player counts
+  - Assigns the highest remaining rated player to the team with the lowest combined skill rating
+  - Handles map bias to assign any remaining rated player to the side with the map disadvantage
 * Changed rank accuracy-based awards by a sample-size-aware score
 * Fixed SR data recorded without GUID by using connect-time guid for SR/XP db access to ensure valid user ID are stored into DB
 * Fixed bot taking over player name and SR, resetting player SR
-* Made map bias more dynamic
-* Skipped skill rating updates when no players participated
+* Made SR map bias more dynamic
+* Skipped SR updates when no players participated
 * Fixed SR update leaks current match into prior map bias
-* Remove broken g_resetXPMapCount and mapvote XP reset display
-* Scope XP save to Objective and Mapvote via g_xpSave
-* Add configurable XP save reset policy for Objective/Mapvote
+* Rework XP save functionality from the ground up
+  - Remove g_xpSaver and g_xpSaverMaxAge cvars
+  - Remove broken g_resetXPMapCount and mapvote XP reset display
+  - Scope XP save to Objective and Mapvote via new g_xpSave cvar
+  - Add configurable XP save reset policy for Objective/Mapvote with g_xpSaveResetMode and g_xpSaveResetThreshold
+  - Add maps-based, time-based and time decay XP save reset modes
   - Add Reset XP button on intermission screen
-  - Add maps-based, time-based and time decay XP save reset mode with g_xpSaveResetMode and  g_xpSaveResetThreshold cvars
   - Add reset_xpsave server command
-  - Allow bots to use XP save
+  - Allow bots to use XP save.
 * Fix artillery shot counter decremented on dead bodies
 * Fix shot count when primed grenade is dropped on death
-
 
 ***
 ## 2.85.0 - Mines Cleared! (released 19/08/2026)
