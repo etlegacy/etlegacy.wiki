@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.86.0 - Mines Cleared!! (released XX/XX/2026)
+## 2.86.0 - Taking Fire! (released 19/09/2026)
 
 ### Server
 * Fixed `sv_serverTimeReset` 0 breaking time wrap time reset
