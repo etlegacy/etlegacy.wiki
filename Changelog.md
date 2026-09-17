@@ -5,7 +5,15 @@ See also [[Libs Changelog]].
 ***
 ## 2.86.0 - Mines Cleared!! (released 25/08/2026)
 
+### Server
+* Fixed `sv_serverTimeReset` 0 breaking time wrap time reset
+
+### Client
+* Increased scan ports tp display more LAN server list from `4` to `8`
+* Added `r_allowScreenSaver` cvar to allow DPMS while game is running
+
 ### Mod
+#### General
 * Fixed hud_vX files were not listed properly when connection to pure server
 * Decoupled ranks from skill rating. This restore rank progression to the existing XP system so that ranks reflect in-game progression again and are no longer dependent on stale empirical data
 * Improved shuffle by SR algorithm with greedy SR draft that
@@ -29,6 +37,21 @@ See also [[Libs Changelog]].
   - Allowed bots to use XP save.
 * Fixed artillery shot counter decremented on dead bodies
 * Fixed shot count when primed grenade is dropped on death
+* Replaceed tick-tock cadence with configurable reinforcement warning
+* Renamed `cg_reinforceTickTock` cvar to `cg_reinforceWarningTime`
+* Fixed assist stats alignment in game stats
+* Added missing kill assist field to Lua API
+
+#### UI
+* Added confirmation dialog on option homepath and main discord buttons
+* Replaced `Color Gradient` style with `Reinforce Warning` option style from `reinforcement` component
+* Added `Reinforce Warning` style to `roundtimer` component
+* Decoupled `disconnect` component from `lagometer`
+* Added alternate warmup spawn timers with WARMUP text, so both fir nicely into component bound
+
+#### Audio
+* Added `cg_reinforceWarningAudio` cvar to toggle reinforcement warning sound
+* Restricted reinforcement warning to active players
 
 ***
 ## 2.85.0 - Mines Cleared! (released 19/08/2026)
