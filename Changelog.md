@@ -37,7 +37,7 @@ See also [[Libs Changelog]].
   - Allowed bots to use XP save.
 * Fixed artillery shot counter decremented on dead bodies
 * Fixed shot count when primed grenade is dropped on death
-* Replaceed tick-tock cadence with configurable reinforcement warning
+* Replaced tick-tock cadence with configurable reinforcement warning
 * Renamed `cg_reinforceTickTock` cvar to `cg_reinforceWarningTime`
 * Fixed assist stats alignment in game stats
 * Added missing kill assist field to Lua API
