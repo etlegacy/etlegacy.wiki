@@ -27,13 +27,13 @@ See also [[Libs Changelog]].
 * Skipped SR updates when no players participated
 * Fixed SR update leaks current match into prior map bias
 * Reworked XP save functionality from the ground up
-  - Removed g_xpSaver and g_xpSaverMaxAge cvars
-  - Removed broken g_resetXPMapCount and mapvote XP reset display
-  - Scoped XP save to Objective and Mapvote via new g_xpSave cvar
-  - Added configurable XP save reset policy for Objective/Mapvote with g_xpSaveResetMode and g_xpSaveResetThreshold
+  - Removed `g_xpSaver` cvar and `g_xpSaverMaxAge` cvars
+  - Removed broken `g_resetXPMapCount` and mapvote XP reset display
+  - Scoped XP save to Objective and Mapvote via new `g_xpSave` cvar
+  - Added configurable XP save reset policy for Objective/Mapvote with `g_xpSaveResetMode` and `g_xpSaveResetThreshold` cvars
   - Added maps-based, time-based and time decay XP save reset modes
   - Added Reset XP button on intermission screen
-  - Added reset_xpsave server command
+  - Added `reset_xpsave` server command
   - Allowed bots to use XP save.
 * Fixed artillery shot counter decremented on dead bodies
 * Fixed shot count when primed grenade is dropped on death
@@ -47,7 +47,7 @@ See also [[Libs Changelog]].
 * Replaced `Color Gradient` style with `Reinforce Warning` option style from `reinforcement` component
 * Added `Reinforce Warning` style to `roundtimer` component
 * Decoupled `disconnect` component from `lagometer`
-* Added alternate warmup spawn timers with WARMUP text, so both fir nicely into component bound
+* Added alternate warmup spawn timers with WARMUP text, so both fit nicely into component bound
 
 #### Audio
 * Added `cg_reinforceWarningAudio` cvar to toggle reinforcement warning sound
