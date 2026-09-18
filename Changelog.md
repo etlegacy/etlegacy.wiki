@@ -15,7 +15,7 @@ See also [[Libs Changelog]].
 * Fixed `sv_serverTimeReset` 0 breaking time wrap time reset
 
 ### Client
-* Increased scan ports tp display more LAN server list from `4` to `8`
+* Increased scan ports to display more LAN server list from `4` to `8`
 * Added `r_allowScreenSaver` cvar to allow DPMS while game is running
 
 ### Mod
