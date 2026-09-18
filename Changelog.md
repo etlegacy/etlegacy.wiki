@@ -12,6 +12,12 @@ See also [[Libs Changelog]].
 ### Mod
 #### UI
 * Fixed `popupmessage4` comp wasn't displaying obituaries messages
+* Added following filter to `popupmessage` component style :
+  * `No Announce`   : Filter out all map script messages (command post constructed, tank damaged, etc.)
+  * `No Enemy Team` : Filter out all obituaries caused by the enemy team
+  * `No Own Team`   : Filter out all obituaries caused by your own team
+  * `No Self`       : Filter out all obituaries due/caused by yourself
+  * `No Suicide`    : Filter out all obituaries for self kills (of all players)
 
 ## 2.86.0 - Taking Fire! (released 19/09/2026)
 
