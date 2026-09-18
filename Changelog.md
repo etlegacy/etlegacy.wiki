@@ -3,6 +3,12 @@
 See also [[Libs Changelog]].
 
 ***
+## 2.8X.X - Soon! (released XX/XX/2026)
+
+### Client
+* Fixed OpenAL backend sound drop sound when out of range
+* Fixed OpenAL backend sound looped sound restarting after re-entering PVS
+
 ## 2.86.0 - Taking Fire! (released 19/09/2026)
 
 ### Server
