@@ -9,6 +9,10 @@ See also [[Libs Changelog]].
 * Fixed OpenAL backend sound drop sound when out of range
 * Fixed OpenAL backend sound looped sound restarting after re-entering PVS
 
+### Mod
+#### UI
+* Fixed `popupmessage4` comp wasn't displaying obituaries messages
+
 ## 2.86.0 - Taking Fire! (released 19/09/2026)
 
 ### Server
