@@ -19,6 +19,9 @@ See also [[Libs Changelog]].
   * `No Self`       : Filter out all obituaries due/caused by yourself
   * `No Suicide`    : Filter out all obituaries for self kills (of all players)
 
+* Limbo
+  * Added in-game Skills And Rewards tooltips. Hover over skill counter with mouse will display the tooltip
+
 ## 2.86.0 - Taking Fire! (released 19/09/2026)
 
 ### Server
