@@ -5,11 +5,19 @@ See also [[Libs Changelog]].
 ***
 ## 2.8X.X - Soon! (released XX/XX/2026)
 
+### Engine
+#### General
+* Fixed `cl_shownet` may print invalid entity number
+
 ### Client
 * Fixed OpenAL backend sound drop sound when out of range
 * Fixed OpenAL backend sound looped sound restarting after re-entering PVS
 
 ### Mod
+#### General
+* Fixed camera commands not being available in demo playback
+*
+
 #### UI
 * Fixed `popupmessage4` comp wasn't displaying obituaries messages
 * Added following filter to `popupmessage` component style :
