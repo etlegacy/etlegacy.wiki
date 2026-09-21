@@ -7,7 +7,7 @@ See also [[Libs Changelog]].
 
 ### Engine
 #### General
-* Fixed `cl_shownet` may print invalid entity number
+* Fixed `cl_shownet` may print invalid entity number (Thanks to Quake3e)
 
 ### Client
 * Fixed OpenAL backend sound drop sound when out of range
