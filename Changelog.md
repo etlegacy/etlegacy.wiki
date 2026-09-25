@@ -16,7 +16,6 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed camera commands not being available in demo playback
-*
 
 #### UI
 * Fixed `popupmessage4` comp wasn't displaying obituaries messages
@@ -26,6 +25,7 @@ See also [[Libs Changelog]].
   * `No Own Team`   : Filter out all obituaries caused by your own team
   * `No Self`       : Filter out all obituaries due/caused by yourself
   * `No Suicide`    : Filter out all obituaries for self kills (of all players)
+* Reordered HUD timers for a more consistent display
 
 * Limbo
   * Added in-game Skills And Rewards tooltips. Hover over skill counter with mouse will display the tooltip
