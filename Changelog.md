@@ -19,7 +19,7 @@ See also [[Libs Changelog]].
 
 #### Graphic
 * Fixed overheat smoke doesn't appear in third person
-* Fixed overheat weapons has smoke when leaving overheated mounted MG
+* Fixed overheated weapons has smoke when leaving overheated mounted MG
 * Fixed overheated weapons shakes when leaving a mounted MG you have started shooting with
 
 #### UI
