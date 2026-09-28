@@ -16,6 +16,7 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed camera commands not being available in demo playback
+* Added `sharetimerNL` and `sharetimer_buddyNL` command to share timer without location string
 
 #### Graphic
 * Fixed overheat smoke doesn't appear in third person
