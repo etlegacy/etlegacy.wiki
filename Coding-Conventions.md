@@ -9,7 +9,7 @@ To maintain a consistent coding style and prevent ugly commit diffs each develop
 
 > There are slight changes to how uncrustify formats code in between uncrustify software versions,
 so we all have to use the same version of uncrustify to achieve a consistent source code format.
-Current used uncrustify version is **0.77.1**, released on 2022-05-14.
+Current used uncrustify version is **0.78.1**, which matches the version of the GitHub runner Ubuntu 26.04 LTS.
 
 We reformat only our own code, so any 3rd party code is excluded.
 
