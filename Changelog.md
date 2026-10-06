@@ -13,6 +13,9 @@ See also [[Libs Changelog]].
 * Fixed OpenAL backend sound drop sound when out of range
 * Fixed OpenAL backend sound looped sound restarting after re-entering PVS
 
+### Server
+* Fixed tv demo fast forwarding command not working on client
+
 ### Mod
 #### General
 * Fixed camera commands not being available in demo playback
