@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.8X.X - Soon! (released XX/XX/2026)
+## 2.86.1 - Taking Fire!! (released XX/10/2026)
 
 ### Engine
 #### General
