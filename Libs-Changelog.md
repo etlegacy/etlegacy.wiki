@@ -17,15 +17,15 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 
 |Library   |Component   |Location   |Version   |Status   |Notes   |Link   |
 |:-:|:-:|:-:|:-:|:-:|:-:|---|
-|cURL	        |Engine	|External	|7.80.0	 |⚠️|downloaded|https://curl.haxx.se/
-|WolfSSL	|Engine	|External 	|5.0.0	 |⚠️|downloaded + local patch|https://www.wolfssl.com/
-|OpenSSL	|Engine	|External 	|1.1.1l	 |⚠️|downloaded|https://www.openssl.org/
+|cURL	        |Engine	|External	|8.5.0	 |⚠️|downloaded|https://curl.haxx.se/
+|WolfSSL	|Engine	|External 	|5.6.6	 |⚠️|downloaded + local patch|https://www.wolfssl.com/
+|OpenSSL	|Engine	|External 	|3.2.0   |⚠️|downloaded|https://www.openssl.org/
 |FreeType2	|Engine	|External	|2.14.3	 |✔️|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/36ae3e5fec80cdc238586d11253c3c5064285b59)	|https://www.freetype.org/
 |GLEW	        |Engine	|External	|2.3.1		|✔️|adjust [1](https://github.com/etlegacy/etlegacy-libs/pull/28/changes/1b3ed16c82e8382a3413ce67a16bc5411e15d393)|http://glew.sourceforge.net/
 |SDL2	        |Engine	|External	|2.0.16 & 2.0.14		|⚠️ & ❌([win32](https://github.com/etlegacy/etlegacy-libs/commit/ce9ea73ef3bd5a93368cb35123c1671fb5e5cdbe))|downloaded + See [#1682](https://github.com/etlegacy/etlegacy/issues/1682) for 2.0.18|https://www.libsdl.org/
 |ZLib	        |Engine	|External	|1.3.2		|✔️||http://www.zlib.net/
 |minizip	|Engine	|External	|1.3.2		|✔️||http://www.zlib.net/
-|libjpeg-turbo	|Engine	|External	|2.0.4	 |⚠️|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/d556a992d658803acccb69837ce3ced8f17a2e0b)|http://libjpeg-turbo.virtualgl.org/
+|libjpeg-turbo	|Engine	|External	|3.2.0	 |✔️|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/d556a992d658803acccb69837ce3ced8f17a2e0b)|http://libjpeg-turbo.virtualgl.org/
 |libpng	        |Engine	|External	|1.6.39		|✔️||http://www.libpng.org/pub/png/libpng.html
 |libogg	        |Engine	|External	|1.3.6		|✔️||http://www.xiph.org/downloads/
 |libvorbis	|Engine	|External	|1.3.7		|✔️||http://www.xiph.org/downloads/
