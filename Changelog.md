@@ -3,12 +3,29 @@
 See also [[Libs Changelog]].
 
 ***
+## 2.8x.x - Coming Soon! (released 19/08/2026)
+### Engine
+* Updated to LuaSQL 2.8.1
+#### General
+
+### Client
+
+### Server
+
+### Mod
+#### General
+#### Graphic
+#### UI
+#### Weapons
+
+***
 ## 2.86.2 - Taking Fire!!! (released 11/10/2026)
 ### Mod
 * Fixed `popupmessage` was not parsed correctly as it was renamed `poupmessage1`
 * Fixed hud editor invisible button/tick/edit selection on right panel option
 * Fixed client crash on map without mins/maxs boundaries set
 
+***
 ## 2.86.1 - Taking Fire!! (released 06/10/2026)
 
 ### Engine
@@ -45,6 +62,7 @@ See also [[Libs Changelog]].
 * Limbo
   * Added in-game Skills And Rewards tooltips. Hover over skill counter with mouse will display the tooltip
 
+***
 ## 2.86.0 - Taking Fire! (released 19/09/2026)
 
 ### Server
