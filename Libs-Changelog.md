@@ -25,7 +25,7 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |SDL2	        |Engine	|External	|2.0.16 & 2.0.14		|⚠️ & ❌([win32](https://github.com/etlegacy/etlegacy-libs/commit/ce9ea73ef3bd5a93368cb35123c1671fb5e5cdbe))|downloaded + See [#1682](https://github.com/etlegacy/etlegacy/issues/1682) for 2.0.18|https://www.libsdl.org/
 |ZLib	        |Engine	|External	|1.3.2		|✔️||http://www.zlib.net/
 |minizip	|Engine	|External	|1.3.2		|✔️||http://www.zlib.net/
-|libjpeg-turbo	|Engine	|External	|3.2.0	 |✔️|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/d556a992d658803acccb69837ce3ced8f17a2e0b)|http://libjpeg-turbo.virtualgl.org/
+|libjpeg-turbo	|Engine	|External	|3.2.0	 |✔️|adjust [1](423318ce3e8970562be4392bdbcff4884c673fb3)|http://libjpeg-turbo.virtualgl.org/
 |libpng	        |Engine	|External	|1.6.39		|✔️||http://www.libpng.org/pub/png/libpng.html
 |libogg	        |Engine	|External	|1.3.6		|✔️||http://www.xiph.org/downloads/
 |libvorbis	|Engine	|External	|1.3.7		|✔️||http://www.xiph.org/downloads/
