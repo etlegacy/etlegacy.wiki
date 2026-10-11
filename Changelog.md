@@ -3,6 +3,12 @@
 See also [[Libs Changelog]].
 
 ***
+## 2.86.2 - Taking Fire!!! (released 11/10/2026)
+### Mod
+* Fixed `popupmessage` was not parsed correctly as it was renamed `poupmessage1`
+* Fixed hud editor invisible button/tick/edit selection on right panel option
+* Fixed client crash on map without mins/maxs boundaries set
+
 ## 2.86.1 - Taking Fire!! (released 06/10/2026)
 
 ### Engine
