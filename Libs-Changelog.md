@@ -30,7 +30,7 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |libogg	        |Engine	|External	|1.3.6		|✔️||http://www.xiph.org/downloads/
 |libvorbis	|Engine	|External	|1.3.7		|✔️||http://www.xiph.org/downloads/
 |libtheora	|Engine	|External	|1.2.0		|✔️||http://www.xiph.org/downloads/
-|OpenAL	        |Engine	|External	|1.19.1		|❌(mingw)||https://github.com/kcat/openal-soft
+|OpenAL	        |Engine	|External	|1.19.1		|❌(c++20)||https://github.com/kcat/openal-soft
 |SQLite	        |Engine	|External	|3.54.0		|✔️||https://www.sqlite.org/download.html
 |Lua	        |Mod	|External	|5.4.9	 |✔️|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/ee7cee28720f06bf539e4965684b4b65060e8b09)	|https://www.lua.org/
 |LuaSQL	        |Mod	|Internal	|2.8.1	 |✔️|adjust [1](https://github.com/etlegacy/etlegacy/pull/3650/changes/e9f97e7c2df476cad28f963599fbb15c41005cf4) [2](https://github.com/etlegacy/etlegacy/pull/3650/changes/a91a73c05c5eb3c41bd16860af2d972af67a349a) |https://github.com/keplerproject/luasql
