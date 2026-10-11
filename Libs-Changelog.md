@@ -29,7 +29,7 @@ The libraries are either stored in the [externally](https://github.com/etlegacy/
 |libpng	        |Engine	|External	|1.6.39		|✔️||http://www.libpng.org/pub/png/libpng.html
 |libogg	        |Engine	|External	|1.3.6		|✔️||http://www.xiph.org/downloads/
 |libvorbis	|Engine	|External	|1.3.7		|✔️||http://www.xiph.org/downloads/
-|libtheora	|Engine	|External	|1.1.1		|✔️||http://www.xiph.org/downloads/
+|libtheora	|Engine	|External	|1.2.0		|✔️||http://www.xiph.org/downloads/
 |OpenAL	        |Engine	|External	|1.19.1		|❌(mingw)||https://github.com/kcat/openal-soft
 |SQLite	        |Engine	|External	|3.54.0		|✔️||https://www.sqlite.org/download.html
 |Lua	        |Mod	|External	|5.4.9	 |✔️|adjust [1](https://github.com/etlegacy/etlegacy-libs/commit/ee7cee28720f06bf539e4965684b4b65060e8b09)	|https://www.lua.org/
