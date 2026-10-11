@@ -3,7 +3,7 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.8x.x - Coming Soon! (released 19/08/2026)
+## 2.8X.X - Coming Soon! (released XX/XX/2026)
 ### Engine
 * Updated to LuaSQL 2.8.1
 #### General
