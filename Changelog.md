@@ -16,6 +16,7 @@ See also [[Libs Changelog]].
 #### General
 #### Graphic
 #### UI
+* Mordernized UI menu (thx to ETJump)
 #### Weapons
 
 ***
