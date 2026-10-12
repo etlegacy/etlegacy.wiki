@@ -19,6 +19,7 @@ See also [[Libs Changelog]].
 * Mordernized UI menu (thx to ETJump)
 * Added `cg_windowsTime` to control fade in and fade out effect for stats, topshots, objective and help windows
 #### Weapons
+* Fixed weapons lose one bullet when entering a mounted/nested MG when start shooting it immediately
 
 ***
 ## 2.86.2 - Taking Fire!!! (released 11/10/2026)
