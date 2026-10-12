@@ -17,6 +17,7 @@ See also [[Libs Changelog]].
 #### Graphic
 #### UI
 * Mordernized UI menu (thx to ETJump)
+* Added `cg_windowsTime` to control fade in and fade out effect for stats, topshots, objective and help windows
 #### Weapons
 
 ***
