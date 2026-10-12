@@ -14,6 +14,7 @@ See also [[Libs Changelog]].
 
 ### Mod
 #### General
+* Fixed kill assist attribution to ensure proper tracking and reset for alive player only
 #### Graphic
 #### UI
 * Mordernized UI menu (thx to ETJump)
