@@ -15,7 +15,7 @@ This page used for tracking [libraries versions](https://github.com/etlegacy/etl
 
 The libraries are either stored in the [externally](https://github.com/etlegacy/etlegacy-libs/) in a separate repository, or [internally](https://github.com/etlegacy/etlegacy/tree/master/src) next to the main source code depending on the availability of these libs.
 
-|Library   |Component   |Location   |Version   |Status   |Notes   |Link   |
+|Library   |Component   |Vendor   |Version   |Status   |Notes   |Link   |
 |:-:|:-:|:-:|:-:|:-:|:-:|---|
 |cURL	        |Engine	|External	|8.5.0	 |⚠️|downloaded|https://curl.haxx.se/
 |WolfSSL	|Engine	|External 	|5.6.6	 |⚠️|downloaded + local patch|https://www.wolfssl.com/
