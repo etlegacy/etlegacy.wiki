@@ -19,6 +19,10 @@ See also [[Libs Changelog]].
 #### UI
 * Mordernized UI menu (thx to ETJump)
 * Added `cg_windowsTime` to control fade in and fade out effect for stats, topshots, objective and help windows
+* HUD Editor
+  * Added save window confirmation on editor closure
+  * Added auto HUD clonage on default hud modification
+
 #### Weapons
 * Fixed weapons lose one bullet when entering a mounted/nested MG when start shooting it immediately
 
