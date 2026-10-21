@@ -15,10 +15,19 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed kill assist attribution to ensure proper tracking and reset for alive player only
+#### Stability & Performance
+* Fixed antilag was rewinding targets further into the past than the shooter saw.
+* Fixed shots got no backward reconciliation at all when the rewind time was newer than the newest marker
+
 #### Graphic
+* Fixed in 1P view grenade model was missing for a couple of frames when switching weapon to K43 or M1 Garand which has a grenade attached to it
+* Reworked in 1P view rifle grenades position to match the gun muzzle and the barrel position
+
 #### UI
 * Mordernized UI menu (thx to ETJump)
 * Added `cg_windowsTime` to control fade in and fade out effect for stats, topshots, objective and help windows
+* HUD
+  * Added empty stamina icon warning style `Empty Warn`. Tint the stamina icon orange when the style is enabled and sprint time is zero
 * HUD Editor
   * Added save window confirmation on editor closure
   * Added auto HUD clonage on default hud modification
