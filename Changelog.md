@@ -28,6 +28,7 @@ See also [[Libs Changelog]].
 * Added `cg_windowsTime` to control fade in and fade out effect for stats, topshots, objective and help windows
 * HUD
   * Added empty stamina icon warning style `Empty Warn`. Tint the stamina icon orange when the style is enabled and sprint time is zero
+  * Added `cg_compassIconsEdgeScale` cvar to adjust icons size on compass edge
 * HUD Editor
   * Added save window confirmation on editor closure
   * Added auto HUD clonage on default hud modification
