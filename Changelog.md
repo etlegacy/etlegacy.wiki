@@ -15,6 +15,7 @@ See also [[Libs Changelog]].
 ### Mod
 #### General
 * Fixed kill assist attribution to ensure proper tracking and reset for alive player only
+* Fixed demo playback with two-component version strings
 #### Stability & Performance
 * Fixed antilag was rewinding targets further into the past than the shooter saw.
 * Fixed shots got no backward reconciliation at all when the rewind time was newer than the newest marker
@@ -29,6 +30,7 @@ See also [[Libs Changelog]].
 * HUD
   * Added empty stamina icon warning style `Empty Warn`. Tint the stamina icon orange when the style is enabled and sprint time is zero
   * Added `cg_compassIconsEdgeScale` cvar to adjust icons size on compass edge
+  * Fixed `Force Colors` option for popup names containing escaped carets
 * HUD Editor
   * Added save window confirmation on editor closure
   * Added auto HUD clonage on default hud modification
