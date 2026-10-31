@@ -7,10 +7,15 @@ See also [[Libs Changelog]].
 ### Engine
 * Updated to LuaSQL 2.8.1
 #### General
+* Added `--no-config-write` executable option. Can be used to easily test configs provided by other people to debug
+issues, without having them pollute your profile config.
 
 ### Client
 
 ### Server
+
+### Renderer
+* Introduced Vulkan renderer for all platforms
 
 ### Mod
 #### General
@@ -19,10 +24,14 @@ See also [[Libs Changelog]].
 #### Stability & Performance
 * Fixed antilag was rewinding targets further into the past than the shooter saw.
 * Fixed shots got no backward reconciliation at all when the rewind time was newer than the newest marker
+* Fixed crash when passing null/empty map description or objective mission text
 
 #### Graphic
 * Fixed in 1P view grenade model was missing for a couple of frames when switching weapon to K43 or M1 Garand which has a grenade attached to it
 * Reworked in 1P view rifle grenades position to match the gun muzzle and the barrel position
+
+#### Audio
+* Fixed `brickfall.wav` was 16Hz (now 22Hz) and sidesteps an engine audio warning
 
 #### UI
 * Mordernized UI menu (thx to ETJump)
