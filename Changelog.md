@@ -15,11 +15,15 @@ issues, without having them pollute your profile config.
   * Fixed 1%/0.1% low calculations. Now correctly calculated as the average on worst 1%/0.1% frames, respectively.
   * Fixed potential crash on extreme edge cases (demo over ~3.6h or 1 frame demo)
   * Fixed header printing the function name to console.
+* Fixed `cl_renderer` cvar fallback on invalid value was not working properly
 
 ### Server
+* ETLTV:
+  * Added `skip` command to skip forward or backward in seconds (causes full server restart)
 
 ### Renderer
 * Introduced Vulkan renderer for all platforms
+* Fixed lightmap parsing took a while on certain maps if they are not present at build time (i.e library_b3). This issue only appear on Windows
 
 ### Mod
 #### General
