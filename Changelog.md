@@ -25,6 +25,9 @@ issues, without having them pollute your profile config.
 #### General
 * Fixed kill assist attribution to ensure proper tracking and reset for alive player only
 * Fixed demo playback with two-component version strings
+* Fixed location file comments were only detected at the very start of the file, so the closing line of a comment header merged into the first location line
+* Fixed the first character of a location file without a header being dropped and the end condition of multiline comments
+
 #### Stability & Performance
 * Fixed antilag was rewinding targets further into the past than the shooter saw.
 * Fixed shots got no backward reconciliation at all when the rewind time was newer than the newest marker
