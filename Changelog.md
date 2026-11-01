@@ -11,11 +11,15 @@ See also [[Libs Changelog]].
 issues, without having them pollute your profile config.
 
 ### Client
+#### General
 * `timedemo` :
   * Fixed 1%/0.1% low calculations. Now correctly calculated as the average on worst 1%/0.1% frames, respectively.
   * Fixed potential crash on extreme edge cases (demo over ~3.6h or 1 frame demo)
   * Fixed header printing the function name to console.
 * Fixed `cl_renderer` cvar fallback on invalid value was not working properly
+
+#### Audio backend
+* Fixed sounds cache keeping sounds of the previous server's pk3s
 
 ### Server
 * ETLTV:
@@ -73,6 +77,7 @@ issues, without having them pollute your profile config.
 * Fixed `cl_shownet` may print invalid entity number (Thanks to Quake3e)
 
 ### Client
+#### Audio backend
 * Fixed OpenAL backend sound drop sound when out of range
 * Fixed OpenAL backend sound looped sound restarting after re-entering PVS
 
