@@ -11,6 +11,10 @@ See also [[Libs Changelog]].
 issues, without having them pollute your profile config.
 
 ### Client
+* `timedemo` :
+  * Fixed 1%/0.1% low calculations. Now correctly calculated as the average on worst 1%/0.1% frames, respectively.
+  * Fixed potential crash on extreme edge cases (demo over ~3.6h or 1 frame demo)
+  * Fixed header printing the function name to console.
 
 ### Server
 
