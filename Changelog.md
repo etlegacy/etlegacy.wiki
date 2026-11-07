@@ -55,6 +55,8 @@ issues, without having them pollute your profile config.
   * Added empty stamina icon warning style `Empty Warn`. Tint the stamina icon orange when the style is enabled and sprint time is zero
   * Added `cg_compassIconsEdgeScale` cvar to adjust icons size on compass edge
   * Fixed `Force Colors` option for popup names containing escaped carets
+  * Fixed powerups and health display on shoutcast overlay
+  * Enabled drawing cursor hints for shoutcasters
 * HUD Editor
   * Added save window confirmation on editor closure
   * Added auto HUD clonage on default hud modification
