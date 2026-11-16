@@ -43,6 +43,7 @@ issues, without having them pollute your profile config
 * Fixed demo playback with two-component version strings
 * Fixed location file comments were only detected at the very start of the file, so the closing line of a comment header merged into the first location line
 * Fixed the first character of a location file without a header being dropped and the end condition of multiline comments
+* Updated `give medal` command so it will reward 1 medal for each skill and `give medal 0|1|2|3|4|5|6` will reward 1 medal for the selected skill
 
 #### Stability & Performance
 * Fixed antilag was rewinding targets further into the past than the shooter saw.
@@ -64,6 +65,8 @@ for little gain
 * Mordernized UI menu (thx to ETJump)
 * Added `cg_windowsTime` to control fade in and fade out effect for stats, topshots, objective and help windows
 * Updated the demo views playback controls "widget" to a similar version like in other games (in the 2020s)
+* Fixed scoreboard fade effects on some elements which weren't fading out
+* Fixed scoreboard fading effect, lines numbers and crosshair draw during warmup
 * HUD
   * Added empty stamina icon warning style `Empty Warn`. Tint the stamina icon orange when the style is enabled and sprint time is zero
   * Added `cg_compassIconsEdgeScale` cvar to adjust icons size on compass edge
@@ -73,6 +76,8 @@ for little gain
 * HUD Editor
   * Added save window confirmation on editor closure
   * Added auto HUD clonage on default hud modification
+* Limbo
+  * Displayed the medal amount gain in limbopanel
 
 #### Weapons
 * Fixed weapons lose one bullet when entering a mounted/nested MG when start shooting it immediately
