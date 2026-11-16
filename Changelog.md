@@ -8,7 +8,11 @@ See also [[Libs Changelog]].
 * Updated to LuaSQL 2.8.1
 #### General
 * Added `--no-config-write` executable option. Can be used to easily test configs provided by other people to debug
-issues, without having them pollute your profile config.
+issues, without having them pollute your profile config
+* Ensured a process that has died must fail the write, not kill the game
+
+#### Windows
+* Handled `popen` (pipe stream) properly in windows with unicode
 
 ### Client
 #### General
@@ -17,6 +21,9 @@ issues, without having them pollute your profile config.
   * Fixed potential crash on extreme edge cases (demo over ~3.6h or 1 frame demo)
   * Fixed header printing the function name to console.
 * Fixed `cl_renderer` cvar fallback on invalid value was not working properly
+* Allowed the mod itself to register itself as extended demo controls capable
+* Added "democlip" command to easily turn a time "zone" of a demo to a avi/mp4 video clip (usage `democlip <demo> <start> <length> <name> [fps] [avi]`)
+* Tried to capture a failure state of a demo clip capture by setting the clients exit code when quitting
 
 #### Audio backend
 * Fixed sounds cache keeping sounds of the previous server's pk3s
@@ -28,6 +35,7 @@ issues, without having them pollute your profile config.
 ### Renderer
 * Introduced Vulkan renderer for all platforms
 * Fixed lightmap parsing took a while on certain maps if they are not present at build time (i.e library_b3). This issue only appear on Windows
+* Added `r_windowHidden` cvar to create a hidden game window
 
 ### Mod
 #### General
@@ -40,6 +48,10 @@ issues, without having them pollute your profile config.
 * Fixed antilag was rewinding targets further into the past than the shooter saw.
 * Fixed shots got no backward reconciliation at all when the rewind time was newer than the newest marker
 * Fixed crash when passing null/empty map description or objective mission text
+* Capped blood trail junctions per frame to avoid stall
+* Skipped entity box traces outside the move's swept bounds. The code ran over 2K traces a frame and was hogging a lot of performance
+for little gain
+* Fixed a crash on predict optimization
 
 #### Graphic
 * Fixed in 1P view grenade model was missing for a couple of frames when switching weapon to K43 or M1 Garand which has a grenade attached to it
@@ -51,6 +63,7 @@ issues, without having them pollute your profile config.
 #### UI
 * Mordernized UI menu (thx to ETJump)
 * Added `cg_windowsTime` to control fade in and fade out effect for stats, topshots, objective and help windows
+* Updated the demo views playback controls "widget" to a similar version like in other games (in the 2020s)
 * HUD
   * Added empty stamina icon warning style `Empty Warn`. Tint the stamina icon orange when the style is enabled and sprint time is zero
   * Added `cg_compassIconsEdgeScale` cvar to adjust icons size on compass edge
