@@ -14,7 +14,7 @@ issues, without having them pollute your profile config
 * Ensured a process that has died must fail the write, not kill the game
 
 #### Windows
-* Handled `popen` (pipe stream) properly in windows with unicode
+* Handled `popen` (pipe stream) properly with unicode
 
 #### macOS
 * Start the client in `"Game Mode"`
