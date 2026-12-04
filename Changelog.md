@@ -3,16 +3,22 @@
 See also [[Libs Changelog]].
 
 ***
-## 2.8X.X - Coming Soon! (released XX/XX/2026)
+## 2.87.0 - Coming Soon! (released XX/XX/2026)
 ### Engine
 * Updated to LuaSQL 2.8.1
 #### General
 * Added `--no-config-write` executable option. Can be used to easily test configs provided by other people to debug
+* Start processes with an argument list instead of a command line
+* Added a check to the download url types to ensure they start as `http://` or `https://`
 issues, without having them pollute your profile config
 * Ensured a process that has died must fail the write, not kill the game
 
 #### Windows
 * Handled `popen` (pipe stream) properly in windows with unicode
+
+#### macOS
+* Start the client in `"Game Mode"`
+* Ensured to set up the original game data on first start
 
 ### Client
 #### General
@@ -44,6 +50,11 @@ issues, without having them pollute your profile config
 * Fixed location file comments were only detected at the very start of the file, so the closing line of a comment header merged into the first location line
 * Fixed the first character of a location file without a header being dropped and the end condition of multiline comments
 * Updated `give medal` command so it will reward 1 medal for each skill and `give medal 0|1|2|3|4|5|6` will reward 1 medal for the selected skill
+* Added a queued for each prompted votes so they can be handle one after other without being dismissed
+* Added team vote system which only display the vote for the related team which cast a vote
+* Added `G_GetVote` function for LUA api to hook vote prompt
+* Fixed a special case when the timelimit is 0 (unlimited) and the votes would instantly just end
+* Fixed poll cancelling and repeated vote keys 
 
 #### Stability & Performance
 * Fixed antilag was rewinding targets further into the past than the shooter saw.
@@ -65,19 +76,34 @@ for little gain
 * Mordernized UI menu (thx to ETJump)
 * Added `cg_windowsTime` to control fade in and fade out effect for stats, topshots, objective and help windows
 * Updated the demo views playback controls "widget" to a similar version like in other games (in the 2020s)
-* Fixed scoreboard fade effects on some elements which weren't fading out
-* Fixed scoreboard fading effect, lines numbers and crosshair draw during warmup
 * HUD
   * Added empty stamina icon warning style `Empty Warn`. Tint the stamina icon orange when the style is enabled and sprint time is zero
   * Added `cg_compassIconsEdgeScale` cvar to adjust icons size on compass edge
   * Fixed `Force Colors` option for popup names containing escaped carets
   * Fixed powerups and health display on shoutcast overlay
   * Enabled drawing cursor hints for shoutcasters
+  * Added new vote popup panel UI, using bar for remaining time, dynamic fade in/out movement, stacking vote effect ...
+  * Added `No Stack`, `No Animation` and `Classic` style to vote component
+  * Fixed fireteam members health getting reset when going in and out of pvs
+  * Kept popups visible during game pause and doesn't count down
 * HUD Editor
   * Added save window confirmation on editor closure
   * Added auto HUD clonage on default hud modification
+  * Added resize components with handles using mouse
+    * By drag & drop using one of the 8 handlers, the component box can be resized to the choosen direction
+    * Using `shift` key while moving handler keep the aspect ratio intact
 * Limbo
   * Displayed the medal amount gain in limbopanel
+* Scoreboard
+  * Fixed scoreboard fade effect on some elements which weren't fading out
+  * Fixed scoreboard fade effect, lines numbers and crosshair draw during warmup
+  * Added `cg_centerScorboard` cvar to center scoreboard into display (1 by default).
+  * Changed row height computations and elements size to be dynamicals depending of players counts and space available
+  * Added `cg_alignPowerupScorboard` cvar to control the powerup scoreboard display behaviour (visible column spacing for powerup)
+  * Fixed medals weren't draw at all
+  * Added medals view to display medals counts for each player
+  * Added `cg_disableScoreboards` cvar to filter scoreboard view `"None" 0 "XP" 1 "SR" 2 "XP + SR" 3 "Medals" 4 "XP + Medals" 5 "SR + Medals" 6`
+  * Sorted players rows in descending order depending of displayed view
 
 #### Weapons
 * Fixed weapons lose one bullet when entering a mounted/nested MG when start shooting it immediately
