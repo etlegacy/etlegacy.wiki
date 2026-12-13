@@ -10,7 +10,7 @@ Welcome to the ET:Legacy wiki!
 
 *Building instructions, coding manuals and everything else development-related*
 
-[[Coding Conventions]] • [[How to commit Your Code]] • [[Changelog]] • [[Libs Changelog]] • [[Localization]] • [[Packaging]]
+[[Coding Conventions]] • [[How to commit Your Code]] • [[Changelog]] • [[Libs Changelog]] • [[Localization]] • [[Packaging]] • [[Modding, Naming & Licensing Policy]]
 
 ## Client
 
@@ -28,7 +28,7 @@ Welcome to the ET:Legacy wiki!
 
 *Information which is particularly useful for modders, mappers and other developers*
 
-[[Useful Links]] • [[Game Entities and Spawns]] • [[Game Limits]] • [[Mapping and Textures]] • [[Player models]] • [[Weapon files]] • [[FreeType]] • [Lua Scripting API](https://etlegacy-lua-docs.readthedocs.io)
+[[Useful Links]] • [[Game Entities and Spawns]] • [[Game Limits]] • [[Mapping and Textures]] • [[Player models]] • [[Weapon files]] • [[FreeType]] • [Lua Scripting API](https://etlegacy-lua-docs.readthedocs.io) • [[AI Agent Rules Constraints]]
 
 ## Miscellaneous
 
