@@ -40,4 +40,4 @@ If you distribute or make available a modified version of ET: Legacy (including 
 * Make the complete corresponding source code of your modifications publicly available under the same GPLv3 license.
 * Retain all original copyright notices and license headers in the source files.
 
-Adhering to these open-source principles ensures that the community remains transparent, collaborative, and accessible to future developers. Not respecting the licence can result in delisting a server from master server list.
+Adhering to these open-source principles ensures that the community remains transparent, collaborative, and accessible to future developers. Servers found to be in violation of the license may be removed from the master server list.
