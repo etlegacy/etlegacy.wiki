@@ -1,0 +1,43 @@
+## Derivative Works, Mod Naming, and Licensing Policy
+
+We strongly encourage the community to build upon the **ET: Legacy** codebase to create new gametypes, user interfaces, weapons, and gameplay mechanics. To ensure a clear, consistent, and transparent experience for all players in the server browser, developers creating derivative mods or forks must adhere to the following guidelines regarding naming, versioning, branding, and licensing.
+
+---
+
+### 1. Mod Naming and Versioning Requirements
+
+The official `legacy` mod is dedicated to providing a clean, close-to-vanilla *Wolfenstein: Enemy Territory* experience with quality-of-life improvements. When releasing a modified version of the game code, you must clearly distinguish your project from official releases:
+
+* **Unique Mod Name (`fs_game`):** You must assign a unique mod directory and `fs_game` name to your project. Do not use `legacy` as the mod name for modified builds.
+* **Distinct Version Strings:** You must replace the official ET: Legacy version strings with your own project's versioning scheme.
+
+---
+
+### 2. Branding and Attribution
+
+* **Official Branding:** Do not use the **ET: Legacy** name or official logos to market, title, or represent your derivative mod as an official release.
+* **Attribution:** You are encouraged to credit the upstream project using clear, descriptive phrasing such as *"Based on ET: Legacy"* or *"Powered by ET: Legacy"*.
+
+---
+
+### 3. Master Server Listing Policy
+
+To prevent player confusion in the in-game server browser, the official master server enforces strict verification for servers advertising the `legacy` mod:
+
+1. **Official Builds Only:** Only servers running unmodified, official ET: Legacy builds (official releases or development snapshots) are permitted to list under the `legacy` mod name.
+2. **Notice and Grace Period:** Server administrators hosting modified builds under the `legacy` mod name will be contacted by the ET: Legacy team to update their mod naming and versioning.
+3. **Delisting:** If the naming and versioning conflicts are not resolved within **one (1) month** of receiving notice, the affected servers will be hidden from the master server list until the mod is properly renamed.
+4. **Reinstatement:** Once the mod has been updated with a distinct `fs_game` name and version string, the server will be restored to the master list. Our team is available to assist developers and server administrators with this transition upon request.
+
+---
+
+### 4. License Compliance (GNU GPLv3)
+
+**ET: Legacy** is free software licensed under the **GNU General Public License v3.0 (GPLv3)**. 
+
+If you distribute or make available a modified version of ET: Legacy (including client-side binaries, game libraries, or modified `.pk3` game code) to players, you are legally obligated under the terms of the GPLv3 to:
+
+* Make the complete corresponding source code of your modifications publicly available under the same GPLv3 license.
+* Retain all original copyright notices and license headers in the source files.
+
+Adhering to these open-source principles ensures that the community remains transparent, collaborative, and accessible to future developers. Not respecting the licence can result in delisting a server from master server list.
