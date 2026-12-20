@@ -11,6 +11,26 @@ The official `legacy` mod is dedicated to providing a clean, close-to-vanilla *W
 * **Unique Mod Name (`fs_game`):** You must assign a unique mod directory and `fs_game` name to your project. Do not use `legacy` as the mod name for modified builds.
 * **Distinct Version Strings:** You must replace the official ET: Legacy version strings with your own project's versioning scheme.
 
+
+***
+
+
+**Renaming your ET: Legacy fork**
+
+In the root `CMakeLists.txt`, change these two lines:
+
+```cmake
+set(MODNAME "legacy" CACHE STRING "Default mod name")
+set(MODURL "www.etlegacy.com" CACHE STRING "Default mod URL")
+```
+
+***MODNAME*** is your mod's name. It must not be `legacy`. It sets the mod folder (`fs_game`), the pk3 name, and the `gamename` value that server browsers and the master server show.
+
+***MODURL*** is your project's website. Players see it as the `mod_url` value in server info.
+
+> These values are cached by CMake. Start with a clean build folder, or pass `-DMODNAME=mymod -DMODURL=...` to `cmake`.
+
+
 ---
 
 ### 2. Branding and Attribution
