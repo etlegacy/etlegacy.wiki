@@ -31,6 +31,26 @@ set(MODURL "www.etlegacy.com" CACHE STRING "Default mod URL")
 > These values are cached by CMake. Start with a clean build folder, or pass `-DMODNAME=mymod -DMODURL=...` to `cmake`.
 
 
+***
+
+
+**If you build with easybuild**
+
+**Linux/macOS (`easybuild.sh`):** the script always passes its own values to CMake, which override `CMakeLists.txt`. Replace `legacy` and `www.etlegacy.com` in these two lines with your mod's name and URL:
+
+```sh
+MODNAME=${MODNAME:-legacy}
+MODURL=${MODURL:-www.etlegacy.com}
+```
+
+**Windows (`easybuild.bat`):** the build uses `CMakeLists.txt`, but the step that copies files to your game folder still uses `legacy`. In the first line, replace `legacy` with your mod's name. In the second line, replace `\legacy\` with `\%modname%\` (the variable you set in the first line), or simply with your mod's name.
+
+```bat
+SET modname=legacy
+CALL:COPYFROMPATH "%cd%\legacy\" "*.pk3 qagame*.dll *.dat" "!game_basepath!\%modname%\"
+```
+
+
 ---
 
 ### 2. Branding and Attribution
