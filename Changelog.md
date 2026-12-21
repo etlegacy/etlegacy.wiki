@@ -12,6 +12,7 @@ See also [[Libs Changelog]].
 * Added a check to the download url types to ensure they start as `http://` or `https://`
 issues, without having them pollute your profile config
 * Ensured a process that has died must fail the write, not kill the game
+* Fixed issue with ET Legacy Servers filter not showing other mods
 
 #### Windows
 * Handled `popen` (pipe stream) properly with unicode
